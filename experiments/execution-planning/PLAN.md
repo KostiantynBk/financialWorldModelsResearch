@@ -1,6 +1,6 @@
 # Research plan: execution planning with a market model
 
-**Last updated:** 28 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Gate C decided: Stage 4 tests volatility forecasting on real data. It is prespecified below and has not been run. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
+**Last updated:** 28 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
 
 ## Question
 
@@ -36,7 +36,7 @@ Because the market is exogenous in Stages 1–4, the only part that can be learn
 | **1** | Hand-specified, with the simulator's true parameters (ceiling) | Linear-Gaussian simulator | Are the simulator and planner correct? Is there headroom over simple rules? | **Done** (25 Nov 2026) |
 | **2** | **Learned world model:** a small recurrent neural predictor; plus a fitted hand-specified model as the classical baseline | Same simulator | Can a learned model match the classical model when the classical assumptions hold? How much data does it need? | **Done** (27 Nov 2026) |
 | **3** | Same models, plus a fitted regime-aware classical model and a larger learned variant | Misspecified simulator: regime switches, fat-tailed shocks, drifting signal strength | Does learning beat hand-specification when its assumptions are wrong? | **Done** (28 Nov 2026) |
-| **4** | Learned volatility model vs classical volatility models, with a risk-aware planner | Real crypto market data (Binance BTCUSDT, ETHUSDT), with chronological splits | Do volatility forecasts, and learned ones in particular, make risk-aware execution cheaper on real prices? | Prespecified (28 Nov 2026) |
+| **4** | Learned volatility model vs classical volatility models, with a risk-aware planner | Real crypto market data (Binance BTCUSDT, ETHUSDT), with chronological splits | Do volatility forecasts, and learned ones in particular, make risk-aware execution cheaper on real prices? | **Done** (28 Nov 2026) |
 | **5** | Action-conditioned learned model; the planner searches candidate plans | Simulator with market impact | Can a model learn how our trades move the market, and does planning with it help? | Planned |
 | Secondary | Model-free PPO (HRT-style) | As in Stages 2–3 | Is it better to plan with a model or to learn a policy directly? | Planned |
 
@@ -168,15 +168,15 @@ Registered on 28 November 2026, before any Stage 4 code was run. Changes after t
 - **Best classical model:** whichever of the constant, EWMA and HAR models has the lowest validation risk-adjusted cost at the primary urgency, chosen per market.
 
 **Hypotheses:**
-- **V2 (primary):** the learned model + planner has a lower mean risk-adjusted cost than the best classical model + planner on test hours, at the primary urgency. Each market is tested separately. *Supported* if the 95% interval of the paired difference lies below zero; whether it survives a Bonferroni correction over the two markets (97.5% intervals) is also reported.
-- **V1 (forecast quality):** the learned model's test QLIKE is lower than the best classical model's. QLIKE ([Patton, 2011](https://doi.org/10.1016/j.jeconom.2010.03.034)) is computed for the forecast total variance of the remaining exposure minutes, at decision times 0, 15, 30 and 45, and averaged.
-- **V3:** the best classical model + planner has a lower mean risk-adjusted cost than the constant-volatility model + planner, i.e. volatility forecasts have decision value at all.
+- **V2 (primary):** the learned model + planner has a lower mean risk-adjusted cost than the best classical model + planner on test hours, at the primary urgency. Each market is tested separately. *Supported* if the 95% interval of the paired difference lies below zero; whether it survives a Bonferroni correction over the two markets (97.5% intervals) is also reported. *Result: not supported. Learned − HAR = +0.12 bps in both markets (BTC [+0.11, +0.14], ETH [+0.10, +0.14]).*
+- **V1 (forecast quality):** the learned model's test QLIKE is lower than the best classical model's. QLIKE ([Patton, 2011](https://doi.org/10.1016/j.jeconom.2010.03.034)) is computed for the forecast total variance of the remaining exposure minutes, at decision times 0, 15, 30 and 45, and averaged. *Result: not supported (learned − HAR: BTC +0.77, ETH +0.37).*
+- **V3:** the best classical model + planner has a lower mean risk-adjusted cost than the constant-volatility model + planner, i.e. volatility forecasts have decision value at all. *Result: supported (HAR − constant: BTC −0.27, ETH −0.32 bps).*
 - **V4 (secondary; follows the candidate test in our Lambda research note):** does the learned model's *surprise* add information beyond classical features? Three variants of the seasonal HAR are compared by test QLIKE for the next hour's variance at decision time 0:
   - (a) the seasonal HAR alone;
   - (b) (a) plus classical extras: the HAR's own last-hour surprise (log of realized over forecast deseasonalized variance) and the mean absolute trade imbalance over the last 15 minutes;
   - (c) (b) plus the learned surprise: the log of the last 15 minutes' squared returns over the seed-averaged learned model's one-step forecasts.
 
-  *Supported* if (c) has lower QLIKE than (b), with the 95% interval below zero.
+  *Supported* if (c) has lower QLIKE than (b), with the 95% interval below zero. *Result: supported in both markets, but tiny (−0.002 in QLIKE, about 0.7%).*
 - **Exploratory:** secondary urgencies; costs by time of day and in calm vs busy hours; mean IS and the across-hour mean-variance objective.
 
 **Gate V (decision headroom).** Run on validation hours before any learned model is trained. For each market, the hour-volatility oracle + planner must have a mean risk-adjusted cost at least 3% below the constant-volatility planner's, with the 95% interval excluding zero. Markets that fail are reported as such. If neither passes, no learned models are trained.
@@ -187,12 +187,19 @@ Registered on 28 November 2026, before any Stage 4 code was run. Changes after t
 - Statistics: paired comparisons on the same hours; 95% intervals from a block bootstrap over days (2,000 resamples).
 - *Disclosure:* the calibration used November 2025 to October 2026 for price-direction tests and reported volatility for those periods. The feasibility check used November–December 2025. The test period has not been used for any volatility forecast or schedule comparison.
 
+**Deviations and implementation notes (added after the run):**
+- The secondary 30-minute urgency is uninformative: TWAP itself buys half the order in 30 minutes, so it implies λ = 0, and every planner equals TWAP.
+- V4's three regressions were fitted on validation hours, because the learned surprise is in-sample on the learned model's training years.
+- Learned-model training details not stated above: at most 3,000 steps, batches of 64 hours × 8 decision times, learning rate 0.003, early-stopping checks every 50 steps on 1,500 holdout hours, patience 8. Several seeds reached the step limit.
+- A per-seed diagnostic was added after the test results (`run_stage4.py diagnose`).
+- No hypothesis, threshold, split or model setting was changed.
+
 ## Decision gates
 
 - **Gate A — simulator sanity:** passed (Stage 1).
 - **Gate B — headroom:** passed in all 21 settings tested (Stage 1).
 - **Gate C1 — misspecification headroom:** prespecified for Stage 3 (above).
-- **Gate C — learned vs classical vs simple rules:** after Stages 2–3, decide whether real data and the PPO comparison are justified. Stages 2 and 3 and the calibration are done. **Decision (28 November 2026):** switch the real-data stage from price-direction forecasts, which the calibration found unpredictable, to volatility forecasts (Stage 4). The PPO comparison is deferred. Evidence: learning beats a misspecified model by small margins (Stage 3), and the public one-minute signals tested show essentially no out-of-sample predictability (next-minute R² at most about 0.01%, against 0.11% in the weakest Stage 1 setting).
+- **Gate C — learned vs classical vs simple rules:** after Stages 2–3, decide whether real data and the PPO comparison are justified. Stages 2, 3 and 4 and the calibration are done. **Decision (28 November 2026):** switch the real-data stage from price-direction forecasts, which the calibration found unpredictable, to volatility forecasts (Stage 4). The PPO comparison is deferred. Evidence: learning beats a misspecified model by small margins (Stage 3), and the public one-minute signals tested show essentially no out-of-sample predictability (next-minute R² at most about 0.01%, against 0.11% in the weakest Stage 1 setting).
 
 ## Stage 1 summary
 
@@ -216,6 +223,14 @@ On 20,000 test hours with 1,000 training hours, the learned model + planner beat
 A fitted classical model with the correct regime structure beat the learned model in A and B at every training size. The larger learned variant did not improve on the primary one. In D the learned model did not beat the classical model (+0.05 [+0.04, +0.06]).
 
 Conclusion: learning can beat a hand-specified model that is wrong in decision-relevant ways, but by small margins (about 0.04–0.07 bps here, against 2–3 bps of planning value over simple rules), and less than a correctly specified model would. Full details are in the [experiment README](README.md).
+
+## Stage 4 summary
+
+Gate V passed on validation hours: perfect hourly volatility knowledge would cut the risk-adjusted cost by 14.9% (BTC) and 20.3% (ETH) relative to constant volatility. On 7,296 test hours per market in 2026, the seasonal HAR + planner cut the risk-adjusted cost by 0.27 (BTC) and 0.32 (ETH) bps against constant volatility, about three quarters of the oracle's gain (V3 supported).
+
+The learned volatility model + planner was 0.12 bps costlier than HAR in both markets (V2 not supported). Its forecasts were also worse (V1 not supported). Its surprise added a statistically detectable but tiny improvement to HAR's forecasts (V4).
+
+A post-hoc diagnostic traced the learned model's shortfall to unstable training: one seed diverged in both markets, and most of the others over-forecast volatility. The two seeds with the best training-period holdout score roughly tied HAR. Full details are in the [experiment README](README.md).
 
 ## Scope and assumptions
 

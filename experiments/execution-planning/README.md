@@ -1,6 +1,6 @@
 # Execution planning with a market model
 
-**Status:** Stage 1 (simulator checks and planning headroom) completed on 25 November 2026. Stage 2 (a learned world model and a fitted classical model) completed on 27 November 2026. Stage 3 (markets that break the classical model's assumptions) completed on 28 November 2026. A calibration on real crypto data (28 November 2026) found no measurable predictability in the public signals tested. All simulation results come from a synthetic market with illustrative parameters. They say nothing about real markets or live trading. The staged [research plan](PLAN.md) is updated as results arrive.
+**Status:** Stage 1 (simulator checks and planning headroom) completed on 25 November 2026. Stage 2 (a learned world model and a fitted classical model) completed on 27 November 2026. Stage 3 (markets that break the classical model's assumptions) completed on 28 November 2026. A calibration on real crypto data (28 November 2026) found no measurable predictability in the public signals tested. Stage 4 (28 November 2026) tested learned and classical volatility forecasts for risk-aware execution on real prices. All simulation results come from a synthetic market with illustrative parameters. They say nothing about real markets or live trading. The staged [research plan](PLAN.md) is updated as results arrive.
 
 **Terminology:** Stage 1's planner uses a *hand-specified model*: our own equations with the simulator's true parameters. In this repository, *world model* means a model learned from data; the first learned model is tested in Stage 2.
 
@@ -77,7 +77,7 @@ It is trained self-supervised to predict future observations at all horizons by 
 ```bash
 cd experiments/execution-planning
 pip install -r requirements.txt
-python -m pytest -q        # 32 correctness tests
+python -m pytest -q        # 40 correctness tests
 python run_stage1.py       # about 3 minutes on a laptop CPU; writes results/
 python run_stage2.py       # about 23 minutes on a laptop CPU; writes results/stage2*
 python probe_stage2.py     # about 30 minutes; Stage 2 supplement, writes results/stage2_probe*
@@ -86,6 +86,10 @@ python run_stage3.py select    # choose the larger learned model on validation h
 python run_stage3.py main A    # test run for one scenario (A, B, C or D), 1-2.5 hours each; run them in parallel
 python run_stage3.py report    # writes results/stage3*
 python calibrate_crypto.py     # real-data calibration: downloads public Binance data (about 50 MB), about 5 minutes
+python run_stage4.py gate      # Stage 4 on real data (downloads about 180 MB more): Gate V on validation hours
+python run_stage4.py train BTCUSDT 0   # learned volatility model; seeds 0-4 for each market, 6-21 minutes each
+python run_stage4.py test      # one-time test on 2026 hours; writes results/stage4*
+python run_stage4.py diagnose  # post-hoc per-seed diagnostic
 ```
 
 Tested with Python 3.14, NumPy 2.4, SciPy 1.17, PyTorch 2.12 (CPU) and pytest 9.1. Seeds: Stage 1 training 101 (10,000 episodes) and validation 202 (20,000 episodes). Stage 2 training seeds 101–105 (one per run) and test seed 303 (20,000 episodes), first used in Stage 2.
@@ -103,6 +107,7 @@ Tested with Python 3.14, NumPy 2.4, SciPy 1.17, PyTorch 2.12 (CPU) and pytest 9.
 - Stage 3: the scenario simulator reproduces Stage 1's simulator in the base case, and each scenario matches its design (average trend strength, equal signal variance across A's regimes, B's persistence, C's outlier variance and kurtosis).
 - Stage 3: the best-possible forecaster equals the Kalman filter on the base market, ignores duplicated regimes, has no look-ahead, beats the misspecified Kalman filter in A, B and C, and agrees with a particle filter in C. The regime-aware fit recovers scenario A's parameters.
 - Calibration: data parsing handles both timestamp units, gaps are filled, features use only the past, and on simulated data the pipeline recovers the theoretical next-minute R² (0.5%) and the trend's half-life.
+- Stage 4: the planner matches the closed-form constant-volatility schedule, solves its linear system exactly and never sells; zero risk aversion gives TWAP; the cost accounting identity holds; hours with missing data are excluded; no forecaster (EWMA, HAR, learned, learned one-step) uses future data; QLIKE is zero for a perfect forecast.
 
 ## Stage 1 results
 
@@ -302,6 +307,59 @@ Each is fitted by least squares on the fit period and scored out of sample. Inte
    - in full order-book data or other signals;
    - in the proprietary signals that firms such as HRT use.
 
+## Stage 4 results: volatility forecasts for risk-aware execution on real prices
+
+Prespecified in the [plan](PLAN.md#stage-4-prespecification) before any Stage 4 code was run. Full tables are in [results/stage4.md](results/stage4.md), with a post-hoc diagnostic in [results/stage4_diagnostic.md](results/stage4_diagnostic.md).
+
+**Why volatility.** The calibration found no predictable price direction, but volatility is predictable. A risk-averse trader buys faster when the market is turbulent and more slowly when it is calm, so the schedule depends on volatility forecasts.
+
+**Setup:**
+- *Orders:* one-hour buy orders on real Binance BTCUSDT and ETHUSDT prices, January to October 2026 (7,296 test hours per market). Prices are replayed unchanged, with the assumed impact cost of Stages 1–3.
+- *Objective:* expected cost plus a risk penalty. The risk-adjusted cost C counts the impact cost plus λ × the price risk actually carried.
+- *Planner:* re-plans every minute from forecasts of each remaining minute's volatility.
+- *Risk appetite (primary):* half the order is bought in 15 minutes at typical volatility.
+- *Forecasters:*
+  - classical models fitted on January 2023 to June 2025;
+  - a learned model (5,781 parameters, 5 seeds) trained on 2023–2024, with early stopping on the first half of 2025;
+  - the best classical model chosen on July–December 2025.
+
+**Gate V (validation hours): passed.** Perfect knowledge of each hour's volatility would cut the risk-adjusted cost by 14.9% (BTC) and 20.3% (ETH) relative to assuming constant volatility. The seasonal HAR was the best classical model in both markets.
+
+**Test results** (risk-adjusted cost C in bps, lower is better):
+
+| Strategy | BTCUSDT | ETHUSDT |
+|---|---:|---:|
+| TWAP (ignores risk) | 2.78 | 3.06 |
+| Constant-volatility model + planner | 1.93 | 2.08 |
+| Seasonal EWMA model + planner | 1.67 | 1.77 |
+| **Seasonal HAR model + planner** (best classical) | **1.67** | **1.76** |
+| Learned model + planner (average of 5 seeds) | 1.79 | 1.88 |
+| Hour-volatility oracle + planner (not achievable) | 1.59 | 1.65 |
+
+**Hypotheses:**
+
+| | BTCUSDT [95% CI] | ETHUSDT [95% CI] | Verdict |
+|---|---|---|---|
+| **V2 (primary): learned − HAR, cost** | +0.12 [+0.11, +0.14] | +0.12 [+0.10, +0.14] | **Not supported**: the learned model is costlier |
+| V1: learned − HAR, forecast loss (QLIKE) | +0.77 [+0.73, +0.80] | +0.37 [+0.33, +0.40] | Not supported |
+| V3: HAR − constant volatility, cost | −0.27 [−0.34, −0.20] | −0.32 [−0.40, −0.23] | **Supported**: volatility forecasts have decision value |
+| V4: HAR + classical extras + learned surprise, vs without the surprise (QLIKE) | −0.0019 [−0.0037, −0.0002] | −0.0024 [−0.0038, −0.0011] | Supported, but tiny (about 0.7% of the loss) |
+
+The learned model still beats constant volatility (−0.14 and −0.20 bps) and TWAP. At the faster secondary urgency (5 minutes) it loses to HAR by 0.40–0.43 bps. The 30-minute urgency turned out to be uninformative: TWAP already buys half the order in 30 minutes, so that setting means no risk aversion and every strategy equals TWAP.
+
+**Diagnostic (added after the test results).** The five learned seeds differ a lot:
+- Two seeds roughly **tie HAR**, on validation and test, in both markets (for example BTC test C 1.666 and 1.670 against HAR's 1.668).
+- One seed's training **diverged** in both markets: its variance forecasts were far too high, about 250 times for BTC.
+- The other two seeds in each market were worse than HAR. Three of those four forecast volatility too high, by about 1.6–3.5 times, which makes the planner rush and pay extra impact.
+
+The training-period early-stopping score had already ranked the two good seeds best and flagged the diverged one (holdout loss 13.0 and 90.6, against 2.2–2.3 for BTC and 2.7–2.9 for ETH). Choosing seeds by that score would have roughly *tied* HAR, not beaten it. This was not prespecified, so it is a lesson rather than a result.
+
+**What to take from this:**
+1. **On real prices, volatility forecasting pays.** The seasonal HAR cut the risk-adjusted cost by 14–15% against constant volatility, about three quarters of what perfect hourly knowledge would give. This is the first real-data result in this experiment where a forecast clearly improves a decision.
+2. **The learned world model did not beat the classical benchmark.** Averaged over seeds it was 0.12 bps (about 7%) costlier than HAR in both markets. At its best it matched HAR. Training it reliably was the main obstacle.
+3. **Its surprise carries a sliver of extra information.** Adding the learned model's surprise to HAR improved the forecast slightly in both markets. This is consistent in direction with Lambda's report, but far too small to change decisions.
+4. **The pattern matches Stage 3.** A simple classical model with the right structure (here: long memory plus a time-of-day profile) is hard to beat. A learned model's flexibility has to pay for its data and training costs.
+
 ## Limitations
 
 - **Parameters:** illustrative and uncalibrated. Headroom depends strongly on signal strength and persistence.
@@ -315,8 +373,14 @@ Each is fitted by least squares on the fit period and scored out of sample. Inte
 - **Stage 3 test-seed use:** an aborted launch ran for a few seconds before the reported run and produced no results.
 - **Test seed use:** before the reported run, a code check ran on 500 test hours with deliberately undertrained models, and an aborted first launch computed only the TWAP and true-model test costs. No setting was changed afterwards.
 - **Calibration:** two markets on one venue, one year, one-minute bars, two public signals and linear predictors. The spread is not measured: in this cost model every strategy buys the same total quantity, so the spread is the same for all and does not affect headroom. Market impact cannot be measured from public data.
-- **Scope:** the execution results are synthetic, and the calibration is descriptive. Neither is evidence about live trading.
+- **Stage 4:** real prices are replayed as if our trades did not move them, and impact is assumed. The test covers two markets on one venue over ten months. There is one learned architecture with no tuning, and its training was unstable across seeds. The hour-volatility oracle is a reference, not a strict ceiling for minute-level forecasts. The cost uses realized squared moves as the risk measure.
+- **Scope:** Stages 1–3 are synthetic, the calibration is descriptive, and Stage 4 is an offline replay. None of them is evidence about live trading.
 
 ## Next step
 
-Stages 2 and 3 complete the synthetic comparison of learned and hand-specified models, and the calibration shows that the public one-minute signals tested carry no exploitable drift. Gate C in the [research plan](PLAN.md) decides what comes next. A real-data execution stage with these signals would be expected to show no planning gain. Options include richer or higher-frequency signals, or applying world models where real targets are predictable, such as volatility and risk.
+The execution testbed now gives a consistent answer across simulation and real data:
+- planning on forecasts pays when the target is predictable: drift in simulation, volatility on real prices;
+- the free price signals tested do not predict direction;
+- in every test so far, a well-structured classical model matched or beat the learned world model.
+
+Open directions: more reliable training for the learned model (seed ensembles, divergence checks), richer inputs such as order-book data, or decisions where structure is harder to specify by hand. See the [research plan](PLAN.md).
