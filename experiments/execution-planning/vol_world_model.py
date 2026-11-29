@@ -60,10 +60,10 @@ def minute_inputs(market: Market, s: InputScaling) -> np.ndarray:
 
 
 class VolWorldModel(nn.Module):
-    def __init__(self, hidden: int = 32, latent: int = 16, width: int = 32):
+    def __init__(self, hidden: int = 32, latent: int = 16, width: int = 32, n_inputs: int = N_INPUTS):
         super().__init__()
         self.hidden = hidden
-        self.encoder = nn.GRU(N_INPUTS, hidden, batch_first=True)
+        self.encoder = nn.GRU(n_inputs, hidden, batch_first=True)
         self.to_latent = nn.Linear(hidden, latent)
         self.transition = nn.Sequential(nn.Linear(latent + N_TOD, width), nn.Tanh(), nn.Linear(width, latent))
         self.decoder = nn.Linear(latent + N_TOD, 1)
@@ -114,7 +114,7 @@ def train_vol_model(market: Market, inputs: np.ndarray, fit_p0: np.ndarray, stop
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
     tod_all = tod_features(market.minute_of_day)
-    model = VolWorldModel()
+    model = VolWorldModel(n_inputs=inputs.shape[1])
     with torch.no_grad():
         model.decoder.bias.fill_(float(np.log(np.mean(market.r[fit_p0[:, None] + np.arange(EXPOSED)] ** 2))))
     optimizer = torch.optim.Adam(model.parameters(), lr=lr)

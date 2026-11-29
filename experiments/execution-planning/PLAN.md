@@ -1,6 +1,6 @@
 # Research plan: execution planning with a market model
 
-**Last updated:** 29 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) complete. Stage 4c (order-book inputs) is prespecified below and has not been run. Two further directions follow it, in order: richer inputs such as order-book data, then decisions whose structure is hard to specify by hand. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
+**Last updated:** 29 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) complete. Stage 4c (order-book inputs) complete: a negative result. The next direction is decisions whose structure is hard to specify by hand (Stage 5). This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
 
 ## Question
 
@@ -38,7 +38,7 @@ Because the market is exogenous in Stages 1–4, the only part that can be learn
 | **3** | Same models, plus a fitted regime-aware classical model and a larger learned variant | Misspecified simulator: regime switches, fat-tailed shocks, drifting signal strength | Does learning beat hand-specification when its assumptions are wrong? | **Done** (28 Nov 2026) |
 | **4** | Learned volatility model vs classical volatility models, with a risk-aware planner | Real crypto market data (Binance BTCUSDT, ETHUSDT), with chronological splits | Do volatility forecasts, and learned ones in particular, make risk-aware execution cheaper on real prices? | **Done** (28 Nov 2026) |
 | **4b** | Stage 4's learned model with a more reliable training recipe | Fresh real data: three new markets in 2026, and BTCUSDT/ETHUSDT in November 2026 | With reliable training, does the learned model beat or match the best classical model? | **Done** (29 Nov 2026) |
-| **4c** | Stage 4b's learned model with and without order-book inputs; a classical model given the same book data | Fresh real data: three futures markets not used before, 2026 | Do order-book inputs improve the learned world model, and does it use them better than a classical model? | Prespecified (29 Nov 2026) |
+| **4c** | Stage 4b's learned model with and without order-book inputs; a classical model given the same book data | Fresh real data: three futures markets not used before, 2026 | Do order-book inputs improve the learned world model, and does it use them better than a classical model? | **Done** (29 Nov 2026) |
 | **5** | Action-conditioned learned model; the planner searches candidate plans | Simulator with market impact | Can a model learn how our trades move the market, and does planning with it help? | Planned |
 | Secondary | Model-free PPO (HRT-style) | As in Stages 2–3 | Is it better to plan with a model or to learn a policy directly? | Planned |
 
@@ -277,13 +277,15 @@ Registered on 29 November 2026, before any Stage 4c code was run. Changes after 
 - Hour-volatility oracle (not achievable).
 
 **Hypotheses** (pooled over the markets that pass Gate V; paired per-hour differences in C at urgency 15; 95% intervals from a block bootstrap over calendar days):
-- **B1 (primary):** learned with book − learned without book < 0. Order-book inputs improve the learned world model.
-- **B2:** learned with book − best classical < 0.
-- **B3:** HAR-X − HAR < 0. Order-book data helps a classical model.
-- **B4:** (learned with book − learned without book) − (HAR-X − HAR) < 0. The learned model extracts more from the book data than the classical model does.
+- **B1 (primary):** learned with book − learned without book < 0. Order-book inputs improve the learned world model. *Result: not supported. +0.0115 bps [+0.0093, +0.0138]: the book inputs made the learned model slightly worse (equivalent within ±2%).*
+- **B2:** learned with book − best classical < 0. *Result: not supported. +0.0019 bps [−0.0040, +0.0095] against the seasonal EWMA, the best classical model in all three markets (equivalent within ±2%).*
+- **B3:** HAR-X − HAR < 0. Order-book data helps a classical model. *Result: not supported. +0.0014 bps [+0.0007, +0.0021].*
+- **B4:** (learned with book − learned without book) − (HAR-X − HAR) < 0. The learned model extracts more from the book data than the classical model does. *Result: not supported. +0.0102 bps [+0.0083, +0.0121].*
 - **Reported:** per market, urgency 5, QLIKE, and the equivalence check of Stage 4b (90% interval within ±2% of the comparator's cost) for B1 and B2.
 
 **Protocol:** test hours are used once. Validation hours are used for Gate V, the classical model choice and code checks. 2,000 day-block bootstrap resamples. Raw data and model weights are git-ignored.
+
+**Deviation (implementation detail):** six daily depth files are missing from the public archive (DOGEUSDT and ADAUSDT on 18 April 2024, LINKUSDT on 13 July 2023, and all three markets on 8 October 2026). These days count as missing book data, so the affected hours are excluded for every strategy, as the hour-exclusion rule above prescribes.
 
 ## Decision gates
 
@@ -326,6 +328,10 @@ A post-hoc diagnostic traced the learned model's shortfall to unstable training:
 ## Stage 4b summary
 
 With gradient clipping, no learned seed diverged (0 of 30). On three markets not used before (SOLUSDT, XRPUSDT, BNBUSDT; 21,888 test hours in 2026), the learned volatility model + planner was cheaper than the seasonal HAR + planner by 0.0115 bps [0.0077, 0.0161]. That is reliably better (R1) but practically equivalent (R2): about 0.8% of the cost. It was better in each market and in BTCUSDT/ETHUSDT in November 2026. A plain average of all seeds did as well as the selected, calibrated ensemble (R4). The earlier shortfall therefore came from unstable training, not from a weaker model class. Full details are in the [experiment README](README.md).
+
+## Stage 4c summary
+
+Gate V passed in three futures markets not used before (DOGEUSDT, ADAUSDT, LINKUSDT), and the seasonal EWMA was the best classical model in each. On 21,708 test hours in 2026, adding order-book depth inputs made the learned volatility model + planner slightly *costlier*, by 0.0115 bps [0.0093, 0.0138] (B1 not supported); its forecasts were also worse in every market. The same book data did not help the classical HAR either (B3 not supported). A post-hoc check (not prespecified) found the book depth levels drifted 2–4 standard deviations above their fitting-period range by 2026 in two markets, which is a plausible but unproven explanation. Another post-hoc check found the learned model *without* book inputs cheaper than the seasonal EWMA by 0.0096 bps [0.0013, 0.0162], consistent with Stage 4b. Full details are in the [experiment README](README.md).
 
 ## Scope and assumptions
 

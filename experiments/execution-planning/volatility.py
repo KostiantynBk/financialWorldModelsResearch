@@ -270,6 +270,7 @@ def fit_har(market: Market, u: np.ndarray, features: np.ndarray, months: list) -
     in_months = np.isin(month_of(market.minute[i]), months) & np.isin(month_of(market.minute[i + HAR_TARGET]), months)
     complete = missing[i + HAR_TARGET + 1] - missing[i - HISTORY + 1] == 0
     i = i[in_months & complete]
+    i = i[np.isfinite(features[i]).all(axis=1) & np.isfinite(target[i])]  # Stage 4c: book regressors may be missing
     coef, resid_var = ols(features[i], _log_floor(target[i], floor))
     return HAR(coef, resid_var)
 
