@@ -442,7 +442,7 @@ The book inputs also made the learned model's forecasts worse (higher QLIKE) and
 
 **Post-hoc checks** (added after seeing the results; not prespecified):
 1. **Without book inputs, the learned model beat the seasonal EWMA**: −0.0096 bps [−0.0162, −0.0013] pooled. Per market: DOGE −0.011, ADA −0.006, LINK −0.012; only LINK's interval excludes zero on its own. This repeats Stage 4b's narrow win on fresh markets.
-2. **The depth inputs drifted.** These markets' order books deepened over time. By 2026, standardized log depth was 2.2–3.9 standard deviations above its fitting-period mean in DOGE and ADA, and about 0.5 in LINK. So the learned model saw depth levels outside its training range. ADA drifted most and was hurt most, but DOGE also drifted strongly and was hurt little. Drift is therefore a plausible explanation, not a demonstrated one.
+2. **The depth inputs drifted.** These markets' order books deepened over time. By 2026, standardized log depth was 2.2–3.9 standard deviations above its fitting-period mean in DOGE and ADA, and about 0.5 in LINK. These are shifts in the mean, not evidence that the inputs left the training range. ADA drifted most and was hurt most, but DOGE also drifted strongly and was hurt little, so whether drift caused the loss is untested.
 
 **What to take from this:**
 1. **Order-book depth, as specified here, did not help either kind of model.** This is a negative result for the idea that richer inputs give the learned model an edge on this task.
@@ -474,4 +474,4 @@ The execution testbed now gives a consistent answer across simulation and real d
 - a well-structured classical model is hard to beat. The learned world model lost when its training was unstable (Stage 4), and won only narrowly once training was stable (Stages 4b and 4c);
 - richer inputs did not change that: order-book depth helped neither the learned nor the classical model (Stage 4c).
 
-Next: decisions whose structure is hard to specify by hand. So far our trades never moved the market, so only the market forecast could be learned. Stage 5 adds market impact, so a model must learn how our own actions change what we observe, and the planner must search over candidate plans. See the [research plan](PLAN.md).
+Next: decisions whose structure is hard to specify by hand. So far our trades never moved the market, so only the market forecast could be learned. Stage 5 adds market impact. It starts with a go/no-go test without learning: is there a "buy now or wait 5 minutes" choice worth modeling, even for a planner given the true impact law? Only if so does it test a learned model of our own impact. See the [research plan](PLAN.md).
