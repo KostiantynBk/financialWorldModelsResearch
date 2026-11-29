@@ -1,6 +1,6 @@
 # Research plan: execution planning with a market model
 
-**Last updated:** 29 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) complete. Stage 4c (order-book inputs) complete: a negative result. Stage 5 (our trades move the price; a model of that response is needed to schedule well) is prespecified below and has not been run. It starts with a go/no-go test that needs no neural training. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
+**Last updated:** 29 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) complete. Stage 4c (order-book inputs) complete: a negative result. Stage 5a (the go/no-go test for Stage 5, in which our trades move the price) complete: the gate was not passed, so Stage 5 stopped before any learning, and Stage 5b was not run. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
 
 ## Question
 
@@ -39,8 +39,8 @@ Because the market is exogenous in Stages 1–4, the only part that can be learn
 | **4** | Learned volatility model vs classical volatility models, with a risk-aware planner | Real crypto market data (Binance BTCUSDT, ETHUSDT), with chronological splits | Do volatility forecasts, and learned ones in particular, make risk-aware execution cheaper on real prices? | **Done** (28 Nov 2026) |
 | **4b** | Stage 4's learned model with a more reliable training recipe | Fresh real data: three new markets in 2026, and BTCUSDT/ETHUSDT in November 2026 | With reliable training, does the learned model beat or match the best classical model? | **Done** (29 Nov 2026) |
 | **4c** | Stage 4b's learned model with and without order-book inputs; a classical model given the same book data | Fresh real data: three futures markets not used before, 2026 | Do order-book inputs improve the learned world model, and does it use them better than a classical model? | **Done** (29 Nov 2026) |
-| **5a** | No learning: a planner given the true impact law, a fitted liquidity-recovery rule, fixed schedules | Real prices replayed, plus a known simulated impact-and-recovery process | Is there a "buy now or wait 5 minutes" choice worth modeling? Go/no-go for 5b | Prespecified (29 Nov 2026) |
-| **5b** | Action-conditioned learned model vs fitted classical models, including one with the correct structure; the planner searches candidate plans | Same, on held-out paths | Does a learned model of our own impact earn its complexity? | Only if 5a passes |
+| **5a** | No learning: a planner given the true impact law, a fitted liquidity-recovery rule, fixed schedules | Real prices replayed, plus a known simulated impact-and-recovery process | Is there a "buy now or wait 5 minutes" choice worth modeling? Go/no-go for 5b | **Done** (29 Nov 2026): gate not passed |
+| **5b** | Action-conditioned learned model vs fitted classical models, including one with the correct structure; the planner searches candidate plans | Same, on held-out paths | Does a learned model of our own impact earn its complexity? | Not run (Gate S not passed) |
 | **5c** | Take now or wait, against a spread-and-depth rule | Real executable quotes and trades, fresh dates | Does the choice hold up on real order-book data? | Planned |
 | Secondary | Model-free PPO (HRT-style) | As in Stages 2–3 | Is it better to plan with a model or to learn a policy directly? | Planned |
 
@@ -348,6 +348,10 @@ All planners share one liquidity forecast: for each horizon h, log m<sub>t+h</su
 
 Each difference must have a paired 95% interval excluding zero and be at least 0.10 bps. That absolute floor is frozen in advance at five times the planner-check tolerance. If either condition fails, Stage 5 stops after 5a: even a known impact law would not leave enough of a scheduling choice to justify learning it.
 
+*Result: not passed on both criteria.* True-law planner − TWAP = −0.129 bps [−0.137, −0.121], a gain of 1.9%; true-law planner − fitted rule = −0.019 bps [−0.024, −0.014], a gain of 0.3%. The planner check passed (gap to the exact optimum below 10⁻¹⁴ bps).
+
+**Deviation (bug fix):** in the first gate run, one log hour per market had an undefined liquidity factor (15 minutes of zero volume and zero price change: 0 divided by 0). In BTCUSDT that hour was sampled into the logs, so the fitted rule's strength was undefined. Such hours are now excluded from the logs. The rerun on the same validation hours reproduced the TWAP comparison exactly; both runs fail the gate.
+
 ### Stage 5b: does learning earn its complexity? (only if Gate S passes)
 
 The criteria below are fixed now. Architecture and training details will be added before any Stage 5b model is trained and before test hours are used.
@@ -421,6 +425,10 @@ With gradient clipping, no learned seed diverged (0 of 30). On three markets not
 ## Stage 4c summary
 
 Gate V passed in three futures markets not used before (DOGEUSDT, ADAUSDT, LINKUSDT), and the seasonal EWMA was the best classical model in each. On 21,708 test hours in 2026, adding order-book depth inputs made the learned volatility model + planner slightly *costlier*, by 0.0115 bps [0.0093, 0.0138] (B1 not supported); its forecasts were also worse in every market. The same book data did not help the classical HAR either (B3 not supported). A post-hoc check (not prespecified) found that by 2026 the mean depth levels in two markets were 2–4 fitting-period standard deviations above their fitting-period means. That is a shift in the mean, not evidence that inputs left the training range, and whether it caused the loss is untested. Another post-hoc check found the learned model *without* book inputs cheaper than the seasonal EWMA by 0.0096 bps [0.0013, 0.0162], consistent with Stage 4b. Full details are in the [experiment README](README.md).
+
+## Stage 5a summary
+
+With a known simulated impact-and-recovery process on replayed BTCUSDT and ETHUSDT prices, the "buy now or wait 5 minutes" choice was worth little. Even a planner given the true impact law cut the impact cost by only 1.9% against TWAP (0.13 bps), and a fitted two-parameter liquidity-recovery rule got within 0.3% of it. Most of the gain came from a fixed schedule shape; reacting to current liquidity added 0.017 bps. Knowing future liquidity in hindsight would be worth about four times as much, so the remaining value lies in forecasting liquidity, not in modeling our own impact. Gate S was not passed, and Stage 5 stopped before any learned model was trained. In the exploratory map of nine impact worlds, both gate thresholds were met together in 0 of 9. Full details are in the [experiment README](README.md).
 
 ## Scope and assumptions
 
