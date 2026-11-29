@@ -46,10 +46,15 @@ def relative_interval(base, other, day, n_boot=2000, seed=0):
 # ---------------------------------------------------------------- Gate V (validation hours)
 
 def gate():
+    write_gate(gate_markets(SYMBOLS), "stage4_gate")
+
+
+def gate_markets(symbols, loader=load_market):
+    """Gate V and the best classical model for each market, on validation hours."""
     out = {}
-    for symbol in SYMBOLS:
+    for symbol in symbols:
         t0 = time.time()
-        market = load_market(symbol)
+        market = loader(symbol)
         setup = classical_setup(market)
         val = hour_starts(market, VALIDATION)
         day = day_of(market, val)
@@ -73,8 +78,12 @@ def gate():
               f"{100 * improvement[2]:.1f}] -> {'PASS' if passed else 'fail'}; best classical {best}; "
               f"costs " + ", ".join(f"{n} {c.mean():.4f}" for n, c in costs.items()) + f" ({time.time() - t0:.0f}s)",
               flush=True)
-    (RESULTS / "stage4_gate.json").write_text(json.dumps(out, indent=1))
-    with (RESULTS / "stage4_gate.csv").open("w", newline="") as f:
+    return out
+
+
+def write_gate(out, stem):
+    (RESULTS / f"{stem}.json").write_text(json.dumps(out, indent=1))
+    with (RESULTS / f"{stem}.csv").open("w", newline="") as f:
         writer = csv.writer(f)
         writer.writerow(["market", "validation_hours", "lambda_primary", "constant_cost", "oracle_cost", "ewma_cost",
                          "har_cost", "twap_cost", "oracle_improvement", "low", "high", "passed", "best_classical"])

@@ -1,6 +1,6 @@
 # Research plan: execution planning with a market model
 
-**Last updated:** 28 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) is prespecified below and has not been run. Two further directions follow it, in order: richer inputs such as order-book data, then decisions whose structure is hard to specify by hand. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
+**Last updated:** 29 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) complete. Two further directions follow it, in order: richer inputs such as order-book data, then decisions whose structure is hard to specify by hand. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
 
 ## Question
 
@@ -37,7 +37,7 @@ Because the market is exogenous in Stages 1–4, the only part that can be learn
 | **2** | **Learned world model:** a small recurrent neural predictor; plus a fitted hand-specified model as the classical baseline | Same simulator | Can a learned model match the classical model when the classical assumptions hold? How much data does it need? | **Done** (27 Nov 2026) |
 | **3** | Same models, plus a fitted regime-aware classical model and a larger learned variant | Misspecified simulator: regime switches, fat-tailed shocks, drifting signal strength | Does learning beat hand-specification when its assumptions are wrong? | **Done** (28 Nov 2026) |
 | **4** | Learned volatility model vs classical volatility models, with a risk-aware planner | Real crypto market data (Binance BTCUSDT, ETHUSDT), with chronological splits | Do volatility forecasts, and learned ones in particular, make risk-aware execution cheaper on real prices? | **Done** (28 Nov 2026) |
-| **4b** | Stage 4's learned model with a more reliable training recipe | Fresh real data: three new markets in 2026, and BTCUSDT/ETHUSDT in November 2026 | With reliable training, does the learned model beat or match the best classical model? | Prespecified (29 Nov 2026) |
+| **4b** | Stage 4's learned model with a more reliable training recipe | Fresh real data: three new markets in 2026, and BTCUSDT/ETHUSDT in November 2026 | With reliable training, does the learned model beat or match the best classical model? | **Done** (29 Nov 2026) |
 | **5** | Action-conditioned learned model; the planner searches candidate plans | Simulator with market impact | Can a model learn how our trades move the market, and does planning with it help? | Planned |
 | Secondary | Model-free PPO (HRT-style) | As in Stages 2–3 | Is it better to plan with a model or to learn a policy directly? | Planned |
 
@@ -228,12 +228,13 @@ Registered on 29 November 2026, before any Stage 4b code was run. Changes after 
 **Hypotheses:**
 - **R1 (primary):** pooled over the new markets that pass Gate V, the learned model v2 + planner has a lower mean risk-adjusted cost than the best classical model + planner on test hours, at urgency 15.
   - Paired per-hour differences are pooled across markets. The 95% interval comes from a block bootstrap over calendar days, where each block holds that day's hours in all pooled markets.
-  - *Supported* if the interval lies below zero.
-- **R2 (secondary, equivalence):** the pooled 90% interval of the same difference lies within ±2% of the best classical model's pooled mean cost. That would make the two practically equivalent.
-- **R3 (secondary):** the same comparison for each new market separately, and pooled over BTCUSDT and ETHUSDT in November 2026. November has only about 670 hours per market, so it is underpowered by design.
+  - *Supported* if the interval lies below zero. *Result: supported, −0.0115 bps [−0.0161, −0.0077].*
+- **R2 (secondary, equivalence):** the pooled 90% interval of the same difference lies within ±2% of the best classical model's pooled mean cost. That would make the two practically equivalent. *Result: equivalent (90% interval [−0.0151, −0.0082] within ±0.029).*
+- **R3 (secondary):** the same comparison for each new market separately, and pooled over BTCUSDT and ETHUSDT in November 2026. November has only about 670 hours per market, so it is underpowered by design. *Result: better in every new market; November −0.035 bps [−0.051, −0.022].*
 - **R4 (reliability):**
   - the number of diverged seeds, defined as an early-stopping loss more than 1.5 times the median of that market's seeds, compared with Stage 4 (2 of 10);
   - the pooled cost difference between the v2 ensemble and the all-seed ablation.
+  - *Result: 0 of 30 seeds diverged; ensemble − ablation +0.0009 bps [+0.0002, +0.0019], so selection and calibration did not help.*
 - **Reported:** QLIKE for every forecaster; urgency 5; costs by market.
 
 **Protocol:** test periods are used once, by the final run. Validation hours are used for Gate V, the classical model choice and code checks. Intervals come from 2,000 day-block bootstrap resamples. Raw data and model weights are git-ignored.
@@ -275,6 +276,10 @@ Gate V passed on validation hours: perfect hourly volatility knowledge would cut
 The learned volatility model + planner was 0.12 bps costlier than HAR in both markets (V2 not supported). Its forecasts were also worse (V1 not supported). Its surprise added a statistically detectable but tiny improvement to HAR's forecasts (V4).
 
 A post-hoc diagnostic traced the learned model's shortfall to unstable training: one seed diverged in both markets, and most of the others over-forecast volatility. The two seeds with the best training-period holdout score roughly tied HAR. Full details are in the [experiment README](README.md).
+
+## Stage 4b summary
+
+With gradient clipping, no learned seed diverged (0 of 30). On three markets not used before (SOLUSDT, XRPUSDT, BNBUSDT; 21,888 test hours in 2026), the learned volatility model + planner was cheaper than the seasonal HAR + planner by 0.0115 bps [0.0077, 0.0161]. That is reliably better (R1) but practically equivalent (R2): about 0.8% of the cost. It was better in each market and in BTCUSDT/ETHUSDT in November 2026. A plain average of all seeds did as well as the selected, calibrated ensemble (R4). The earlier shortfall therefore came from unstable training, not from a weaker model class. Full details are in the [experiment README](README.md).
 
 ## Scope and assumptions
 

@@ -106,8 +106,11 @@ def _nll(model, inputs, tod_all, r, p0, times):
 
 def train_vol_model(market: Market, inputs: np.ndarray, fit_p0: np.ndarray, stop_p0: np.ndarray, seed: int,
                     max_steps: int = 3000, batch_size: int = 64, times_per_batch: int = 8, lr: float = 3e-3,
-                    eval_every: int = 50, patience: int = 8, n_stop: int = 1500):
-    """Adam on fit hours; early stopping on the stop hours' likelihood at decision times 0, 15, 30, 45."""
+                    eval_every: int = 50, patience: int = 8, n_stop: int = 1500, clip_norm: float | None = None):
+    """Adam on fit hours; early stopping on the stop hours' likelihood at decision times 0, 15, 30, 45.
+
+    clip_norm (Stage 4b) clips the gradient norm; None (Stage 4) leaves training unchanged.
+    """
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
     tod_all = tod_features(market.minute_of_day)
@@ -131,6 +134,8 @@ def train_vol_model(market: Market, inputs: np.ndarray, fit_p0: np.ndarray, stop
         loss = _nll(model, inputs, tod_all, market.r, p0, times)
         optimizer.zero_grad()
         loss.backward()
+        if clip_norm is not None:
+            torch.nn.utils.clip_grad_norm_(model.parameters(), clip_norm)
         optimizer.step()
         step += 1
         if step % eval_every == 0:
@@ -160,6 +165,28 @@ class LearnedVolForecaster:
         with torch.no_grad():
             logvar = self.model.rollout(self.states[:, t], self.tod[:, t:])
         return torch.exp(logvar).double().numpy()
+
+
+class EnsembleVolForecaster:
+    """Stage 4b: average of member forecasters' variances, times a level-calibration scale."""
+
+    def __init__(self, members: list, scale: float = 1.0):
+        self.members, self.scale = members, scale
+
+    def prepare(self, market, p0):
+        for member in self.members:
+            member.prepare(market, p0)
+
+    def forecast(self, t):
+        return self.scale * np.mean([member.forecast(t) for member in self.members], axis=0)
+
+
+def level_scale(forecaster, market: Market, p0: np.ndarray, times=(0, 15, 30, 45)) -> float:
+    """QLIKE-optimal multiplicative scale: mean of realized over forecast total variance of the remaining moves."""
+    forecaster.prepare(market, p0)
+    moves2 = market.r[p0[:, None] + np.arange(EXPOSED)] ** 2
+    ratios = [moves2[:, t:].sum(axis=1) / forecaster.forecast(t).sum(axis=1) for t in times]
+    return float(np.mean(ratios))
 
 
 def one_step_variances(model: VolWorldModel, inputs: np.ndarray, market: Market, p0: np.ndarray,

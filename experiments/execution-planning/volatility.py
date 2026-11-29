@@ -12,12 +12,15 @@ Conventions (one UTC clock hour = one episode):
   using only data up to minute p0 + t - 1.
 """
 
+import hashlib
+import urllib.request
+import zipfile
 from dataclasses import dataclass
 
 import numpy as np
 from scipy.signal import lfilter
 
-from calibrate_crypto import imbalance, last_return, load, log_price_bps
+from calibrate_crypto import CACHE, download, imbalance, last_return, log_price_bps, parse_klines, to_bars
 
 KAPPA = 30.0  # temporary impact, bps, as in Stages 1-3
 N = 60  # decision times per hour
@@ -68,8 +71,34 @@ class Market:
         return self.minute % 1440
 
 
-def load_market(symbol: str) -> Market:
-    bars = load(symbol, TRAIN + VALIDATION + TEST)
+DAILY_URL = "https://data.binance.vision/data/spot/daily/klines"
+
+
+def download_daily(symbol: str, day: str):
+    """Fetch one daily file (once) and verify its published SHA-256 checksum (Stage 4b, November 2026)."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    name = f"{symbol}-1m-{day}.zip"
+    path = CACHE / name
+    if not path.exists():
+        url = f"{DAILY_URL}/{symbol}/1m/{name}"
+        data = urllib.request.urlopen(url, timeout=120).read()
+        expected = urllib.request.urlopen(url + ".CHECKSUM", timeout=60).read().decode().split()[0]
+        if hashlib.sha256(data).hexdigest() != expected:
+            raise ValueError(f"checksum mismatch for {name}")
+        path.write_bytes(data)
+    return path
+
+
+def _file_rows(path) -> np.ndarray:
+    with zipfile.ZipFile(path) as z:
+        return parse_klines(z.read(z.namelist()[0]).decode())
+
+
+def load_market(symbol: str, days=()) -> Market:
+    """All Stage 4 months, plus optional daily files (`days`, 'YYYY-MM-DD'). Without days this equals Stage 4's data."""
+    rows = [_file_rows(download(symbol, m)) for m in TRAIN + VALIDATION + TEST]
+    rows += [_file_rows(download_daily(symbol, d)) for d in days]
+    bars = to_bars(np.vstack(rows))
     return Market(symbol, bars.minute, last_return(log_price_bps(bars.close)), np.log1p(bars.volume),
                   imbalance(bars.volume, bars.taker_buy), bars.observed)
 
