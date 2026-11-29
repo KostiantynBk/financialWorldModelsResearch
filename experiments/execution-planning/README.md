@@ -1,6 +1,6 @@
 # Execution planning with a market model
 
-**Status:** Stage 1 (simulator checks and planning headroom) completed on 25 November 2026. Stage 2 (a learned world model and a fitted classical model) completed on 27 November 2026. Stage 3 (markets that break the classical model's assumptions) completed on 28 November 2026. A calibration on real crypto data (28 November 2026) found no measurable predictability in the public signals tested. Stage 4 (28 November 2026) tested learned and classical volatility forecasts for risk-aware execution on real prices, Stage 4b (29 November 2026) re-tested a more reliable learned model on fresh data, and Stage 4c (29 November 2026) tested order-book inputs. All simulation results come from a synthetic market with illustrative parameters. They say nothing about real markets or live trading. The staged [research plan](PLAN.md) is updated as results arrive.
+**Status:** Stage 1 (simulator checks and planning headroom) completed on 25 November 2026. Stage 2 (a learned world model and a fitted classical model) completed on 27 November 2026. Stage 3 (markets that break the classical model's assumptions) completed on 28 November 2026. A calibration on real crypto data (28 November 2026) found no measurable predictability in the public signals tested. Stage 4 (28 November 2026) tested learned and classical volatility forecasts for risk-aware execution on real prices, Stage 4b (29 November 2026) re-tested a more reliable learned model on fresh data, Stage 4c (29 November 2026) tested order-book inputs. Stage 5a (29 November 2026) asked whether, when our own trades move the price, a "buy now or wait" choice is worth modeling; it was not, so Stage 5 stopped before any learning. All simulation results come from a synthetic market with illustrative parameters. They say nothing about real markets or live trading. The staged [research plan](PLAN.md) is updated as results arrive.
 
 **Terminology:** Stage 1's planner uses a *hand-specified model*: our own equations with the simulator's true parameters. In this repository, *world model* means a model learned from data; the first learned model is tested in Stage 2.
 
@@ -77,7 +77,7 @@ It is trained self-supervised to predict future observations at all horizons by 
 ```bash
 cd experiments/execution-planning
 pip install -r requirements.txt
-python -m pytest -q        # 51 correctness tests
+python -m pytest -q        # 60 correctness tests
 python run_stage1.py       # about 3 minutes on a laptop CPU; writes results/
 python run_stage2.py       # about 23 minutes on a laptop CPU; writes results/stage2*
 python probe_stage2.py     # about 30 minutes; Stage 2 supplement, writes results/stage2_probe*
@@ -93,6 +93,8 @@ python run_stage4.py diagnose  # post-hoc per-seed diagnostic
 python run_stage4b.py gate     # Stage 4b: new markets (downloads about 300 MB more); then train SYMBOL SEED (seeds 0-5), then test
 python run_stage4c.py gate     # Stage 4c: futures bars + order-book depth (downloads about 2 GB more, ~4,000 files); then
                                # train SYMBOL plain|book SEED (seeds 0-5, about 5 minutes each), then test
+python run_stage5a.py gate     # Stage 5a: now-or-wait go/no-go on validation hours, about 12 minutes
+python run_stage5a.py map      # exploratory map of nine simulated impact worlds, about 50 minutes
 ```
 
 Tested with Python 3.14, NumPy 2.4, SciPy 1.17, PyTorch 2.12 (CPU) and pytest 9.1. Seeds: Stage 1 training 101 (10,000 episodes) and validation 202 (20,000 episodes). Stage 2 training seeds 101–105 (one per run) and test seed 303 (20,000 episodes), first used in Stage 2.
@@ -113,6 +115,7 @@ Tested with Python 3.14, NumPy 2.4, SciPy 1.17, PyTorch 2.12 (CPU) and pytest 9.
 - Stage 4: the planner matches the closed-form constant-volatility schedule, solves its linear system exactly and never sells; zero risk aversion gives TWAP; the cost accounting identity holds; hours with missing data are excluded; no forecaster (EWMA, HAR, learned, learned one-step) uses future data; QLIKE is zero for a perfect forecast.
 - Stage 4b: the ensemble averages and scales member forecasts; the level calibration is the QLIKE-optimal scale; clipped training stays finite; daily files merge with monthly ones; pooled intervals use shared day blocks.
 - Stage 4c: the depth parser handles both archive formats, missing bands and duplicate snapshots; each minute keeps the latest snapshot and carries it forward at most 5 minutes; book features and the completeness filter are correct; HAR-X's rolling means require a full window; book inputs are standardized with missing values set to zero; a day missing from the archive counts as missing book data, while other download errors still stop the run.
+- Stage 5a: every schedule completes the order without selling, and always-now is TWAP; the vectorized impact cost matches a minute-by-minute simulation; the planner's cost estimates match direct simulation from a mid-hour state; the planner finds the exact optimum in a deterministic world and does not look ahead; calibration sets TWAP's cost; the fitted recovery rule recovers a known law; the liquidity factor is 1 in a steady market and uses only the past; the logs skip hours with an undefined liquidity factor.
 
 ## Stage 1 results
 
@@ -449,6 +452,75 @@ The book inputs also made the learned model's forecasts worse (higher QLIKE) and
 2. **Not tested:** depth features made stationary (for example, depth relative to its trailing average) or finer time scales. Any retry must use fresh data, because this result now motivates it.
 3. **The stable learned model again edged the best classical model** when given the standard inputs (post hoc, about 0.7% of the cost).
 
+## Stage 5a results: is a "buy now or wait" choice worth modeling?
+
+Prespecified in the [plan](PLAN.md#stage-5-prespecification) before any Stage 5 code was written. Full tables are in [results/stage5a.md](results/stage5a.md); the exploratory map is in [results/stage5a_map.md](results/stage5a_map.md).
+
+**Why.** In Stages 1–4c our trades never moved the price, so only the market forecast could be learned. Stage 5 asks whether a model of how our own trades move the price (an action-conditioned world model) is worth having. Before training anything, Stage 5a checks whether there is a decision worth modeling: even a planner given the true impact law must beat simple execution by a material margin.
+
+**Setup:**
+- **Market:** real BTCUSDT and ETHUSDT one-minute prices and volumes, replayed; 8,832 validation hours (July to December 2025).
+- **Our impact (simulated, known):** our purchases push the price up, and the push decays. In the main world S, impact is larger when liquidity is poor (a square-root-law factor from the last 15 minutes' volatility and volume). Half of each push recovers with a 2-minute half-life, half with a 30-minute half-life. The control world C has linear impact, one 5-minute recovery and constant liquidity.
+- **The choice:** buy one unit within an hour in twelve 5-minute blocks. At each block, buy an equal share of what remains *now*, or *wait* 5 minutes. The last block completes the order, so every strategy finishes the same order by the same deadline.
+- **Strategies:**
+  - TWAP;
+  - the best fixed now/wait schedule;
+  - a planner given the true law, which forecasts future liquidity;
+  - the same planner with a fitted liquidity-recovery rule (Obizhaeva–Wang: linear impact, one exponential recovery, constant liquidity), fitted to 3,000 randomized execution hours per market;
+  - the hindsight optimum, which knows future liquidity (not achievable).
+
+**Results in world S** (impact cost attributable to our trading, bps per order, lower is better; 95% intervals):
+
+| Strategy | Impact cost | Difference vs TWAP |
+|---|---:|---|
+| TWAP (always now) | 6.940 | — |
+| Best fixed schedule | 6.827 | −0.113 |
+| Fitted liquidity-recovery rule + planner | 6.830 | −0.110 [−0.116, −0.104] |
+| **True-law planner** | **6.811** | −0.129 [−0.137, −0.121] |
+| Hindsight optimum (not achievable) | 6.436 | −0.504 [−0.520, −0.489] |
+
+**Gate S: not passed, on both criteria.**
+- vs TWAP, the true-law planner was 1.9% cheaper; the prespecified minimum was 5%.
+- vs the fitted rule, it was 0.3% cheaper (−0.019 bps [−0.024, −0.014]); the minimum was 3%.
+
+As prespecified, Stage 5 stops here. No learned impact model was trained (Stage 5b not run).
+
+**When the cheaper choice flips:**
+- **Early in the hour** (blocks 1–4), the true-law planner almost never waits: waiting forces expensive catch-up later, by about 0.1 bps in expectation.
+- **In the middle and late blocks**, it waits 19–49% of the time, more often when trading is currently costly. In the middle blocks, it waited in 19% of the most liquid fifth of decisions and 49% of the least liquid fifth.
+- **Each choice is worth little:** the expected cost difference between now and wait averaged 0.058 bps per decision.
+
+**What choosing correctly is worth:**
+- **Most of the gain is the schedule's shape, not reacting to the market.** A fixed schedule that pauses in three late blocks gets 0.113 of the 0.129 bps. Reacting to current liquidity adds 0.017 bps [0.011, 0.022].
+- **A simple fitted rule gets nearly all of it.** The Obizhaeva–Wang rule ignores liquidity and has the wrong recovery shape, yet it comes within 0.019 bps of the true-law planner.
+- **The larger value is in forecasting liquidity.** Knowing future liquidity in hindsight would be worth 0.504 bps (7.3%), about four times what the true-law planner achieves.
+
+**Control world C:** the planner matched the exact optimum, found by enumerating all 2,048 schedules (gap below 10⁻¹⁴ bps). The fitted rule, which has the correct form there, matched it too. All gained 1.6% over TWAP from the schedule's shape alone.
+
+**Exploratory map** (not part of the gate): the true-law planner's gains across nine worlds, varying how strongly impact depends on liquidity (α) and how fast it recovers. The gate's two thresholds were met together in 0 of the 9 worlds. Slower recovery made the schedule matter more against TWAP: with a single 30-minute recovery the true-law planner was 5.0–5.9% cheaper. But the fitted rule stayed within 0.5% of the true-law planner in every world. Stronger dependence on liquidity added 0.5–0.9 percentage points to the true-law planner's gain but widened the hindsight gap far more (to 13% with a single 30-minute recovery and α = 1), value that no forecast-based strategy captured.
+
+| Recovery | Liquidity exponent α | TWAP cost | Gain vs TWAP | Gain vs fitted rule | Share waiting |
+|---|---:|---:|---:|---:|---:|
+| single 5 min | 0 | 5.00 | 1.6% | 0.0% | 18% |
+| single 5 min | 0.5 | 5.79 | 1.8% | 0.1% | 17% |
+| single 5 min | 1 | 6.94 | 2.1% | 0.2% | 19% |
+| two-timescale 2/30 min | 0 | 5.00 | 1.4% | 0.2% | 18% |
+| two-timescale 2/30 min | 0.5 | 5.79 | 1.6% | 0.2% | 24% |
+| two-timescale 2/30 min | 1 | 6.94 | 1.9% | 0.3% | 26% |
+| single 30 min | 0 | 5.00 | 5.0% | 0.2% | 36% |
+| single 30 min | 0.5 | 5.79 | 5.3% | 0.1% | 40% |
+| single 30 min | 1 | 6.94 | 5.9% | 0.5% | 44% |
+
+**Deviation (bug fix):** in the first gate run, one log hour per market had an undefined liquidity factor: 15 minutes of zero volume and zero price change gave 0 divided by 0. In BTCUSDT that hour was among the sampled logs, so the fitted rule's strength was undefined. The fix excludes such hours from the logs, and a test was added. The rerun used the same validation hours and reproduced the TWAP comparison exactly; the fitted-rule comparison went from a meaningless 39% to 0.3%. Both runs fail the gate.
+
+**What to take from this:**
+1. **Under this impact model, the "now or wait" choice is not worth a learned model.** Even perfect knowledge of the impact law beats TWAP by under 2%, and a two-parameter fitted rule gets nearly all of that.
+2. **The value that exists is in predicting liquidity.** That is a market forecast, the kind of problem where Stages 4–4c found well-built classical models hard to beat, rather than a model of our own impact.
+3. **Caveats:**
+   - Impact is simulated, from one family of laws with parameters we chose; the map varies them.
+   - The planner is risk-neutral. Waiting raised the tail of the full shortfall (95% CVaR 90.4 bps against 85.6 for TWAP).
+   - Decisions are 5-minute blocks with equal shares, in two markets.
+
 ## Limitations
 
 - **Parameters:** illustrative and uncalibrated. Headroom depends strongly on signal strength and persistence.
@@ -464,7 +536,8 @@ The book inputs also made the learned model's forecasts worse (higher QLIKE) and
 - **Calibration:** two markets on one venue, one year, one-minute bars, two public signals and linear predictors. The spread is not measured: in this cost model every strategy buys the same total quantity, so the spread is the same for all and does not affect headroom. Market impact cannot be measured from public data.
 - **Stage 4:** real prices are replayed as if our trades did not move them, and impact is assumed. The test covers two markets on one venue over ten months. There is one learned architecture with no tuning, and its training was unstable across seeds. The hour-volatility oracle is a reference, not a strict ceiling for minute-level forecasts. The cost uses realized squared moves as the risk measure.
 - **Stage 4c:** one venue and three markets. Depth snapshots arrive about every 30 seconds and are used at one-minute resolution. The prespecified depth-level features are non-stationary. Six days missing from the archive are excluded.
-- **Scope:** Stages 1–3 are synthetic, the calibration is descriptive, and Stages 4–4c are offline replays. None of them is evidence about live trading.
+- **Stage 5a:** our impact is simulated by one family of laws with parameters we chose (the exploratory map varies them). Decisions are 5-minute blocks with equal shares; the planner is risk-neutral; two markets.
+- **Scope:** Stages 1–3 are synthetic, the calibration is descriptive, Stages 4–4c are offline replays, and Stage 5a adds simulated impact to a replay. None of them is evidence about live trading.
 
 ## Next step
 
@@ -472,6 +545,7 @@ The execution testbed now gives a consistent answer across simulation and real d
 - planning on forecasts pays when the target is predictable: drift in simulation, volatility on real prices;
 - the free price signals tested do not predict direction;
 - a well-structured classical model is hard to beat. The learned world model lost when its training was unstable (Stage 4), and won only narrowly once training was stable (Stages 4b and 4c);
-- richer inputs did not change that: order-book depth helped neither the learned nor the classical model (Stage 4c).
+- richer inputs did not change that: order-book depth helped neither the learned nor the classical model (Stage 4c);
+- when our own trades move the price (simulated, Stage 5a), choosing when to trade was worth little even with the true impact law, and a simple fitted rule got most of it. The larger value would come from forecasting liquidity.
 
-Next: decisions whose structure is hard to specify by hand. So far our trades never moved the market, so only the market forecast could be learned. Stage 5 adds market impact. It starts with a go/no-go test without learning: is there a "buy now or wait 5 minutes" choice worth modeling, even for a planner given the true impact law? Only if so does it test a learned model of our own impact. See the [research plan](PLAN.md).
+Stage 5 stopped at its go/no-go test, as prespecified, so no learned impact model was trained. A real-market check remains possible (Stage 5c in the [research plan](PLAN.md)): collect executable quotes and trades on fresh dates and test "take now or wait" for small aggressive orders against a simple spread-and-depth rule. That would cover spread and queue effects this simulator does not contain.
