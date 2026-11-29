@@ -1,6 +1,6 @@
 # Execution planning with a market model
 
-**Status:** Stage 1 (simulator checks and planning headroom) completed on 25 November 2026. Stage 2 (a learned world model and a fitted classical model) completed on 27 November 2026. Stage 3 (markets that break the classical model's assumptions) completed on 28 November 2026. A calibration on real crypto data (28 November 2026) found no measurable predictability in the public signals tested. Stage 4 (28 November 2026) tested learned and classical volatility forecasts for risk-aware execution on real prices, and Stage 4b (29 November 2026) re-tested a more reliable learned model on fresh data. All simulation results come from a synthetic market with illustrative parameters. They say nothing about real markets or live trading. The staged [research plan](PLAN.md) is updated as results arrive.
+**Status:** Stage 1 (simulator checks and planning headroom) completed on 25 November 2026. Stage 2 (a learned world model and a fitted classical model) completed on 27 November 2026. Stage 3 (markets that break the classical model's assumptions) completed on 28 November 2026. A calibration on real crypto data (28 November 2026) found no measurable predictability in the public signals tested. Stage 4 (28 November 2026) tested learned and classical volatility forecasts for risk-aware execution on real prices, Stage 4b (29 November 2026) re-tested a more reliable learned model on fresh data, and Stage 4c (29 November 2026) tested order-book inputs. All simulation results come from a synthetic market with illustrative parameters. They say nothing about real markets or live trading. The staged [research plan](PLAN.md) is updated as results arrive.
 
 **Terminology:** Stage 1's planner uses a *hand-specified model*: our own equations with the simulator's true parameters. In this repository, *world model* means a model learned from data; the first learned model is tested in Stage 2.
 
@@ -77,7 +77,7 @@ It is trained self-supervised to predict future observations at all horizons by 
 ```bash
 cd experiments/execution-planning
 pip install -r requirements.txt
-python -m pytest -q        # 45 correctness tests
+python -m pytest -q        # 51 correctness tests
 python run_stage1.py       # about 3 minutes on a laptop CPU; writes results/
 python run_stage2.py       # about 23 minutes on a laptop CPU; writes results/stage2*
 python probe_stage2.py     # about 30 minutes; Stage 2 supplement, writes results/stage2_probe*
@@ -91,6 +91,8 @@ python run_stage4.py train BTCUSDT 0   # learned volatility model; seeds 0-4 for
 python run_stage4.py test      # one-time test on 2026 hours; writes results/stage4*
 python run_stage4.py diagnose  # post-hoc per-seed diagnostic
 python run_stage4b.py gate     # Stage 4b: new markets (downloads about 300 MB more); then train SYMBOL SEED (seeds 0-5), then test
+python run_stage4c.py gate     # Stage 4c: futures bars + order-book depth (downloads about 2 GB more, ~4,000 files); then
+                               # train SYMBOL plain|book SEED (seeds 0-5, about 5 minutes each), then test
 ```
 
 Tested with Python 3.14, NumPy 2.4, SciPy 1.17, PyTorch 2.12 (CPU) and pytest 9.1. Seeds: Stage 1 training 101 (10,000 episodes) and validation 202 (20,000 episodes). Stage 2 training seeds 101–105 (one per run) and test seed 303 (20,000 episodes), first used in Stage 2.
@@ -110,6 +112,7 @@ Tested with Python 3.14, NumPy 2.4, SciPy 1.17, PyTorch 2.12 (CPU) and pytest 9.
 - Calibration: data parsing handles both timestamp units, gaps are filled, features use only the past, and on simulated data the pipeline recovers the theoretical next-minute R² (0.5%) and the trend's half-life.
 - Stage 4: the planner matches the closed-form constant-volatility schedule, solves its linear system exactly and never sells; zero risk aversion gives TWAP; the cost accounting identity holds; hours with missing data are excluded; no forecaster (EWMA, HAR, learned, learned one-step) uses future data; QLIKE is zero for a perfect forecast.
 - Stage 4b: the ensemble averages and scales member forecasts; the level calibration is the QLIKE-optimal scale; clipped training stays finite; daily files merge with monthly ones; pooled intervals use shared day blocks.
+- Stage 4c: the depth parser handles both archive formats, missing bands and duplicate snapshots; each minute keeps the latest snapshot and carries it forward at most 5 minutes; book features and the completeness filter are correct; HAR-X's rolling means require a full window; book inputs are standardized with missing values set to zero; a day missing from the archive counts as missing book data, while other download errors still stop the run.
 
 ## Stage 1 results
 
@@ -406,6 +409,46 @@ The learned model was also cheaper than HAR at the faster 5-minute urgency in al
    - The primary test avoids the markets that motivated the recipe, but the gain is small relative to how much the result can vary with design choices.
    - Real impact is still assumed rather than measured.
 
+## Stage 4c results: do order-book inputs help?
+
+Prespecified in the [plan](PLAN.md#stage-4c-prespecification) before any Stage 4c code was run. Full tables are in [results/stage4c.md](results/stage4c.md); post-hoc checks are in [results/stage4c_posthoc.md](results/stage4c_posthoc.md).
+
+**Why.** In Stages 4 and 4b the learned model saw the same information as the classical models (prices, volume, trade imbalance). A learned model should have more of an edge with richer inputs that are awkward to put into a hand-specified model. Binance's spot archive has no order-book data, but its futures archive has order-book depth snapshots about every 30 seconds.
+
+**Setup:**
+- **Fresh markets:** DOGEUSDT, ADAUSDT and LINKUSDT perpetual futures, none used before; test January to October 2026.
+- **Book features per minute:** log depth and depth imbalance within ±1% and ±5% of the mid-price, and the 5-minute change in ±1% depth.
+- **Models:** the learned model with and without book inputs, both trained with Stage 4b's recipe. HAR-X is the seasonal HAR plus the 60-minute means of ±1% depth and imbalance.
+- **Unchanged:** the planner, costs, urgency and everything else from Stage 4b.
+- **Archive gaps:** six days are missing from the public archive. They count as missing book data, so their hours are excluded for every strategy.
+
+Gate V passed in all three markets (oracle 30.7–38.9% better than constant volatility on validation). The seasonal EWMA was the best classical model in each.
+
+**Test results** (risk-adjusted cost C in bps, urgency 15 minutes, lower is better):
+
+| Market | Seasonal EWMA (best classical) | Seasonal HAR | HAR-X (with book) | Learned without book | Learned with book | Oracle | With − without book [95% CI] |
+|---|---:|---:|---:|---:|---:|---:|---|
+| DOGEUSDT | 1.4345 | 1.4422 | 1.4437 | **1.4233** | 1.4259 | 1.3621 | +0.0026 [−0.0005, +0.0051] |
+| ADAUSDT | 1.7401 | 1.7510 | 1.7533 | **1.7346** | 1.7601 | 1.6681 | +0.0255 [+0.0206, +0.0314] |
+| LINKUSDT | 1.3759 | 1.3842 | 1.3845 | **1.3637** | 1.3703 | 1.3131 | +0.0065 [+0.0042, +0.0088] |
+
+**Hypotheses** (pooled over the three markets, 21,708 test hours):
+- **B1 (primary): learned with book − learned without book = +0.0115 bps [+0.0093, +0.0138]. Not supported:** the book inputs made the learned model slightly *worse*. The difference is within ±2% of the cost, so the two are practically equivalent.
+- **B2:** learned with book − seasonal EWMA = +0.0019 bps [−0.0040, +0.0095]. Not supported; practically equivalent.
+- **B3:** HAR-X − HAR = +0.0014 bps [+0.0007, +0.0021]. Not supported: book data did not help the classical model either.
+- **B4:** (with book − without book) − (HAR-X − HAR) = +0.0102 bps [+0.0083, +0.0121]. Not supported.
+
+The book inputs also made the learned model's forecasts worse (higher QLIKE) and its costs higher at the 5-minute urgency, in every market.
+
+**Post-hoc checks** (added after seeing the results; not prespecified):
+1. **Without book inputs, the learned model beat the seasonal EWMA**: −0.0096 bps [−0.0162, −0.0013] pooled. Per market: DOGE −0.011, ADA −0.006, LINK −0.012; only LINK's interval excludes zero on its own. This repeats Stage 4b's narrow win on fresh markets.
+2. **The depth inputs drifted.** These markets' order books deepened over time. By 2026, standardized log depth was 2.2–3.9 standard deviations above its fitting-period mean in DOGE and ADA, and about 0.5 in LINK. So the learned model saw depth levels outside its training range. ADA drifted most and was hurt most, but DOGE also drifted strongly and was hurt little. Drift is therefore a plausible explanation, not a demonstrated one.
+
+**What to take from this:**
+1. **Order-book depth, as specified here, did not help either kind of model.** This is a negative result for the idea that richer inputs give the learned model an edge on this task.
+2. **Not tested:** depth features made stationary (for example, depth relative to its trailing average) or finer time scales. Any retry must use fresh data, because this result now motivates it.
+3. **The stable learned model again edged the best classical model** when given the standard inputs (post hoc, about 0.7% of the cost).
+
 ## Limitations
 
 - **Parameters:** illustrative and uncalibrated. Headroom depends strongly on signal strength and persistence.
@@ -420,13 +463,15 @@ The learned model was also cheaper than HAR at the faster 5-minute urgency in al
 - **Test seed use:** before the reported run, a code check ran on 500 test hours with deliberately undertrained models, and an aborted first launch computed only the TWAP and true-model test costs. No setting was changed afterwards.
 - **Calibration:** two markets on one venue, one year, one-minute bars, two public signals and linear predictors. The spread is not measured: in this cost model every strategy buys the same total quantity, so the spread is the same for all and does not affect headroom. Market impact cannot be measured from public data.
 - **Stage 4:** real prices are replayed as if our trades did not move them, and impact is assumed. The test covers two markets on one venue over ten months. There is one learned architecture with no tuning, and its training was unstable across seeds. The hour-volatility oracle is a reference, not a strict ceiling for minute-level forecasts. The cost uses realized squared moves as the risk measure.
-- **Scope:** Stages 1–3 are synthetic, the calibration is descriptive, and Stage 4 is an offline replay. None of them is evidence about live trading.
+- **Stage 4c:** one venue and three markets. Depth snapshots arrive about every 30 seconds and are used at one-minute resolution. The prespecified depth-level features are non-stationary. Six days missing from the archive are excluded.
+- **Scope:** Stages 1–3 are synthetic, the calibration is descriptive, and Stages 4–4c are offline replays. None of them is evidence about live trading.
 
 ## Next step
 
 The execution testbed now gives a consistent answer across simulation and real data:
 - planning on forecasts pays when the target is predictable: drift in simulation, volatility on real prices;
 - the free price signals tested do not predict direction;
-- a well-structured classical model is hard to beat. The learned world model lost when its training was unstable (Stage 4), and won only narrowly once training was stable (Stage 4b).
+- a well-structured classical model is hard to beat. The learned world model lost when its training was unstable (Stage 4), and won only narrowly once training was stable (Stages 4b and 4c);
+- richer inputs did not change that: order-book depth helped neither the learned nor the classical model (Stage 4c).
 
-Next, in order: richer inputs that a classical model cannot easily use (order-book data), then decisions whose structure is hard to specify by hand. See the [research plan](PLAN.md).
+Next: decisions whose structure is hard to specify by hand. So far our trades never moved the market, so only the market forecast could be learned. Stage 5 adds market impact, so a model must learn how our own actions change what we observe, and the planner must search over candidate plans. See the [research plan](PLAN.md).
