@@ -1,6 +1,6 @@
 # Research plan: execution planning with a market model
 
-**Last updated:** 29 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) complete. Stage 4c (order-book inputs) complete: a negative result. The next direction is decisions whose structure is hard to specify by hand (Stage 5). This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
+**Last updated:** 29 November 2026. **Status:** Stages 1, 2 and 3 and the real-data calibration complete. Stage 4 (volatility forecasts on real data) complete. Stage 4b (a more reliable learned model, re-tested on fresh data) complete. Stage 4c (order-book inputs) complete: a negative result. Stage 5 (our trades move the price; a model of that response is needed to schedule well) is prespecified below and has not been run. It starts with a go/no-go test that needs no neural training. This plan is updated as results arrive. Results are in the [experiment README](README.md) and [results/](results/).
 
 ## Question
 
@@ -39,7 +39,9 @@ Because the market is exogenous in Stages 1–4, the only part that can be learn
 | **4** | Learned volatility model vs classical volatility models, with a risk-aware planner | Real crypto market data (Binance BTCUSDT, ETHUSDT), with chronological splits | Do volatility forecasts, and learned ones in particular, make risk-aware execution cheaper on real prices? | **Done** (28 Nov 2026) |
 | **4b** | Stage 4's learned model with a more reliable training recipe | Fresh real data: three new markets in 2026, and BTCUSDT/ETHUSDT in November 2026 | With reliable training, does the learned model beat or match the best classical model? | **Done** (29 Nov 2026) |
 | **4c** | Stage 4b's learned model with and without order-book inputs; a classical model given the same book data | Fresh real data: three futures markets not used before, 2026 | Do order-book inputs improve the learned world model, and does it use them better than a classical model? | **Done** (29 Nov 2026) |
-| **5** | Action-conditioned learned model; the planner searches candidate plans | Simulator with market impact | Can a model learn how our trades move the market, and does planning with it help? | Planned |
+| **5a** | No learning: a planner given the true impact law, a fitted liquidity-recovery rule, fixed schedules | Real prices replayed, plus a known simulated impact-and-recovery process | Is there a "buy now or wait 5 minutes" choice worth modeling? Go/no-go for 5b | Prespecified (29 Nov 2026) |
+| **5b** | Action-conditioned learned model vs fitted classical models, including one with the correct structure; the planner searches candidate plans | Same, on held-out paths | Does a learned model of our own impact earn its complexity? | Only if 5a passes |
+| **5c** | Take now or wait, against a spread-and-depth rule | Real executable quotes and trades, fresh dates | Does the choice hold up on real order-book data? | Planned |
 | Secondary | Model-free PPO (HRT-style) | As in Stages 2–3 | Is it better to plan with a model or to learn a policy directly? | Planned |
 
 **Calibration with real data** (done, 28 November 2026; see the [experiment README](README.md#calibration-on-real-data-how-predictive-are-public-signals)). On public crypto data, measure the volatility and spread, and how strongly and for how long candidate signals predict the next minutes' price moves. Candidates include order-flow imbalance and recent returns. These numbers place reality within the Stage 1 headroom table. Order-flow imbalance is known to track same-interval price changes ([Cont, Kukanov & Stoikov, 2014](https://arxiv.org/abs/1011.6402)); its forward-looking power must be measured.
@@ -287,6 +289,93 @@ Registered on 29 November 2026, before any Stage 4c code was run. Changes after 
 
 **Deviation (implementation detail):** six daily depth files are missing from the public archive (DOGEUSDT and ADAUSDT on 18 April 2024, LINKUSDT on 13 July 2023, and all three markets on 8 October 2026). These days count as missing book data, so the affected hours are excluded for every strategy, as the hour-exclusion rule above prescribes.
 
+## Stage 5 prespecification
+
+Registered on 29 November 2026, before any Stage 5 code was written. Changes after this point will be listed as deviations.
+
+**Why this stage.** In Stages 1–4c our trades never moved the price, so the only thing a model could learn was the market forecast. In Stage 5 our purchases push the price up, and the push fades over time. Scheduling well then needs a model of how the market responds to our own actions: an action-conditioned world model. Our own impact cannot be measured from public data, so it is simulated by a known process on top of replayed real prices. The stage runs in steps, and each step runs only if the previous one passes.
+
+### Stage 5a: is there a scheduling choice worth modeling? (no neural training)
+
+**Market history:** real Binance BTCUSDT and ETHUSDT one-minute prices and volumes (the Stage 4 data), replayed unchanged:
+- execution logs for fitting: January 2023 to June 2025;
+- validation, used for the gate: July to December 2025;
+- test (Stage 5b only): January to October 2026.
+
+These markets and months were used in Stage 4 for a different question (volatility forecasts). The impact process, actions and hypotheses here are new.
+
+**The order and the choice:** buy one unit within 60 minutes, in twelve 5-minute blocks. At the start of each block the policy chooses:
+- **now:** buy an equal share of what remains (remaining ÷ blocks left), spread evenly over the block's five minutes;
+- **wait:** buy nothing in this block.
+
+The last block buys whatever remains, so every policy completes the same order by the same deadline. TWAP is "always now".
+
+**Simulated impact-and-recovery** (known to the evaluator; the true-law planner is also given it):
+- Buying v units in minute t costs v·D<sub>t</sub> + ½·η<sub>t</sub>·v², where D<sub>t</sub> is the price disturbance our earlier purchases left behind.
+- Each purchase adds w<sub>i</sub>·η<sub>t</sub>·v to each recovery component i, which then decays with half-life h<sub>i</sub> minutes: D<sup>i</sup><sub>t+1</sub> = (D<sup>i</sup><sub>t</sub> + w<sub>i</sub>η<sub>t</sub>v<sub>t</sub>)·2<sup>−1/h<sub>i</sub></sup>, and D<sub>t</sub> = Σ<sub>i</sub> D<sup>i</sup><sub>t</sub>. The observed price is the replayed price plus D.
+- Impact strength: η<sub>t</sub> = η·m<sub>t</sub><sup>α</sup>. Here m<sub>t</sub> = (σ<sub>t</sub>/σ̄)/√(V<sub>t</sub>/V̄) is a liquidity-cost factor in the form of the square-root impact law ([Tóth et al., 2011](https://arxiv.org/abs/1105.1694)). σ<sub>t</sub> and V<sub>t</sub> are the trailing 15 minutes' realized volatility and volume. σ̄ and V̄ are their minute-of-day averages over the log months, and m is clipped to [0.25, 4].
+- **Control world C:** linear impact, one exponential recovery with a 5-minute half-life, and constant liquidity (α = 0). This is an [Obizhaeva–Wang](https://doi.org/10.1016/j.finmar.2012.09.001)-type market.
+- **Main world S:** state-dependent impact (α = 1) and slower recovery: two components of equal weight, with half-lives of 2 and 30 minutes.
+- **Scale:** η is set so that TWAP's impact cost at m = 1 is 5 bps in each world. Under the true law, choices do not depend on η, because every cost scales with it. η only sets the bps scale and the noise level for fitting.
+
+**Information:** policies see past observed prices (the replayed price plus the disturbance), market volumes and their own trades. The undisturbed price and the impact law are available only to the evaluator; the exception is the true-law planner, which is given the law. No policy may look up the historical price by timestamp.
+
+**Randomized execution logs** (for fitting): 3,000 hours per market, sampled from the log months with a fixed seed.
+- Per hour: an order size of 0.5, 1 or 2 units, and a wait probability drawn uniformly from 0 to 0.9.
+- Each block's now-or-wait is drawn independently, and the last block completes the order.
+- This covers the sizes, pauses and participation rates the planners can choose. Actions are independent of the market, so impact estimates are not confounded by market moves.
+
+**Strategies** (all except TWAP and the fixed schedule use the same planner):
+1. **TWAP.**
+2. **Best fixed schedule:** the single sequence of now/wait choices (one of 2,048) with the lowest validation cost under the true law, used in every hour.
+3. **True-law planner** (reference, not a proven optimum): at each block it evaluates every remaining now/wait sequence under the true law and takes the first step of the cheapest. It re-plans at the next block. Future liquidity is forecast, not known.
+4. **Fitted liquidity-recovery rule:** the same planner with an Obizhaeva–Wang model (linear impact, one exponential recovery, constant liquidity). Its strength is fitted to the logs by least squares and its half-life by grid search. It tracks its own disturbance estimate from its own trades.
+5. **Hindsight optimum** (not achievable): the cheapest of all 2,048 sequences in each hour, knowing future liquidity.
+
+All planners share one liquidity forecast: for each horizon h, log m<sub>t+h</sub> is regressed on log m<sub>t</sub> over the log months.
+
+**Measurements** (validation hours, both markets pooled; 95% intervals from a day-block bootstrap with 2,000 resamples):
+- **Primary endpoint:** the impact cost attributable to our trading, in bps per order. Also reported: the full implementation shortfall including the replayed price moves, and its 95% CVaR. Completion is 100% by construction.
+- **When the cheaper choice flips:** the share of decisions where the true-law planner waits, and its expected cost difference between now and wait. Both are shown by liquidity-factor quintile and by block (early, middle, late).
+- **What choosing correctly is worth:** the mean absolute cost difference between now and wait per decision, in bps. Also the per-order savings of the true-law planner and of the hindsight optimum relative to TWAP and to the best fixed schedule.
+- **Exploratory map** (not part of the gate): the same measurements for α ∈ {0, 0.5, 1}, crossed with recovery that is single 5-minute, two-timescale 2/30-minute, or single 30-minute.
+
+**Planner check (world C):** world C is deterministic and identical in every hour, so the exact best sequence can be found by enumeration. The true-law planner must come within 0.02 bps of it. In C the fitted rule has the correct form, so it should also nearly match the true-law planner.
+
+**Gate S (go/no-go for Stage 5b), in world S on validation hours.** The true-law planner must beat:
+- TWAP by at least 5% of TWAP's impact cost, and
+- the fitted liquidity-recovery rule by at least 3% of that rule's impact cost.
+
+Each difference must have a paired 95% interval excluding zero and be at least 0.10 bps. That absolute floor is frozen in advance at five times the planner-check tolerance. If either condition fails, Stage 5 stops after 5a: even a known impact law would not leave enough of a scheduling choice to justify learning it.
+
+### Stage 5b: does learning earn its complexity? (only if Gate S passes)
+
+The criteria below are fixed now. Architecture and training details will be added before any Stage 5b model is trained and before test hours are used.
+- **Equal footing:** every model gets the same randomized logs (D ∈ {300, 1,000, 3,000} hours), observations, liquidity forecast, planner, search budget and completion constraint.
+- **Models:**
+  - the fitted liquidity-recovery rule (Obizhaeva–Wang);
+  - a deployable flexible classical model: a propagator whose impact kernel is estimated by least squares over 30 one-minute lags ([Bouchaud et al., 2004](https://arxiv.org/abs/cond-mat/0307332)), with square-root-law liquidity scaling;
+  - a correct-form classical model: the generating two-timescale law with its parameters fitted. This is privileged, so it is reported separately;
+  - a learned action-conditioned model that predicts the observed price path from past observations and planned own trades;
+  - TWAP and the true-law planner as references;
+  - optional low-cost challenger: a direct classifier of whether now or wait is cheaper. If it suffices, long model rollouts have not earned their cost.
+- **Comparator:** the strongest deployable classical model (the Obizhaeva–Wang rule or the propagator), chosen on validation hours.
+- **Scoring:** every policy is scored in the same hidden simulator, never one it fitted itself, on the same test paths (January to October 2026).
+- **Success requires both:**
+  1. **Decision value:** at D = 3,000, learned − strongest deployable classical ≤ −2% of that comparator's impact cost, with the 95% interval below zero.
+  2. **Response accuracy:** after trading stops, the model's predicted decay of the price disturbance matches the true law. The relative root-mean-square error must be at most 20% at 1, 5, 15 and 30 minutes after the last purchase. This is measured on probe purchases in test hours against matched no-order paths, which the simulator gives exactly.
+- A win only against the fitted Obizhaeva–Wang rule is reported as a narrower finding: evidence about that misspecification, not a general advantage of learning [Nigmatulin et al. (2026)](https://arxiv.org/abs/2610.27100) motivate testing a neural market model's relaxation after an order separately from its other predictions.
+- **Also reported:**
+  - the correct-form comparison;
+  - every model's decay accuracy;
+  - an ablation that keeps immediate fill costs but removes propagation;
+  - full shortfall and tail cost;
+  - larger, withheld probe sizes (3 units) as an extrapolation test.
+
+### Stage 5c (planned): back to real observations
+
+The ±1% and ±5% depth bands used in Stage 4c cannot tell us the fill price or how the market would respond to our order. A real-market follow-up would collect timestamped executable quotes, near-touch depth and trades on fresh dates (public market data only, no trading). It would then compare "take now or wait" for small aggressive orders against a simple spread-and-depth rule at matched completion. A successful simulator result would justify this validation; it would not support a live-trading claim.
+
 ## Decision gates
 
 - **Gate A — simulator sanity:** passed (Stage 1).
@@ -331,7 +420,7 @@ With gradient clipping, no learned seed diverged (0 of 30). On three markets not
 
 ## Stage 4c summary
 
-Gate V passed in three futures markets not used before (DOGEUSDT, ADAUSDT, LINKUSDT), and the seasonal EWMA was the best classical model in each. On 21,708 test hours in 2026, adding order-book depth inputs made the learned volatility model + planner slightly *costlier*, by 0.0115 bps [0.0093, 0.0138] (B1 not supported); its forecasts were also worse in every market. The same book data did not help the classical HAR either (B3 not supported). A post-hoc check (not prespecified) found the book depth levels drifted 2–4 standard deviations above their fitting-period range by 2026 in two markets, which is a plausible but unproven explanation. Another post-hoc check found the learned model *without* book inputs cheaper than the seasonal EWMA by 0.0096 bps [0.0013, 0.0162], consistent with Stage 4b. Full details are in the [experiment README](README.md).
+Gate V passed in three futures markets not used before (DOGEUSDT, ADAUSDT, LINKUSDT), and the seasonal EWMA was the best classical model in each. On 21,708 test hours in 2026, adding order-book depth inputs made the learned volatility model + planner slightly *costlier*, by 0.0115 bps [0.0093, 0.0138] (B1 not supported); its forecasts were also worse in every market. The same book data did not help the classical HAR either (B3 not supported). A post-hoc check (not prespecified) found that by 2026 the mean depth levels in two markets were 2–4 fitting-period standard deviations above their fitting-period means. That is a shift in the mean, not evidence that inputs left the training range, and whether it caused the loss is untested. Another post-hoc check found the learned model *without* book inputs cheaper than the seasonal EWMA by 0.0096 bps [0.0013, 0.0162], consistent with Stage 4b. Full details are in the [experiment README](README.md).
 
 ## Scope and assumptions
 
