@@ -1,0 +1,18 @@
+{
+ "written_utc": "2026-11-30T20:20:15Z",
+ "terms": {
+  "rule": "hold BTC when the frozen 12-week trend holds BTC, except hold cash when the futures premium is in the top fifth of its previous year of Monday readings; no threshold, window or contract search",
+  "trend": "weekly.trend_policy: BTC if the 84-day trailing Coinbase BTC-USD log return at Monday 00:00 is positive (frozen comparator; start in cash)",
+  "premium": "annualized (F / S - 1) * 365 / days to expiry; F = last Deribit trade of the selected contract before Monday 00:00 UTC; S = Deribit btc_usd index price stamped on that same trade (the contract's settlement index); days measured from that trade to the contract's expiry",
+  "contract": "earliest-expiring Deribit BTC quarterly future listed before the decision with at least 30 days to expiry; list ['BTC-27MAR20', 'BTC-26JUN20', 'BTC-25SEP20', 'BTC-25DEC20', 'BTC-26MAR21', 'BTC-25JUN21', 'BTC-24SEP21', 'BTC-31DEC21', 'BTC-25MAR22']",
+  "valid_reading": "a trade of the selected contract within 60 minutes before Monday 00:00",
+  "top_fifth": "strictly above the 80th percentile (numpy linear) of the valid readings on the previous 52 Mondays, the current reading excluded",
+  "missing": "no valid reading, or fewer than 40 valid previous readings: no filter (follow the trend)",
+  "accounting": "entry/exit at the Monday 01:00 Coinbase open; 0.25% of traded value per switch, log(1 - 0.0025 |a - p|); start in cash; no interest on cash; no liquidation at the end",
+  "passive": "constant BTC weight equal to the filtered rule's mean 2021 exposure, rebalanced every Monday, 0.25% on the actual trade from the drifted weight (run_step2.mix_ledger)",
+  "reported_separately": "net return after costs; downside (daily-marked max drawdown, worst week, downside deviation, intra-week drawdown borne); score with penalty 0.10 only for continuity",
+  "cross_check_only": "Coinbase close of the hour ending Monday 00:00 as the spot leg (data check, not a variant)",
+  "intervals": "8-week circular block bootstrap of weekly net differences, 10,000 draws, seed 20261130",
+  "data": "development only: Coinbase to 2021-12-27 01:00 UTC; Deribit trade windows 2020-01-05 23:00 .. 2021-12-20 00:00 UTC"
+ }
+}

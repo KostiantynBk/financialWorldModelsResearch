@@ -1,0 +1,96 @@
+{
+  "read_date": "2026-11-29",
+  "scope": "Source identifiers, editions, page counts and SHA-256 fingerprints of nine PDFs read locally. Full texts are not distributed.",
+  "papers": [
+    {
+      "doi": "https://doi.org/10.21314/JOR.2001.041",
+      "edition": "Complete December 2000 author manuscript",
+      "pdf_pages": 42,
+      "bytes": 332249,
+      "sha256": "7330f244a8ba7e6ec6817edf62f43ab105ba8a29ef646661333a9b3daab7dd1a",
+      "download_url": "https://www.smallake.kr/wp-content/uploads/2016/03/optliq.pdf",
+      "note": "almgren-chriss-2001-optimal-execution.md",
+      "archived_edition_filename": "almgren-chriss-2001-optimal-execution.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1137/090763470",
+      "edition": "SIAM journal version, 163–181",
+      "pdf_pages": 19,
+      "bytes": 518945,
+      "sha256": "2b95a81fd8b48069b0553db6914fa28b690d8e6dc950e2c4f47e6d81ec13d239",
+      "download_url": "https://community.wvu.edu/~krsubramani/courses/sp15/optfin/critique/TeamRanya/papers/2.pdf",
+      "note": "almgren-2012-stochastic-liquidity-volatility.md",
+      "archived_edition_filename": "almgren-2012-stochastic-liquidity-volatility.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1145/1143844.1143929",
+      "edition": "Complete ICML 2006 author-hosted conference paper",
+      "pdf_pages": 8,
+      "bytes": 428702,
+      "sha256": "3157e2d6ace0bb95ff8fb7215f1b2bb79e7c27f5434137bab4fdd2e9507dcae4",
+      "download_url": "https://www.cis.upenn.edu/~mkearns/papers/rlexec.pdf",
+      "note": "nevmyvaka-feng-kearns-2006-rl-execution.md",
+      "archived_edition_filename": "nevmyvaka-feng-kearns-2006-rl-execution.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.finmar.2012.09.001",
+      "edition": "Journal version, 1–32",
+      "pdf_pages": 32,
+      "bytes": 506663,
+      "sha256": "f3d1c3928ffca84ace4b550ae3cc9c424a271e0e671c0063713c5f9cd842b175",
+      "download_url": "https://web.mit.edu/wangj/www/pap/ObizhaevaWang13.pdf",
+      "note": "obizhaeva-wang-2013-supply-demand-dynamics.md",
+      "archived_edition_filename": "obizhaeva-wang-2013-supply-demand-dynamics.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1093/jjfinec/nbp001",
+      "edition": "Journal version, 174–196",
+      "pdf_pages": 23,
+      "bytes": 1058248,
+      "sha256": "18c305635feefc152a0522791de67677b5db037dd10958a09134c7d55cf222e5",
+      "download_url": "https://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/References/Corsi2009JFinEtrics_LMmodelRealizedVola.pdf",
+      "note": "corsi-2009-har-realized-volatility.md",
+      "archived_edition_filename": "corsi-2009-har-realized-volatility.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.jeconom.2010.03.034",
+      "edition": "Journal version, 246–256",
+      "pdf_pages": 11,
+      "bytes": 460480,
+      "sha256": "bfcc630f931a01e5c678c77d0f98240aa538af0bc5d1153f657d45c12b0ab64a",
+      "download_url": "https://public.econ.duke.edu/~ap172/Patton_vol_proxies_JoE_2011.pdf",
+      "note": "patton-2011-volatility-proxy-loss.md",
+      "archived_edition_filename": "patton-2011-volatility-proxy-loss.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1093/jjfinec/nbad005",
+      "edition": "Full arXiv:2202.08962v2 with Appendices A–D",
+      "pdf_pages": 45,
+      "bytes": 6427413,
+      "sha256": "458f3a679731d28bf588cf7a17ac019ad2fba3cab5debd9fe15c0453b3d2d363",
+      "download_url": "https://arxiv.org/pdf/2202.08962v2",
+      "note": "zhang-et-al-2024-intraday-volatility-commonality.md",
+      "archived_edition_filename": "zhang-et-al-2024-intraday-volatility-commonality.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1093/jjfinec/nbt003",
+      "edition": "Full arXiv:1011.6402v3 with Appendix A",
+      "pdf_pages": 26,
+      "bytes": 741640,
+      "sha256": "40d1d5f0baf7944a1b9f4c12d3644038e657acf4a3dfb500b2057c2269edd25f",
+      "download_url": "https://arxiv.org/pdf/1011.6402v3",
+      "note": "cont-kukanov-stoikov-2014-order-book-events.md",
+      "archived_edition_filename": "cont-kukanov-stoikov-2014-order-book-events.pdf"
+    },
+    {
+      "doi": "https://doi.org/10.1145/3858063.3858909",
+      "edition": "Full arXiv:2610.27100v1, ICAIF 2026",
+      "pdf_pages": 9,
+      "bytes": 3110288,
+      "sha256": "156f00a7d7678990f8c78f0d4fd1e2119ac2b664b1ec3b91f6fb9504e2a97f6b",
+      "download_url": "https://arxiv.org/pdf/2610.27100v1",
+      "note": "nigmatulin-et-al-2026-lob-impact-benchmark.md",
+      "archived_edition_filename": "nigmatulin-et-al-2026-lob-impact-benchmark.pdf"
+    }
+  ]
+}

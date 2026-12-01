@@ -1,0 +1,42 @@
+{
+ "transformer": {
+  "lr": 0.001,
+  "batch_hours": 64,
+  "times_per_hour": 8,
+  "clip": 1.0,
+  "max_steps": 3000,
+  "eval_every": 50,
+  "patience": 8,
+  "eval_chunk": 250,
+  "max_seconds": 3600.0
+ },
+ "gru": {
+  "lr": 0.003,
+  "batch_hours": 64,
+  "times_per_hour": 8,
+  "clip": 1.0,
+  "max_steps": 3000,
+  "eval_every": 50,
+  "patience": 8,
+  "eval_chunk": 250,
+  "max_seconds": 3600.0
+ },
+ "threads": 2,
+ "seeds": [
+  11,
+  22,
+  33
+ ],
+ "n_stop": 1500,
+ "stop_panel_seed": 2025,
+ "frozen_at": "2026-11-30 10:37:38 +0100",
+ "stage4_code_revision": "5bd9ee5ecd8bd967947a34ac5add583fa12ecde8",
+ "code_sha256": {
+  "pilot_data.py": "e2501b1b30c7990eb5f8e15b917162a2221b842b05237c8707729964db6cd1dc",
+  "vol_transformer.py": "9b7f2b685d8e44ca20dba8287387bedc8d324beec70e1efc5781bbc193e7fba1",
+  "run_pilot.py": "e51307c3107de3fff816d4a74211cf7e9a44e655b4b8848f0b48eed2a622ca60",
+  "vol_world_model.py": "9aef3323b5f1719330ffc8dc74c1ee1700e9a9975a66f63b37b1d261f0f57cc4",
+  "volatility.py": "59e4faffa7d7f3213bbc9ae7390b7b2917894d7198db0d728a90eb0eb7118a85",
+  "calibrate_crypto.py": "b1ae770fea3954197c5d98de8d77d2c0bbda6b1313d21d2fdbe53f14a434f3b9"
+ }
+}
