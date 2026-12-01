@@ -1,0 +1,47 @@
+{
+ "gru": {
+  "parameters": 5781,
+  "step_seconds": 0.17853426933288574,
+  "stop_eval_seconds": 0.430086612701416,
+  "encode_seconds_per_hour_all_59_decisions": 0.00028553232550621033,
+  "forecast_seconds_per_hour": 0.001314159482717514,
+  "projected_minutes_3000_steps": 9.356800079345703,
+  "projected_minutes_1000_steps": 3.118933359781901
+ },
+ "patch_direct": {
+  "parameters": 20257,
+  "step_seconds": 0.3003048896789551,
+  "stop_eval_seconds": 1.1446881294250488,
+  "encode_seconds_per_hour_all_59_decisions": 0.011345528066158295,
+  "forecast_seconds_per_hour": 0.011721622198820114,
+  "projected_minutes_3000_steps": 16.159932613372803,
+  "projected_minutes_1000_steps": 5.386644204457601
+ },
+ "patch_rollout": {
+  "parameters": 20213,
+  "step_seconds": 0.20613884925842285,
+  "stop_eval_seconds": 1.123133897781372,
+  "encode_seconds_per_hour_all_59_decisions": 0.013073962181806564,
+  "forecast_seconds_per_hour": 0.008218012750148773,
+  "projected_minutes_3000_steps": 11.430076360702515,
+  "projected_minutes_1000_steps": 3.810025453567505
+ },
+ "minute_direct": {
+  "parameters": 19233,
+  "step_seconds": 0.14897727966308594,
+  "stop_eval_seconds": 2.6449334621429443,
+  "encode_seconds_per_hour_all_59_decisions": 0.0019206665456295013,
+  "forecast_seconds_per_hour": 0.005078461021184921,
+  "projected_minutes_3000_steps": 10.093797445297241,
+  "projected_minutes_1000_steps": 3.3645991484324136
+ },
+ "minute_rollout": {
+  "parameters": 19189,
+  "step_seconds": 0.2109241485595703,
+  "stop_eval_seconds": 3.0726001262664795,
+  "encode_seconds_per_hour_all_59_decisions": 0.0025900453329086304,
+  "forecast_seconds_per_hour": 0.003196354955434799,
+  "projected_minutes_3000_steps": 13.618807554244995,
+  "projected_minutes_1000_steps": 4.539602518081665
+ }
+}

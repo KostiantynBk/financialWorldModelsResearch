@@ -5,3 +5,18 @@ experiments/execution-planning/data/
 experiments/execution-planning/results/stage4_work/
 experiments/execution-planning/results/stage4b_work/
 experiments/execution-planning/results/stage4c_work/
+
+# Private raw inputs, date-by-date outputs, fitted weights and locks are local, not repository artifacts.
+experiments/btc-weekly-timing/data/
+experiments/btc-weekly-timing/results/*.csv
+experiments/btc-weekly-timing/results/*.json
+!experiments/btc-weekly-timing/results/premium_config.json
+experiments/execution-planning/results/pilot/work/
+experiments/execution-planning/results/pilot/*.csv
+experiments/top-quant-synthetic/local/
+experiments/top-quant-synthetic/private/
+*.safetensors
+*.pt
+*.pth
+.env
+.env.*

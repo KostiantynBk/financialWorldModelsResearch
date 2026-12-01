@@ -1,0 +1,163 @@
+{
+  "source": "local archives, Jan 2023-Dec 2025 only; no Stage 5 test months",
+  "market_hours": 8832,
+  "calendar_days": 184,
+  "metadata": {
+    "BTCUSDT": {
+      "S": {
+        "rule": {
+          "half_life": 10.0,
+          "eta": 27.932978275706038
+        },
+        "logged_responses_crossing_cutoff": 1,
+        "max_liquidity_regression_pairs_crossing_cutoff_per_horizon": 9,
+        "wait_share_true": 0.2659543807641634,
+        "mean_abs_delta": 0.0644694022919162,
+        "max_control_or_hindsight_gap": 4.042206228102437
+      },
+      "C": {
+        "rule": {
+          "half_life": 5.0,
+          "eta": 46.77399949721472
+        },
+        "logged_responses_crossing_cutoff": 1,
+        "max_liquidity_regression_pairs_crossing_cutoff_per_horizon": 9,
+        "wait_share_true": 0.18181818181818182,
+        "mean_abs_delta": 0.1191413210761127,
+        "max_control_or_hindsight_gap": 0.0
+      }
+    },
+    "ETHUSDT": {
+      "S": {
+        "rule": {
+          "half_life": 7.0,
+          "eta": 23.786818665303063
+        },
+        "logged_responses_crossing_cutoff": 0,
+        "max_liquidity_regression_pairs_crossing_cutoff_per_horizon": 9,
+        "wait_share_true": 0.2511528326745718,
+        "mean_abs_delta": 0.05118659734536829,
+        "max_control_or_hindsight_gap": 4.042149159806883
+      },
+      "C": {
+        "rule": {
+          "half_life": 5.0,
+          "eta": 46.724211213302766
+        },
+        "logged_responses_crossing_cutoff": 0,
+        "max_liquidity_regression_pairs_crossing_cutoff_per_horizon": 9,
+        "wait_share_true": 0.18181818181818182,
+        "mean_abs_delta": 0.1191413210761127,
+        "max_control_or_hindsight_gap": 0.0
+      }
+    }
+  },
+  "C": {
+    "cost": {
+      "true": 4.9193122342584275,
+      "rule": 4.9193122342584275,
+      "twap": 4.999999999999999,
+      "hindsight": 4.9193122342584275,
+      "best_fixed": 4.9193122342584275,
+      "strict_true": 4.9193122342584275,
+      "strict_rule": 4.9193122342584275
+    },
+    "full_shortfall": {
+      "true": 4.547098333090476,
+      "rule": 4.547098333090476,
+      "twap": 4.589145136138905,
+      "hindsight": 4.547098333090476,
+      "best_fixed": 4.547098333090476
+    },
+    "cvar95_shortfall": {
+      "true": 84.87949877910381,
+      "rule": 84.87949877910381,
+      "twap": 83.434087432943,
+      "hindsight": 84.87949877910381,
+      "best_fixed": 84.87949877910381
+    },
+    "known_law_minus_comparator_95": {
+      "twap": [
+        -0.08068776574157166,
+        -0.08068776574157166,
+        -0.08068776574157166
+      ],
+      "rule": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "best_fixed": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "max_abs_mean_cost_diff": 1.7763568394002505e-15,
+    "max_abs_ci_diff": 1.7763568394002505e-15,
+    "strict_cutoff_true_minus_rule_95": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strict_cutoff_true_minus_twap_95": [
+      -0.08068776574157166,
+      -0.08068776574157166,
+      -0.08068776574157166
+    ]
+  },
+  "S": {
+    "cost": {
+      "true": 6.810800332342846,
+      "rule": 6.829833410015623,
+      "twap": 6.939880435200937,
+      "hindsight": 6.435578667911097,
+      "best_fixed": 6.827407905788117,
+      "strict_true": 6.810756496912753,
+      "strict_rule": 6.829833410015623
+    },
+    "full_shortfall": {
+      "true": 6.487801911769969,
+      "rule": 6.448369314446717,
+      "twap": 6.529025571339842,
+      "hindsight": 6.0838185524521124,
+      "best_fixed": 6.4835465636750325
+    },
+    "cvar95_shortfall": {
+      "true": 90.41010543196359,
+      "rule": 87.54712316247647,
+      "twap": 85.62791178041374,
+      "hindsight": 92.55907868397394,
+      "best_fixed": 88.95201370715118
+    },
+    "known_law_minus_comparator_95": {
+      "twap": [
+        -0.1290801028580914,
+        -0.13671999144158545,
+        -0.12099889432577067
+      ],
+      "rule": [
+        -0.0190330776727787,
+        -0.023580288306906547,
+        -0.01413467691322033
+      ],
+      "best_fixed": [
+        -0.01660757344527279,
+        -0.021514106518416093,
+        -0.01133379263975023
+      ]
+    },
+    "max_abs_mean_cost_diff": 2.6645352591003757e-15,
+    "max_abs_ci_diff": 1.6653345369377348e-16,
+    "strict_cutoff_true_minus_rule_95": [
+      -0.019076913102870765,
+      -0.023637346122511022,
+      -0.01418248597598158
+    ],
+    "strict_cutoff_true_minus_twap_95": [
+      -0.1291239382881835,
+      -0.13680129416707593,
+      -0.12103418512770332
+    ]
+  }
+}
