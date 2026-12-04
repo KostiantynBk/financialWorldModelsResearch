@@ -1,0 +1,45 @@
+License scope
+=============
+
+The grants below apply only to original material that Constantin Bakulin has
+rights to license. The initial grants are limited to material as it appeared
+in the previously public revision ffc8ceb7d1656b6f7e02d1c7afbb4c8750a2115b:
+
+- MIT: Python source files under experiments/execution-planning/, including
+  scripts, tests and inline documentation.
+- Creative Commons Attribution 4.0 International (CC BY 4.0): standalone
+  Markdown prose and diagrams in the root README.md and under
+  experiments/execution-planning/.
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+  Attribution: credit Constantin Bakulin, link to the source and license,
+  and indicate changes. Source: https://github.com/KostiantynBk/financialWorldModelsResearch
+
+Unchanged portions of that revision remain under their respective licenses.
+No license is granted here for material added or changed after that revision,
+other paths, third-party material, market data, model weights, or separate
+CSV/JSON results. Later material may be separately licensed when expressly
+identified in an approved release. These notices do not supersede third-party
+terms or limit rights already available under applicable law.
+
+MIT License
+===========
+
+Copyright (c) 2026 Constantin Bakulin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
