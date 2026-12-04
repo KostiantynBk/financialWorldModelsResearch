@@ -1,0 +1,8 @@
+cff-version: "1.2.0"
+message: "If you use the code or build on an experiment, method, or finding from this repository, please cite it and identify the version you used."
+title: "World Models for Finance"
+authors:
+  - given-names: Constantin
+    family-names: Bakulin
+repository-code: "https://github.com/KostiantynBk/financialWorldModelsResearch"
+url: "https://github.com/KostiantynBk/financialWorldModelsResearch"
