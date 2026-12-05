@@ -10,15 +10,53 @@ Python 3.10+ standard library only; runs offline.
 ```bash
 cd experiments/top-quant-synthetic
 python run_fixtures.py                       # 133 hand-calculated checks vs the ledger; exit 1 on mismatch
-python -m unittest discover -s tests -v      # 61 tests: fixtures, fail-closed validation, invariants, audit regressions
+python -m unittest discover -s tests -v      # 89 tests: 61 ledger (fixtures, fail-closed validation, invariants,
+                                             # audit regressions) + 28 rehearsal interface tests on small invented tapes
 ```
+
+## Synthetic rehearsal (package `rehearsal`, contract v2 arms B / D / P)
+
+Added after the ledger release: an end-to-end rehearsal of the study sequence (develop → validate/select → freeze →
+generate the evaluation continuation → evaluate) on **invented tapes only**. It exercises the interfaces of the
+baseline B, the direct forecaster D and the path model P; it is not evidence about any strategy. The numbered
+procedure, arms, conventions and limitations are in [PROTOCOL.md](PROTOCOL.md); conclusions are in
+[RESULTS.md](RESULTS.md); the pre-registered document checklist for the rules reveal is
+[REVEAL_CHECKLIST.md](REVEAL_CHECKLIST.md).
+
+```bash
+python -m unittest tests.test_rehearsal -v   # 28 interface tests on small invented tapes (~40 s); writes nothing
+# Full invented rehearsal (informative tape + 8-tape no-signal cohort + same-seed replay, ~8 min).
+# It writes outputs; keep them in the git-ignored local/ folder:
+python run_rehearsal.py --replay --out local/rehearsal
+python run_rehearsal.py --seeds 3 --skip-cohort --out local/rehearsal-small
+python compare_results.py BEFORE_DIR AFTER_DIR --out local/changes.md   # diff two emitted result folders
+```
+
+The emitted rehearsal outputs (`report.md`, `informative/{manifest,result}.json`, `informative/trace.jsonl`,
+`nosignal/summary.json`) are **not part of the repository**: they contain per-decision traces, candidate tables,
+holdings and fitted-model digests. Only aggregate conclusions are released, in RESULTS.md.
+
+| Module | Role |
+|---|---|
+| `rehearsal/synth.py` | Invented tapes: dev+val from `seed_devval`; evaluation continuation from `seed_eval`, generated only after the freeze; eval events (preannounced addition with no prior quote, exit, halt across a fill, split, dividend). |
+| `rehearsal/features.py` | `Snapshot` from a `PolicyContext` (or the dev panel), menu M, shared candidate inputs. |
+| `rehearsal/paths.py` | One evaluator for P's targets and D's labels: buy-and-hold from the fill, MDD with V₀ = 1 as peak. |
+| `rehearsal/models.py` | `DevPanel` (materialized at the last development close), `DirectModel` (D), `PathModel` (P: joint path bank). |
+| `rehearsal/policies.py` | `Schedule` (fills exactly 20 apart), allocator U, common riskless-cash target, learned/rule/control policies, `run_arm` (snapshot digest before the fill). |
+| `rehearsal/report.py` | Metrics, timestamp-joined paired differences, stationary bootstrap over sessions. |
+| `rehearsal/study.py` | Develop → validate/select → freeze → generate evaluation → run → report; plumbing checks. |
+| `run_rehearsal.py`, `compare_results.py` | Command-line runner (`--out` sets the output folder) and a before/after comparison of two emitted result folders. |
+
+**Cash guard.** Residual cash is valued at zero return throughout the learned rehearsal (path evaluator, D's labels
+and the all-cash target). Any nonzero `Assumptions.cash_rate_per_session` is therefore rejected for the learned arms
+before forecasting; an official nonzero cash return would need a reviewed evaluator change, not a parameter edit.
 
 ## API (package `synthledger`)
 
 | Object | Role |
 |---|---|
 | `make_calendar(n, holidays=...)` / `Calendar` | Invented sessions with aware open/close times (`FICT+01`, fixed offset). |
-| `MarketData(calendar, quotes, membership, filings, actions)` | Common, immutable exogenous snapshots shared by every arm. Validates everything on construction. |
+| `MarketData(calendar, quotes, membership, filings, actions, sectors=None)` | Common, immutable exogenous snapshots shared by every arm. Validates everything on construction. `sectors` are static invented labels (no point-in-time sector history), copied into `PolicyContext.sectors`. |
 | `Quote(price, tradable)` | Raw (unadjusted) close used as mark and fill price; `tradable=False` = halted with stale mark. |
 | `MembershipEvent(sec, "ADD"/"EXIT", announced_ts, effective_session)` | Point-in-time constituents. |
 | `Filing(company, period_end, revision, release_ts, values)` | Fundamentals as first published (`revision 0`); restatements are stored, never served. |

@@ -1,0 +1,13 @@
+{
+ "initial_cash": 10000,
+ "fee_bps_per_side": 10,
+ "primary_eval_start_label": "2011-04-01",
+ "primary_baselines": ["CASH", "EWH", "MOM"],
+ "mom": {"lookback": 4, "top": 5, "weight_mode": "fixed_slot"},
+ "model_arms": ["DIRECT", "REPLAY", "IMAGINE"],
+ "secondary_fullfile_baselines": ["CASH", "EWH"],
+ "secondary_first_fill_index": 0,
+ "split_flag_threshold": 0.35,
+ "expected_snapshot": {"train_weeks": 12, "eval_weeks": 13, "n_tickers": 30,
+                       "total_rows": 750, "exact_header": ["date", "stock", "open", "close"]}
+}

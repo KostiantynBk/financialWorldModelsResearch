@@ -35,6 +35,7 @@ class PolicyContext:
     announced_membership: tuple
     announced_actions: tuple
     filings: tuple  # first-published filings usable at the close of t
+    sectors: MappingProxyType  # static synthetic sector labels (no point-in-time sector history)
     fee_rate: float
     half_spread: float
     cash_rate: float
