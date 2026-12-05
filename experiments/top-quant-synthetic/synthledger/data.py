@@ -102,7 +102,7 @@ class MarketData:
     """Immutable exogenous snapshots shared by every arm. Our holdings never change these prices."""
 
     def __init__(self, calendar: Calendar, quotes, membership=(), filings=(), actions=(),
-                 synthetic_only: bool = True, filing_min_full_sessions: int = 1):
+                 synthetic_only: bool = True, filing_min_full_sessions: int = 1, sectors=None):
         if not isinstance(calendar, Calendar):
             raise InputError("calendar must be a Calendar")
         if synthetic_only and not calendar.synthetic_only:
@@ -149,6 +149,15 @@ class MarketData:
                                          f"is not tradable (halted until re-added: unsupported)")
 
         self.filings = tuple(self._validate_filings(filings))
+        # Static sector labels (synthetic convention): known from listing, never changing. Point-in-time sector
+        # HISTORY is unsupported; a real study must verify sector availability per date (contract v2 open item).
+        sec_map = {}
+        for sec, label in dict(sectors or {}).items():
+            self._check_id(sec)
+            if not isinstance(label, str) or not label:
+                raise InputError(f"{sec}: sector label must be a non-empty string")
+            sec_map[sec] = label
+        self.sectors = MappingProxyType(sec_map)
         self.actions = tuple(self._validate_actions(actions))
         self._actions_at = defaultdict(list)
         for a in self.actions:

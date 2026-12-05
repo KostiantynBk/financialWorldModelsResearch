@@ -164,6 +164,7 @@ class Ledger:
             receivable_schedule=tuple((pay, amount) for pay, amount, _ in self.receivables), nav=self.daily[-1].nav, members_now=view.members_now(), eligible_next=view.eligible_for_next_fill(),
             known_out=self._known_out(view), announced_membership=tuple(view.announced_membership()),
             announced_actions=tuple(view.announced_actions()), filings=tuple(view.filings()),
+            sectors=self.market.sectors,
             fee_rate=self.a.fee_rate, half_spread=self.a.half_spread,
             cash_rate=self.a.cash_rate_per_session or 0.0, dust=self.a.dust)
 

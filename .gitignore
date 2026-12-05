@@ -20,3 +20,47 @@ experiments/top-quant-synthetic/private/
 *.pth
 .env
 .env.*
+
+# Generated outputs from the December 2026 studies stay local. Intentional aggregate reports,
+# configurations and test source are not matched by these narrow patterns.
+experiments/*/outputs/
+experiments/*/*/outputs/
+experiments/*/results-run*/
+experiments/*/*/results-run*/
+experiments/*/results_run*/
+experiments/*/*/results_run*/
+experiments/*/capsules/
+experiments/*/*/capsules/
+experiments/*/checkpoints/
+experiments/*/*/checkpoints/
+experiments/*/downloads/
+experiments/*/*/downloads/
+experiments/*/raw/
+experiments/*/*/raw/
+experiments/*/traces/
+experiments/*/*/traces/
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+experiments/**/*trace*[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]*.jsonl
+experiments/**/*[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]*trace*.jsonl
+
+# Known generated destinations of the archived drivers (specific folders, not a blanket results rule).
+experiments/top-quant-synthetic/results/
+experiments/uci-equity-demo/ledger/runs/
+experiments/matched-selloff/market/libraries/
+experiments/matched-selloff/market/results/
+experiments/counterfactual-correction/fill/fit/
+experiments/counterfactual-correction/fill/eval/
+experiments/counterfactual-correction/fill/cal/
+experiments/counterfactual-correction/fill/receipts/
+experiments/counterfactual-correction/fill/markers/
+experiments/counterfactual-correction/portfolio/fit/
+experiments/counterfactual-correction/portfolio/eval/
+experiments/counterfactual-correction/portfolio/cal/
+experiments/counterfactual-correction/portfolio/receipts/
+experiments/counterfactual-correction/portfolio/markers/
