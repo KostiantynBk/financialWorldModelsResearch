@@ -1,0 +1,141 @@
+{
+  "at": "2026-12-07T13:16:10.708003+00:00",
+  "items": [
+    {
+      "day": 3,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-03-24.pdf",
+      "length": 13745800,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 4,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-04-24.pdf",
+      "length": 15129037,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 5,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-05-24.pdf",
+      "length": 13696013,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 6,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-06-24.pdf",
+      "length": 13985380,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 7,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-07-24.pdf",
+      "length": 2311822,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 10,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-10-24.pdf",
+      "length": 2102360,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 11,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-11-24.pdf",
+      "length": 4065796,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 12,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-12-24.pdf",
+      "length": 5306058,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 13,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-13-24.pdf",
+      "length": 4668518,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 14,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-14-24.pdf",
+      "length": 3474108,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 17,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-17-24.pdf",
+      "length": 2963055,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 18,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-18-24.pdf",
+      "length": 3048999,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 20,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-20-24.pdf",
+      "length": 4506540,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 21,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-21-24.pdf",
+      "length": 4321827,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 24,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-24-24.pdf",
+      "length": 2532888,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 25,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-25-24.pdf",
+      "length": 2857111,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 26,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-26-24.pdf",
+      "length": 2717740,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 27,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-27-24.pdf",
+      "length": 739443,
+      "media": "application/pdf",
+      "status": 200
+    },
+    {
+      "day": 28,
+      "href": "https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-28-24.pdf",
+      "length": 984181,
+      "media": "application/pdf",
+      "status": 200
+    }
+  ],
+  "method": "HEAD",
+  "notices_opened": 0,
+  "source": "HTML index-locked URLs only"
+}

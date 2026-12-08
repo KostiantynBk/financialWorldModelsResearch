@@ -1,0 +1,11 @@
+{
+  "archive": "698796e9f0946501d3dc74e7696a6c8c71cf32b66026e053722a784236b37761",
+  "archive_gets": 1,
+  "max_originals": 6,
+  "personal_contact": false,
+  "retries": 0,
+  "runner_sha256": "6b41e36d6cce2ff1570671a1d42891ddd906afff776390b4fde92a8919e208d0",
+  "scope": "unchanged_30_public_filings",
+  "scope_sha256": "d28673c252a76993e94897fd706f954e419a9b3c84aafa0bfedb8afde1123c7e",
+  "user_request": "2026-12-06T18:09:42.112Z"
+}

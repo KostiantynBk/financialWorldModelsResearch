@@ -1,0 +1,4718 @@
+{
+ "computed_at_utc": "2026-12-08T07:22:57.924746+00:00",
+ "register_sha256": "5bfca5612b943650db8a83166570ac76a061b4485ffe76ab4064eb1a0243fb7b",
+ "outcomes": {
+  "EC-001": {
+   "horizon_end": "2020-02-07",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2022-07-11",
+   "rev_fy_after": {
+    "val": 1430640000,
+    "end": "2019-09-28",
+    "filed": "2019-11-26",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.83,
+   "shares_after": {
+    "val": 24153987,
+    "end": "2020-02-03",
+    "filed": "2020-02-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.97,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-002": {
+   "horizon_end": "2020-02-13",
+   "form25_delisting": "2019-03-20",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": "2019-03-12",
+   "listing_deficiency_8k_3_01": 3,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2019-03-27",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-003": {
+   "horizon_end": "2020-02-23",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-01",
+   "rev_fy_after": {
+    "val": 21568000,
+    "end": "2019-12-31",
+    "filed": "2020-03-27",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.92,
+   "shares_after": {
+    "val": 8221535,
+    "end": "2020-04-30",
+    "filed": "2020-05-13",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.0,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-004": {
+   "horizon_end": "2020-02-29",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 11,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-25",
+   "rev_fy_after": {
+    "val": 17096,
+    "end": "2019-12-31",
+    "filed": "2020-02-20",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.16,
+   "shares_after": {
+    "val": 41206632,
+    "end": "2020-04-23",
+    "filed": "2020-05-07",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.55,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-005": {
+   "horizon_end": "2020-03-06",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-10-29",
+   "rev_fy_after": {
+    "val": 86467432,
+    "end": "2019-10-31",
+    "filed": "2020-01-29",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.12,
+   "shares_after": {
+    "val": 5569349,
+    "end": "2020-03-07",
+    "filed": "2020-03-16",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.97,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-006": {
+   "horizon_end": "2020-03-06",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 9,
+   "unreg_equity_8k_24m": 9,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-05",
+   "rev_fy_after": {
+    "val": 219496000,
+    "end": "2019-12-31",
+    "filed": "2020-03-16",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.9,
+   "shares_after": {
+    "val": 96222460,
+    "end": "2020-05-04",
+    "filed": "2020-05-07",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.65,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-007": {
+   "horizon_end": "2020-03-07",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-10-16",
+   "rev_fy_after": {
+    "val": 5200682,
+    "end": "2019-05-31",
+    "filed": "2019-08-29",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.9,
+   "shares_after": {
+    "val": 11305190,
+    "end": "2020-04-14",
+    "filed": "2020-04-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.32,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "EZ Detect colorectal screening test",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-008": {
+   "horizon_end": "2020-03-07",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 10,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-30",
+   "rev_fy_after": {
+    "val": 186738,
+    "end": "2019-12-31",
+    "filed": "2020-03-10",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 3.5,
+   "shares_after": {
+    "val": 32085684,
+    "end": "2020-05-04",
+    "filed": "2020-05-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.55,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "AquAdvantage Salmon fillets",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-009": {
+   "horizon_end": "2020-03-12",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-03-10",
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-010": {
+   "horizon_end": "2020-03-12",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 6670604,
+    "end": "2019-12-31",
+    "filed": "2020-03-16",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 3.14,
+   "shares_after": {
+    "val": 34307210,
+    "end": "2020-05-11",
+    "filed": "2020-05-11",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.55,
+   "followon_phrase_docs": 10,
+   "followon_first": {
+    "date": "2018-07-05",
+    "form": "8-K",
+    "file_type": "EX-99.3",
+    "phrase": "\"follow-on orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1463972/000114420418037344/tv498020_ex99-3.htm"
+   }
+  },
+  "EC-011": {
+   "horizon_end": "2020-03-13",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2023-12-12",
+   "rev_fy_after": {
+    "val": 23492000,
+    "end": "2019-12-31",
+    "filed": "2020-03-30",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.28,
+   "shares_after": {
+    "val": 30420685,
+    "end": "2020-05-20",
+    "filed": "2020-05-20",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.07,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-012": {
+   "horizon_end": "2020-03-18",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2020-04-14",
+   "rev_fy_after": {
+    "val": 3375900000,
+    "end": "2019-12-31",
+    "filed": "2020-03-18",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.27,
+   "shares_after": {
+    "val": 32527026,
+    "end": "2020-02-15",
+    "filed": "2020-03-18",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.02,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "ABS materials from Lewisport mill",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-013": {
+   "horizon_end": "2020-04-01",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 14,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 1528730,
+    "end": "2019-12-31",
+    "filed": "2020-03-30",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 2.07,
+   "shares_after": {
+    "val": 298663672,
+    "end": "2020-05-08",
+    "filed": "2020-05-15",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.12,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-014": {
+   "horizon_end": "2020-04-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-10-26",
+   "rev_fy_after": {
+    "val": 971684000,
+    "end": "2019-12-31",
+    "filed": "2020-02-20",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.99,
+   "shares_after": {
+    "val": 32599412,
+    "end": "2020-05-04",
+    "filed": "2020-05-07",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.89,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-015": {
+   "horizon_end": "2020-04-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-18",
+   "rev_fy_after": {
+    "val": 414806000,
+    "end": "2019-12-31",
+    "filed": "2020-02-27",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.91,
+   "shares_after": {
+    "val": 35060690,
+    "end": "2020-05-04",
+    "filed": "2020-05-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.92,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2019-10-24",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1042893/000119312519273711/d817963dex991.htm"
+   }
+  },
+  "EC-016": {
+   "horizon_end": "2020-05-02",
+   "form25_delisting": "2019-11-18",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-02",
+   "rev_fy_after": {
+    "val": 5389089,
+    "end": "2019-09-30",
+    "filed": "2019-12-12",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.13,
+   "shares_after": {
+    "val": 4651843,
+    "end": "2020-05-08",
+    "filed": "2020-05-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.15,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-017": {
+   "horizon_end": "2020-05-03",
+   "form25_delisting": "2019-11-01",
+   "form15_deregistration": "2019-12-16",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2019-06-07",
+   "change_of_control_8k_5_01": "2019-11-01",
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2020-02-28",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-018": {
+   "horizon_end": "2020-05-07",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 58308019,
+    "end": "2019-12-31",
+    "filed": "2020-03-26",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 16485362,
+    "end": "2020-04-30",
+    "filed": "2020-05-15",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.29,
+   "followon_phrase_docs": 4,
+   "followon_first": {
+    "date": "2018-06-26",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"second order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1394056/000156459018016163/oss-ex991_6.htm"
+   }
+  },
+  "EC-019": {
+   "horizon_end": "2020-05-13",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-23",
+   "rev_fy_after": {
+    "val": 24801141,
+    "end": "2019-12-31",
+    "filed": "2020-05-14",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.72,
+   "shares_after": {
+    "val": 10125681,
+    "end": "2020-06-29",
+    "filed": "2020-06-29",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.0,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2018-08-09",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1622345/000161577418007800/s111996_ex99-1.htm"
+   }
+  },
+  "EC-020": {
+   "horizon_end": "2020-05-14",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 29,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2023-11-20",
+   "rev_fy_after": {
+    "val": 5528566,
+    "end": "2019-12-31",
+    "filed": "2020-03-27",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.09,
+   "shares_after": {
+    "val": 131100876,
+    "end": "2020-05-08",
+    "filed": "2020-05-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.92,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-021": {
+   "horizon_end": "2020-05-14",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 10,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-09-30",
+   "rev_fy_after": {
+    "val": 370647,
+    "end": "2020-01-31",
+    "filed": "2020-04-14",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 5512928,
+    "end": "2020-06-04",
+    "filed": "2020-06-04",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.26,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-022": {
+   "horizon_end": "2020-08-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 3,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 5,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 29518809,
+    "end": "2019-12-28",
+    "filed": "2020-03-11",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.06,
+   "shares_after": {
+    "val": 84963042,
+    "end": "2020-08-04",
+    "filed": "2020-08-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.11,
+   "followon_phrase_docs": 2,
+   "followon_first": {
+    "date": "2020-05-05",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/771266/000115752320000650/a52214206_ex991.htm"
+   },
+   "product_mentions_24m": {
+    "query": "FWS-I units",
+    "docs": 1,
+    "forms": [
+     "8-K"
+    ]
+   }
+  },
+  "EC-023": {
+   "horizon_end": "2020-08-05",
+   "form25_delisting": "2019-12-17",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 10,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2020-08-24",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-024": {
+   "horizon_end": "2020-09-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 5,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-23",
+   "rev_fy_after": {
+    "val": 63000,
+    "end": "2019-12-31",
+    "filed": "2020-03-19",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 7232836,
+    "end": "2020-11-11",
+    "filed": "2020-11-12",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.24,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "BoxSizeID",
+    "docs": 5,
+    "forms": [
+     "10-K",
+     "8-K"
+    ]
+   }
+  },
+  "EC-025": {
+   "horizon_end": "2020-09-11",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2023-11-09",
+   "rev_fy_after": {
+    "val": 27883649,
+    "end": "2019-12-31",
+    "filed": "2020-05-14",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.69,
+   "shares_after": {
+    "val": 51700000,
+    "end": "2020-11-12",
+    "filed": "2020-11-13",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.99,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-026": {
+   "horizon_end": "2020-10-15",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-07-15",
+   "rev_fy_after": {
+    "val": 394889000,
+    "end": "2020-02-29",
+    "filed": "2020-06-15",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.78,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-027": {
+   "horizon_end": "2020-10-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 6090000000,
+    "end": "2020-12-31",
+    "filed": "2021-02-12",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.83,
+   "shares_after": {
+    "val": 388264052,
+    "end": "2020-10-26",
+    "filed": "2020-10-27",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.01,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "symmetric propagation resistivity LWD tool",
+    "docs": 1,
+    "forms": [
+     "8-K"
+    ]
+   }
+  },
+  "EC-028": {
+   "horizon_end": "2020-10-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 8,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-06-06",
+   "rev_fy_after": {
+    "val": 1790000,
+    "end": "2020-06-30",
+    "filed": "2020-08-21",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.48,
+   "shares_after": {
+    "val": 38627814,
+    "end": "2020-10-22",
+    "filed": "2020-10-30",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.74,
+   "followon_phrase_docs": 8,
+   "followon_first": {
+    "date": "2018-11-05",
+    "form": "10-Q",
+    "file_type": "10-Q",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1584754/000161577418012025/s113517_10q.htm"
+   }
+  },
+  "EC-029": {
+   "horizon_end": "2020-10-28",
+   "form25_delisting": "2020-03-30",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 31,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-12",
+   "rev_fy_after": {
+    "val": 3587894,
+    "end": "2019-12-31",
+    "filed": "2020-05-29",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.07,
+   "shares_after": {
+    "val": 49770265,
+    "end": "2020-11-20",
+    "filed": "2020-11-23",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.26,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-030": {
+   "horizon_end": "2020-10-29",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 215691000,
+    "end": "2020-12-31",
+    "filed": "2021-02-25",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 1.12,
+   "shares_after": {
+    "val": 40634029,
+    "end": "2020-11-01",
+    "filed": "2020-11-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.01,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "FIDO-compliant software authentication solution",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-031": {
+   "horizon_end": "2020-11-07",
+   "form25_delisting": "2019-10-03",
+   "form15_deregistration": "2019-10-15",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2019-07-25",
+   "change_of_control_8k_5_01": "2019-10-03",
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2020-02-13",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2019-08-01",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/49615/000149315219011502/ex99-1.htm"
+   }
+  },
+  "EC-032": {
+   "horizon_end": "2020-11-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2021-05-07",
+   "rev_fy_after": {
+    "val": 828586000,
+    "end": "2020-10-03",
+    "filed": "2020-12-15",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.06,
+   "shares_after": {
+    "val": 19474695,
+    "end": "2021-02-04",
+    "filed": "2021-02-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.09,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-033": {
+   "horizon_end": "2020-12-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 5,
+   "unreg_equity_8k_24m": 10,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-01-11",
+   "rev_fy_after": {
+    "val": 544275,
+    "end": "2020-12-31",
+    "filed": "2021-04-15",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 77.51,
+   "shares_after": {
+    "val": 19578258,
+    "end": "2020-11-19",
+    "filed": "2020-11-19",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.02,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "NeuroCap and NeuroEEG",
+    "docs": 13,
+    "forms": [
+     "1-A",
+     "1-A/A",
+     "10-K",
+     "10-Q",
+     "10-Q/A",
+     "424B4",
+     "8-K",
+     "POS AM",
+     "S-1/A"
+    ]
+   }
+  },
+  "EC-034": {
+   "horizon_end": "2020-12-16",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 13,
+   "unreg_equity_8k_24m": 12,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2023-06-30",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 5004984,
+    "end": "2021-02-10",
+    "filed": "2021-02-11",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.14,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "InMotion ARM Interactive Therapy Systems",
+    "docs": 12,
+    "forms": [
+     "10-K",
+     "10-Q",
+     "424B3",
+     "S-1/A"
+    ]
+   }
+  },
+  "EC-035": {
+   "horizon_end": "2020-12-18",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": "2019-01-29",
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-18",
+   "rev_fy_after": {
+    "val": 3491699000,
+    "end": "2020-12-31",
+    "filed": "2021-02-17",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.96,
+   "shares_after": {
+    "val": 301189530,
+    "end": "2021-02-12",
+    "filed": "2021-02-17",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.95,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-036": {
+   "horizon_end": "2021-02-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-02",
+   "rev_fy_after": {
+    "val": 794247000,
+    "end": "2020-12-31",
+    "filed": "2021-02-26",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2019-05-09",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"repeat orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1664703/000166470319000010/lettertoshareholderdated.htm"
+   }
+  },
+  "EC-037": {
+   "horizon_end": "2021-02-06",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 2256107000,
+    "end": "2021-03-31",
+    "filed": "2021-05-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.41,
+   "shares_after": {
+    "val": 68505328,
+    "end": "2021-01-22",
+    "filed": "2021-02-08",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.15,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2019-11-07",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312519287334/d786884dex991.htm"
+   },
+   "product_mentions_24m": {
+    "query": "NSA-certified Mini Crypto devices",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-038": {
+   "horizon_end": "2021-02-07",
+   "form25_delisting": "2019-03-26",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-07-01",
+   "rev_fy_after": {
+    "val": 11582520,
+    "end": "2021-03-31",
+    "filed": "2021-06-29",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.16,
+   "shares_after": {
+    "val": 3255887,
+    "end": "2021-02-12",
+    "filed": "2021-02-16",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.0,
+   "followon_phrase_docs": 12,
+   "followon_first": {
+    "date": "2019-07-01",
+    "form": "10-K",
+    "file_type": "10-K",
+    "phrase": "\"additional order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/96885/000118518519000932/telinstru20190331_10k.htm"
+   }
+  },
+  "EC-039": {
+   "horizon_end": "2021-02-20",
+   "form25_delisting": "2020-06-29",
+   "form15_deregistration": "2020-07-09",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2020-03-16",
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2021-02-16",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "MavriqCM and EcoXiP memory",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-040": {
+   "horizon_end": "2021-02-24",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 14,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-05-09",
+   "rev_fy_after": {
+    "val": 2071010,
+    "end": "2020-12-31",
+    "filed": "2021-04-23",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 0,
+    "end": "2021-05-15",
+    "filed": "2021-05-24",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.0,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-041": {
+   "horizon_end": "2021-02-26",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 208475000,
+    "end": "2020-12-31",
+    "filed": "2021-03-11",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.03,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "Corticotropin API (Cortrophin Gel re-commercialization)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-042": {
+   "horizon_end": "2021-03-04",
+   "form25_delisting": null,
+   "form15_deregistration": "2020-12-23",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-30",
+   "rev_fy_after": {
+    "val": 916498000,
+    "end": "2020-12-31",
+    "filed": "2021-02-25",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 1.06,
+   "shares_after": {
+    "val": 44451658,
+    "end": "2021-04-23",
+    "filed": "2021-05-04",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.01,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-043": {
+   "horizon_end": "2021-03-11",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 23851000,
+    "end": "2020-12-31",
+    "filed": "2021-03-04",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 101.06,
+   "shares_after": {
+    "val": 37200473,
+    "end": "2021-05-06",
+    "filed": "2021-05-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.14,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-044": {
+   "horizon_end": "2021-03-12",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-16",
+   "rev_fy_after": {
+    "val": 87584690,
+    "end": "2020-12-31",
+    "filed": "2021-04-15",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.08,
+   "shares_after": {
+    "val": 12132606,
+    "end": "2021-04-15",
+    "filed": "2021-04-15",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.03,
+   "followon_phrase_docs": 3,
+   "followon_first": {
+    "date": "2019-08-07",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/889348/000138713119005808/ex99-1.htm"
+   }
+  },
+  "EC-045": {
+   "horizon_end": "2021-03-18",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-16",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 32395816,
+    "end": "2021-05-15",
+    "filed": "2021-05-20",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.99,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-046": {
+   "horizon_end": "2021-04-09",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 5,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-02",
+   "rev_fy_after": {
+    "val": 130725777,
+    "end": "2020-12-31",
+    "filed": "2021-03-11",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 2.49,
+   "shares_after": {
+    "val": 72163198,
+    "end": "2021-05-12",
+    "filed": "2021-05-13",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.26,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-047": {
+   "horizon_end": "2021-04-17",
+   "form25_delisting": "2021-01-29",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-09",
+   "rev_fy_after": {
+    "val": 1177100000,
+    "end": "2020-12-31",
+    "filed": "2021-03-01",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.09,
+   "shares_after": {
+    "val": 36348534,
+    "end": "2021-04-19",
+    "filed": "2021-04-22",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.15,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-048": {
+   "horizon_end": "2021-04-29",
+   "form25_delisting": "2020-05-28",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 79619000000,
+    "end": "2020-12-31",
+    "filed": "2021-02-12",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.65,
+   "shares_after": {
+    "val": 8781303049,
+    "end": "2021-06-30",
+    "filed": "2021-07-27",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.01,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-049": {
+   "horizon_end": "2021-04-30",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 8,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 18194000000,
+    "end": "2021-01-01",
+    "filed": "2021-03-01",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 2.95,
+   "shares_after": {
+    "val": 204983822,
+    "end": "2021-04-30",
+    "filed": "2021-05-03",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.74,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2020-10-30",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205820000061/exhibit991q3cy20earnin.htm"
+   }
+  },
+  "EC-050": {
+   "horizon_end": "2021-05-02",
+   "form25_delisting": "2019-09-23",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": "2021-03-22",
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-07",
+   "rev_fy_after": {
+    "val": 618000,
+    "end": "2020-12-31",
+    "filed": "2021-03-31",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 0.12,
+   "shares_after": {
+    "val": 293566891,
+    "end": "2021-05-21",
+    "filed": "2021-05-25",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 4.03,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-051": {
+   "horizon_end": "2021-05-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-04-22",
+   "rev_fy_after": {
+    "val": 167498000,
+    "end": "2020-12-31",
+    "filed": "2021-03-11",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.69,
+   "shares_after": {
+    "val": 19906730,
+    "end": "2021-08-02",
+    "filed": "2021-08-03",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.01,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "PM/Manitex boom trucks",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-052": {
+   "horizon_end": "2021-05-08",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-02-21",
+   "rev_fy_after": {
+    "val": 26199000,
+    "end": "2020-12-31",
+    "filed": "2021-02-25",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.77,
+   "shares_after": {
+    "val": 45487609,
+    "end": "2021-07-30",
+    "filed": "2021-08-03",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.38,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-053": {
+   "horizon_end": "2021-05-21",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-07",
+   "rev_fy_after": {
+    "val": 609691000,
+    "end": "2020-10-31",
+    "filed": "2021-01-15",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.14,
+   "shares_after": {
+    "val": 61979000,
+    "end": "2021-05-21",
+    "filed": "2021-06-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.92,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "G10.5+ photomask",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-054": {
+   "horizon_end": "2021-06-02",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-11-13",
+   "rev_fy_after": {
+    "val": 6199186000,
+    "end": "2021-01-30",
+    "filed": "2021-03-30",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.18,
+   "shares_after": {
+    "val": 34639480,
+    "end": "2021-06-04",
+    "filed": "2021-06-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.86,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-055": {
+   "horizon_end": "2021-06-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 1395529000,
+    "end": "2020-12-31",
+    "filed": "2021-03-02",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.09,
+   "shares_after": {
+    "val": 11724717,
+    "end": "2021-08-04",
+    "filed": "2021-08-10",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.03,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-056": {
+   "horizon_end": "2021-07-04",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 8,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-05-08",
+   "rev_fy_after": {
+    "val": 285319,
+    "end": "2021-03-31",
+    "filed": "2021-11-15",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 4.99,
+   "shares_after": {
+    "val": 287871214,
+    "end": "2021-08-13",
+    "filed": "2021-08-16",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 3.95,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-057": {
+   "horizon_end": "2021-07-24",
+   "form25_delisting": "2020-12-31",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2020-02-12",
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-07-28",
+   "rev_fy_after": {
+    "val": 1899996000,
+    "end": "2020-12-31",
+    "filed": "2021-03-01",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.56,
+   "shares_after": {
+    "val": 201802181,
+    "end": "2021-07-23",
+    "filed": "2021-07-29",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.61,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "ESP installations (electric submersible pumps)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-058": {
+   "horizon_end": "2021-07-29",
+   "form25_delisting": "2019-10-28",
+   "form15_deregistration": "2019-11-08",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2019-09-10",
+   "change_of_control_8k_5_01": "2019-10-28",
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2022-01-05",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-059": {
+   "horizon_end": "2021-07-29",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 5,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-27",
+   "rev_fy_after": {
+    "val": 774425000,
+    "end": "2020-12-31",
+    "filed": "2021-02-16",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 2.45,
+   "shares_after": {
+    "val": 134912448,
+    "end": "2021-10-22",
+    "filed": "2021-10-26",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.11,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-060": {
+   "horizon_end": "2021-07-31",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-01",
+   "rev_fy_after": {
+    "val": 1594800000,
+    "end": "2020-12-31",
+    "filed": "2021-02-19",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.88,
+   "shares_after": {
+    "val": 33593165,
+    "end": "2021-07-20",
+    "filed": "2021-07-30",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.95,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "ENVIROFIL PCC minerals recycling technology",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-061": {
+   "horizon_end": "2021-07-31",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-10-15",
+   "rev_fy_after": {
+    "val": 4015307000,
+    "end": "2021-04-03",
+    "filed": "2021-05-24",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.3,
+   "shares_after": {
+    "val": 111141526,
+    "end": "2021-07-29",
+    "filed": "2021-08-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.93,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-062": {
+   "horizon_end": "2021-08-01",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-09",
+   "rev_fy_after": {
+    "val": 0,
+    "end": "2020-12-31",
+    "filed": "2021-02-22",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.0,
+   "shares_after": {
+    "val": 16989177,
+    "end": "2021-07-30",
+    "filed": "2021-08-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.01,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "FlushSeal glass sealing technology",
+    "docs": 2,
+    "forms": [
+     "8-K"
+    ]
+   }
+  },
+  "EC-063": {
+   "horizon_end": "2021-08-05",
+   "form25_delisting": "2019-11-18",
+   "form15_deregistration": "2019-11-29",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 13,
+   "unreg_equity_8k_24m": 5,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-01",
+   "rev_fy_after": {
+    "val": -93237000,
+    "end": "2020-12-31",
+    "filed": "2021-05-14",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": -0.53,
+   "shares_after": {
+    "val": 574355448,
+    "end": "2021-08-02",
+    "filed": "2021-08-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.34,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-064": {
+   "horizon_end": "2021-08-05",
+   "form25_delisting": "2019-12-06",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-18",
+   "rev_fy_after": {
+    "val": 12829000,
+    "end": "2020-12-31",
+    "filed": "2021-05-11",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.74,
+   "shares_after": {
+    "val": 22366804,
+    "end": "2021-08-10",
+    "filed": "2021-08-12",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.02,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "drug delivery products (ClearPoint)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-065": {
+   "horizon_end": "2021-08-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-02",
+   "rev_fy_after": {
+    "val": 1935600000,
+    "end": "2020-12-31",
+    "filed": "2021-02-25",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.33,
+   "shares_after": {
+    "val": 48400823,
+    "end": "2021-07-15",
+    "filed": "2021-08-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.0,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-066": {
+   "horizon_end": "2021-08-06",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-24",
+   "rev_fy_after": {
+    "val": 55209000,
+    "end": "2020-12-31",
+    "filed": "2021-03-31",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.98,
+   "shares_after": {
+    "val": 7420616,
+    "end": "2021-08-10",
+    "filed": "2021-08-12",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.1,
+   "followon_phrase_docs": 10,
+   "followon_first": {
+    "date": "2019-12-19",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/278165/000149315219019436/ex99-1.htm"
+   }
+  },
+  "EC-067": {
+   "horizon_end": "2021-08-06",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 5,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2022-02-14",
+   "rev_fy_after": {
+    "val": 59253000,
+    "end": "2020-12-31",
+    "filed": "2021-03-11",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.92,
+   "shares_after": {
+    "val": 22218142,
+    "end": "2021-08-11",
+    "filed": "2021-08-11",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.35,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-068": {
+   "horizon_end": "2021-08-12",
+   "form25_delisting": null,
+   "form15_deregistration": "2021-07-12",
+   "bankruptcy_8k_1_03": "2020-12-21",
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": "2019-08-29",
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2021-07-12",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "hemp-CBD products",
+    "docs": 6,
+    "forms": [
+     "10-K",
+     "10-K/A",
+     "10-Q",
+     "10-Q/A",
+     "8-K",
+     "8-K/A"
+    ]
+   }
+  },
+  "EC-069": {
+   "horizon_end": "2021-08-18",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 37,
+   "unreg_equity_8k_24m": 18,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-24",
+   "rev_fy_after": {
+    "val": 1252272,
+    "end": "2020-12-31",
+    "filed": "2021-03-15",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 0.89,
+   "shares_after": {
+    "val": 65576334,
+    "end": "2021-11-05",
+    "filed": "2021-11-10",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.1,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "STREAMWAY units (four machines)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-070": {
+   "horizon_end": "2021-10-07",
+   "form25_delisting": null,
+   "form15_deregistration": "2020-10-13",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2020-10-16",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-071": {
+   "horizon_end": "2021-11-04",
+   "form25_delisting": "2021-05-17",
+   "form15_deregistration": "2021-05-26",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2021-03-15",
+   "change_of_control_8k_5_01": "2021-05-17",
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2021-05-26",
+   "rev_fy_after": {
+    "val": 807764000,
+    "end": "2020-12-31",
+    "filed": "2021-03-10",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.61,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-072": {
+   "horizon_end": "2021-11-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 75442000,
+    "end": "2021-12-31",
+    "filed": "2022-02-24",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 2.71,
+   "shares_after": {
+    "val": 251256353,
+    "end": "2021-10-29",
+    "filed": "2021-11-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.33,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-073": {
+   "horizon_end": "2021-11-11",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2021-02-19",
+   "change_of_control_8k_5_01": "2019-12-17",
+   "financing_filings_24m": 6,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-18",
+   "rev_fy_after": {
+    "val": 513085000,
+    "end": "2021-05-31",
+    "filed": "2021-07-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 11.9,
+   "shares_after": {
+    "val": 466522611,
+    "end": "2022-01-04",
+    "filed": "2022-01-10",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-074": {
+   "horizon_end": "2021-12-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 5,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-17",
+   "rev_fy_after": {
+    "val": 42160000,
+    "end": "2021-11-30",
+    "filed": "2022-02-11",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 168.49,
+   "shares_after": {
+    "val": 23815418,
+    "end": "2022-02-01",
+    "filed": "2022-02-11",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.23,
+   "followon_phrase_docs": 5,
+   "followon_first": {
+    "date": "2021-06-01",
+    "form": "S-1",
+    "file_type": "S-1",
+    "phrase": "\"repeat orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1354866/000138713121006260/byrn-s1_060121.htm"
+   },
+   "product_mentions_24m": {
+    "query": "Byrna HD Personal Security Device",
+    "docs": 38,
+    "forms": [
+     "10-K",
+     "10-Q",
+     "424B4",
+     "8-K",
+     "S-1",
+     "S-1/A"
+    ]
+   }
+  },
+  "EC-075": {
+   "horizon_end": "2022-01-08",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 16600000,
+    "end": "2021-05-31",
+    "filed": "2021-08-27",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.79,
+   "shares_after": {
+    "val": 26841819,
+    "end": "2021-12-31",
+    "filed": "2022-01-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.18,
+   "followon_phrase_docs": 3,
+   "followon_first": {
+    "date": "2020-07-16",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1040470/000165495420007778/aehr_ex991.htm"
+   }
+  },
+  "EC-076": {
+   "horizon_end": "2022-01-21",
+   "form25_delisting": "2021-12-06",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-30",
+   "rev_fy_after": {
+    "val": 20502000000,
+    "end": "2021-12-31",
+    "filed": "2022-02-11",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.9,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-077": {
+   "horizon_end": "2022-02-18",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2023-01-31",
+   "rev_fy_after": {
+    "val": 92774000,
+    "end": "2021-12-31",
+    "filed": "2022-03-11",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.43,
+   "shares_after": {
+    "val": 7403683,
+    "end": "2022-04-30",
+    "filed": "2022-05-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.04,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-078": {
+   "horizon_end": "2022-02-19",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 7339000000,
+    "end": "2021-12-31",
+    "filed": "2022-02-22",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.49,
+   "shares_after": {
+    "val": 139560024,
+    "end": "2022-04-21",
+    "filed": "2022-04-28",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.98,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "K-SAAT commercial-scale facility (KBR technology)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-079": {
+   "horizon_end": "2022-02-24",
+   "form25_delisting": null,
+   "form15_deregistration": "2021-06-09",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 9,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2021-06-09",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 3,
+   "followon_first": {
+    "date": "2020-08-06",
+    "form": "CORRESP",
+    "file_type": "CORRESP",
+    "phrase": "\"second order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1678746/000114036120017712/filename2.pdf"
+   }
+  },
+  "EC-080": {
+   "horizon_end": "2022-04-02",
+   "form25_delisting": "2022-01-26",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 7,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2022-12-13",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-081": {
+   "horizon_end": "2022-04-03",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 9,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 65632000,
+    "end": "2021-06-30",
+    "filed": "2021-09-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 8.97,
+   "shares_after": {
+    "val": 38574875,
+    "end": "2022-05-09",
+    "filed": "2022-05-16",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.68,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2020-04-15",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"second order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385818/000165495420004096/aytu_ex991.htm"
+   },
+   "product_mentions_24m": {
+    "query": "COVID-19 IgG/IgM Point-of-Care Rapid Test",
+    "docs": 1,
+    "forms": [
+     "8-K"
+    ]
+   }
+  },
+  "EC-082": {
+   "horizon_end": "2022-04-07",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2022-05-20",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-083": {
+   "horizon_end": "2022-04-23",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-07",
+   "rev_fy_after": {
+    "val": 1074751000,
+    "end": "2021-12-31",
+    "filed": "2022-03-01",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.08,
+   "shares_after": {
+    "val": 56680546,
+    "end": "2022-05-03",
+    "filed": "2022-05-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.03,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-084": {
+   "horizon_end": "2022-05-01",
+   "form25_delisting": null,
+   "form15_deregistration": "2022-01-27",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2022-01-27",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-085": {
+   "horizon_end": "2022-05-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-17",
+   "rev_fy_after": {
+    "val": 614781000,
+    "end": "2021-12-31",
+    "filed": "2022-02-25",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.75,
+   "shares_after": {
+    "val": 93999672,
+    "end": "2022-08-01",
+    "filed": "2022-08-03",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.05,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-086": {
+   "horizon_end": "2022-06-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2023-02-14",
+   "rev_fy_after": {
+    "val": 488589,
+    "end": "2021-10-31",
+    "filed": "2022-04-15",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.04,
+   "shares_after": {
+    "val": 2024519388,
+    "end": "2022-09-07",
+    "filed": "2022-09-16",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.78,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-087": {
+   "horizon_end": "2022-07-08",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 6,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 5,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-17",
+   "rev_fy_after": {
+    "val": 1695000,
+    "end": "2021-12-31",
+    "filed": "2022-04-15",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 3.2,
+   "shares_after": {
+    "val": 27997793,
+    "end": "2022-08-11",
+    "filed": "2022-08-15",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 6.49,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-088": {
+   "horizon_end": "2022-08-11",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 777552000,
+    "end": "2022-06-30",
+    "filed": "2022-09-20",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.72,
+   "shares_after": {
+    "val": 27407975,
+    "end": "2022-10-31",
+    "filed": "2022-11-07",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.09,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-089": {
+   "horizon_end": "2022-08-14",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 9,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 867000,
+    "end": "2021-12-30",
+    "filed": "2022-03-14",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 3.54,
+   "shares_after": {
+    "val": 9035411,
+    "end": "2022-11-08",
+    "filed": "2022-11-10",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.62,
+   "followon_phrase_docs": 5,
+   "followon_first": {
+    "date": "2021-02-11",
+    "form": "424B5",
+    "file_type": "424B5",
+    "phrase": "\"second order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1104038/000121465921001583/g210211424b5.htm"
+   }
+  },
+  "EC-090": {
+   "horizon_end": "2022-08-18",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2021-04-21",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-091": {
+   "horizon_end": "2022-09-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-18",
+   "rev_fy_after": {
+    "val": 203050000,
+    "end": "2021-12-31",
+    "filed": "2022-03-22",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.88,
+   "shares_after": {
+    "val": 17223306,
+    "end": "2022-10-27",
+    "filed": "2022-11-07",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.29,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-092": {
+   "horizon_end": "2022-11-12",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-20",
+   "rev_fy_after": {
+    "val": 116828000,
+    "end": "2022-12-31",
+    "filed": "2023-03-22",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 1.93,
+   "shares_after": {
+    "val": 11022949,
+    "end": "2022-10-31",
+    "filed": "2022-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.05,
+   "followon_phrase_docs": 2,
+   "followon_first": {
+    "date": "2021-05-11",
+    "form": "8-K",
+    "file_type": "EX-99.4",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1036262/000143774921011703/ex_248626.htm"
+   }
+  },
+  "EC-093": {
+   "horizon_end": "2022-11-13",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 12,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-16",
+   "rev_fy_after": {
+    "val": 2607293,
+    "end": "2022-12-31",
+    "filed": "2023-03-30",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.75,
+   "shares_after": {
+    "val": 53698500,
+    "end": "2022-11-10",
+    "filed": "2022-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.72,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-094": {
+   "horizon_end": "2022-11-23",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 6,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-27",
+   "rev_fy_after": {
+    "val": 1243186,
+    "end": "2022-12-31",
+    "filed": "2023-03-29",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 9315508,
+    "end": "2022-11-11",
+    "filed": "2022-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.42,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-095": {
+   "horizon_end": "2022-12-18",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-01-02",
+   "rev_fy_after": {
+    "val": 626619,
+    "end": "2021-12-31",
+    "filed": "2022-04-11",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.17,
+   "shares_after": {
+    "val": 176623223,
+    "end": "2022-09-30",
+    "filed": "2022-11-21",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.25,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-096": {
+   "horizon_end": "2023-02-16",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 5,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 25,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-02-28",
+   "rev_fy_after": {
+    "val": 1269000,
+    "end": "2022-12-31",
+    "filed": "2023-06-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 2.57,
+   "shares_after": {
+    "val": 6063964,
+    "end": "2023-05-09",
+    "filed": "2023-05-11",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.09,
+   "followon_phrase_docs": 2,
+   "followon_first": {
+    "date": "2021-05-05",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"reorder\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1780097/000156459021023624/bxrx-ex991_6.htm"
+   }
+  },
+  "EC-097": {
+   "horizon_end": "2023-02-22",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2023-10-16",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2021-03-24",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"additional order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1574910/000147793221001597/riii_ex991.htm"
+   }
+  },
+  "EC-098": {
+   "horizon_end": "2023-02-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": "2021-04-14",
+   "financing_filings_24m": 25,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 17924000,
+    "end": "2022-12-31",
+    "filed": "2023-02-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 115848976,
+    "end": "2023-05-04",
+    "filed": "2023-05-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": null,
+   "followon_phrase_docs": 6,
+   "followon_first": {
+    "date": "2021-11-10",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828021022682/ex-991pressreleaseq32021.htm"
+   }
+  },
+  "EC-099": {
+   "horizon_end": "2023-03-02",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 14,
+   "unreg_equity_8k_24m": 5,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-05-07",
+   "rev_fy_after": {
+    "val": 269847000,
+    "end": "2022-12-31",
+    "filed": "2023-03-16",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.77,
+   "shares_after": {
+    "val": 369385614,
+    "end": "2023-05-05",
+    "filed": "2023-05-10",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.54,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-100": {
+   "horizon_end": "2023-03-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-12",
+   "rev_fy_after": {
+    "val": 50951000,
+    "end": "2022-12-31",
+    "filed": "2023-03-16",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.15,
+   "shares_after": {
+    "val": 16998187,
+    "end": "2023-04-23",
+    "filed": "2023-05-04",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.36,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-101": {
+   "horizon_end": "2023-03-11",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-10-14",
+   "rev_fy_after": {
+    "val": 85254000,
+    "end": "2022-10-31",
+    "filed": "2023-01-24",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 1.98,
+   "shares_after": {
+    "val": 10291067,
+    "end": "2023-03-10",
+    "filed": "2023-03-13",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.03,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2021-03-16",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774921006101/ex_234337.htm"
+   }
+  },
+  "EC-102": {
+   "horizon_end": "2023-03-25",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 7020258,
+    "end": "2022-12-31",
+    "filed": "2023-06-01",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 3.1,
+   "shares_after": {
+    "val": 9234833,
+    "end": "2023-06-08",
+    "filed": "2023-06-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.15,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-103": {
+   "horizon_end": "2023-03-31",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 10,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-02",
+   "rev_fy_after": {
+    "val": 5884000,
+    "end": "2022-12-31",
+    "filed": "2023-03-31",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 2.42,
+   "shares_after": {
+    "val": 284690284,
+    "end": "2023-05-15",
+    "filed": "2023-05-17",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.19,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-104": {
+   "horizon_end": "2023-04-01",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 3,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 13,
+   "unreg_equity_8k_24m": 9,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-08-12",
+   "rev_fy_after": {
+    "val": 100936000,
+    "end": "2022-12-31",
+    "filed": "2023-03-30",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 3.77,
+   "shares_after": {
+    "val": 787022216,
+    "end": "2023-03-28",
+    "filed": "2023-03-30",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.88,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-105": {
+   "horizon_end": "2023-05-03",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-04-14",
+   "rev_fy_after": {
+    "val": 35761000,
+    "end": "2022-12-31",
+    "filed": "2023-02-16",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.37,
+   "shares_after": {
+    "val": 25924280,
+    "end": "2023-05-02",
+    "filed": "2023-05-04",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.08,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-106": {
+   "horizon_end": "2023-05-14",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2022-08-18",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-107": {
+   "horizon_end": "2023-06-08",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-24",
+   "rev_fy_after": {
+    "val": 549994000,
+    "end": "2023-07-31",
+    "filed": "2023-10-12",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.89,
+   "shares_after": {
+    "val": 27884090,
+    "end": "2023-06-02",
+    "filed": "2023-06-08",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.07,
+   "followon_phrase_docs": 3,
+   "followon_first": {
+    "date": "2021-12-09",
+    "form": "10-Q",
+    "file_type": "10-Q",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/23197/000002319721000123/cmtl-20211031.htm"
+   }
+  },
+  "EC-108": {
+   "horizon_end": "2023-06-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-04",
+   "rev_fy_after": {
+    "val": 540536000,
+    "end": "2023-04-30",
+    "filed": "2023-06-28",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 1.47,
+   "shares_after": {
+    "val": 26290440,
+    "end": "2023-08-30",
+    "filed": "2023-09-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.07,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-109": {
+   "horizon_end": "2023-06-30",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 10,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-25",
+   "rev_fy_after": {
+    "val": 1561000,
+    "end": "2022-12-31",
+    "filed": "2023-03-29",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 2.63,
+   "shares_after": {
+    "val": 4208029,
+    "end": "2023-08-04",
+    "filed": "2023-08-08",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.17,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-110": {
+   "horizon_end": "2023-08-03",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 553213000,
+    "end": "2022-12-31",
+    "filed": "2023-02-27",
+    "tag": "RevenueFromContractWithCustomerIncludingAssessedTax"
+   },
+   "rev_growth_x": 1.46,
+   "shares_after": {
+    "val": 130079173,
+    "end": "2023-10-27",
+    "filed": "2023-10-30",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.03,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-111": {
+   "horizon_end": "2023-08-03",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 5,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-04",
+   "rev_fy_after": {
+    "val": 72050000,
+    "end": "2022-12-31",
+    "filed": "2023-03-08",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.22,
+   "shares_after": {
+    "val": 75032367,
+    "end": "2023-08-07",
+    "filed": "2023-08-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.1,
+   "followon_phrase_docs": 3,
+   "followon_first": {
+    "date": "2023-04-19",
+    "form": "PRE 14A",
+    "file_type": "PRE 14A",
+    "phrase": "\"repeat order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1386570/000162828023012057/cdxc-20230419.htm"
+   }
+  },
+  "EC-112": {
+   "horizon_end": "2023-08-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-08-13",
+   "rev_fy_after": {
+    "val": 440590000,
+    "end": "2023-03-31",
+    "filed": "2023-05-25",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.6,
+   "shares_after": {
+    "val": 33696760,
+    "end": "2023-11-01",
+    "filed": "2023-11-02",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.01,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-113": {
+   "horizon_end": "2023-08-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 157118000,
+    "end": "2023-03-31",
+    "filed": "2023-06-08",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.61,
+   "shares_after": {
+    "val": 10702731,
+    "end": "2023-11-03",
+    "filed": "2023-11-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.08,
+   "followon_phrase_docs": 9,
+   "followon_first": {
+    "date": "2022-11-07",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"repeat orders\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/716314/000119312522278469/d314837dex991.htm"
+   }
+  },
+  "EC-114": {
+   "horizon_end": "2023-08-12",
+   "form25_delisting": "2021-12-27",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 111,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-08-06",
+   "rev_fy_after": {
+    "val": 9370000,
+    "end": "2022-12-31",
+    "filed": "2023-03-30",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-115": {
+   "horizon_end": "2023-08-13",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 37,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-05-21",
+   "rev_fy_after": {
+    "val": 17800000,
+    "end": "2022-12-31",
+    "filed": "2023-03-30",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.47,
+   "shares_after": {
+    "val": 1745152,
+    "end": "2023-11-07",
+    "filed": "2023-11-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "high THC flower (pharmaceutical grade)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-116": {
+   "horizon_end": "2023-09-20",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 3,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 750000,
+    "end": "2023-06-30",
+    "filed": "2023-09-28",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.54,
+   "shares_after": {
+    "val": 1701729,
+    "end": "2023-11-09",
+    "filed": "2023-11-13",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.03,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-117": {
+   "horizon_end": "2023-09-20",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 172838,
+    "end": "2023-02-28",
+    "filed": "2023-05-18",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 47521187,
+    "end": "2023-10-13",
+    "filed": "2023-10-16",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.12,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-118": {
+   "horizon_end": "2023-09-27",
+   "form25_delisting": "2022-07-19",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": "2022-06-14",
+   "listing_deficiency_8k_3_01": 5,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 3,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2022-07-19",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-119": {
+   "horizon_end": "2023-09-30",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 5,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 17,
+   "unreg_equity_8k_24m": 13,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-04-23",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 12636555,
+    "end": "2023-11-13",
+    "filed": "2023-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.84,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-120": {
+   "horizon_end": "2023-11-04",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 1355100000,
+    "end": "2023-06-24",
+    "filed": "2023-08-18",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.01,
+   "shares_after": {
+    "val": 39199945,
+    "end": "2023-11-02",
+    "filed": "2023-11-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.0,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "DisplayLink and DisplayPort combined technologies",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-121": {
+   "horizon_end": "2023-11-08",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 106340000,
+    "end": "2023-12-31",
+    "filed": "2024-03-01",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.77,
+   "shares_after": {
+    "val": 79395035,
+    "end": "2023-11-03",
+    "filed": "2023-11-07",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.04,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-122": {
+   "horizon_end": "2023-11-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-30",
+   "rev_fy_after": {
+    "val": 4916392000,
+    "end": "2023-05-31",
+    "filed": "2023-07-31",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.55,
+   "shares_after": {
+    "val": 49994385,
+    "end": "2024-01-04",
+    "filed": "2024-01-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.99,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-123": {
+   "horizon_end": "2023-11-10",
+   "form25_delisting": "2023-01-20",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 6,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 34,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-10-04",
+   "rev_fy_after": {
+    "val": 167259000,
+    "end": "2022-12-31",
+    "filed": "2023-03-16",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 74638893,
+    "end": "2023-11-03",
+    "filed": "2023-11-08",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 5.0,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-124": {
+   "horizon_end": "2023-11-15",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 17,
+   "unreg_equity_8k_24m": 5,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 21066000,
+    "end": "2023-12-31",
+    "filed": "2024-04-01",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 2.19,
+   "shares_after": {
+    "val": 1609788,
+    "end": "2023-11-09",
+    "filed": "2023-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.13,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2022-05-19",
+    "form": "8-K",
+    "file_type": "EX-99.2",
+    "phrase": "\"second order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/64463/000175392622000744/g083022_ex99-2.htm"
+   }
+  },
+  "EC-125": {
+   "horizon_end": "2023-11-15",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 6,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-23",
+   "rev_fy_after": {
+    "val": 15691430,
+    "end": "2023-12-31",
+    "filed": "2024-04-01",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 7.25,
+   "shares_after": {
+    "val": 58311317,
+    "end": "2023-11-13",
+    "filed": "2023-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.43,
+   "followon_phrase_docs": 5,
+   "followon_first": {
+    "date": "2022-05-11",
+    "form": "8-K",
+    "file_type": "EX-99.2",
+    "phrase": "\"reorder\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390022025379/ea159715ex99-2_ondashold.htm"
+   }
+  },
+  "EC-126": {
+   "horizon_end": "2023-11-16",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": "2023-01-09",
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-03-28",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "MP Combat Energy",
+    "docs": 5,
+    "forms": [
+     "10-K",
+     "10-K/A",
+     "10-Q",
+     "S-1"
+    ]
+   }
+  },
+  "EC-127": {
+   "horizon_end": "2023-12-15",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 9830166,
+    "end": "2023-12-31",
+    "filed": "2024-04-12",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 15.75,
+   "shares_after": {
+    "val": 127884674,
+    "end": "2023-11-10",
+    "filed": "2023-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.22,
+   "followon_phrase_docs": 8,
+   "followon_first": {
+    "date": "2022-06-29",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1662684/000110465922075470/tm2219879d1_ex99-1.htm"
+   }
+  },
+  "EC-128": {
+   "horizon_end": "2023-12-16",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-24",
+   "rev_fy_after": {
+    "val": 4434000000,
+    "end": "2023-12-31",
+    "filed": "2024-02-26",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-129": {
+   "horizon_end": "2024-01-14",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 9,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-24",
+   "rev_fy_after": {
+    "val": 4538723,
+    "end": "2023-06-30",
+    "filed": "2023-09-29",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.88,
+   "shares_after": {
+    "val": 3451555,
+    "end": "2024-02-12",
+    "filed": "2024-02-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.21,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-130": {
+   "horizon_end": "2024-01-19",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-27",
+   "rev_fy_after": {
+    "val": 144502351,
+    "end": "2023-12-31",
+    "filed": "2024-04-01",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 3.22,
+   "shares_after": {
+    "val": 176329933,
+    "end": "2024-03-27",
+    "filed": "2024-04-01",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.24,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "EVOSS EV Motorcycles",
+    "docs": 3,
+    "forms": [
+     "8-K"
+    ]
+   }
+  },
+  "EC-131": {
+   "horizon_end": "2024-01-21",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 4,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-02-05",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 74496537,
+    "end": "2023-11-03",
+    "filed": "2023-11-09",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.22,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-132": {
+   "horizon_end": "2024-01-31",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-20",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 9930022,
+    "end": "2023-11-13",
+    "filed": "2023-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.14,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2022-06-08",
+    "form": "8-K",
+    "file_type": "EX-10.1",
+    "phrase": "\"reorder\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1449792/000183988222012777/ex10-1.htm"
+   },
+   "product_mentions_24m": {
+    "query": "propane-powered mobile EV charging solutions",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-133": {
+   "horizon_end": "2024-02-08",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 2024823000,
+    "end": "2024-03-30",
+    "filed": "2024-05-29",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.43,
+   "shares_after": {
+    "val": 57753517000,
+    "end": "2024-01-25",
+    "filed": "2024-02-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1016.3,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-134": {
+   "horizon_end": "2024-02-24",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 73481000,
+    "end": "2023-12-31",
+    "filed": "2024-02-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 0.86,
+   "shares_after": {
+    "val": 51938839,
+    "end": "2024-04-29",
+    "filed": "2024-05-08",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.16,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-135": {
+   "horizon_end": "2024-02-24",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 11,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-13",
+   "rev_fy_after": {
+    "val": 7540000,
+    "end": "2023-12-31",
+    "filed": "2024-03-14",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 174918926,
+    "end": "2024-05-03",
+    "filed": "2024-05-08",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.21,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-136": {
+   "horizon_end": "2024-03-01",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-05-15",
+   "rev_fy_after": {
+    "val": 2911000,
+    "end": "2023-12-31",
+    "filed": "2024-03-18",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 74092970,
+    "end": "2024-04-30",
+    "filed": "2024-05-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.03,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-137": {
+   "horizon_end": "2024-03-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 5,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-01",
+   "rev_fy_after": {
+    "val": 488939000,
+    "end": "2023-12-31",
+    "filed": "2024-02-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 2.29,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-138": {
+   "horizon_end": "2024-03-31",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-02-06",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "DisruptorCC and ConsERV products (Aqualyte-based)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-139": {
+   "horizon_end": "2024-04-17",
+   "form25_delisting": "2022-10-25",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 12,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-16",
+   "rev_fy_after": {
+    "val": 133456,
+    "end": "2023-06-30",
+    "filed": "2023-10-13",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.19,
+   "shares_after": {
+    "val": 127907407,
+    "end": "2024-06-12",
+    "filed": "2024-06-17",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.41,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-140": {
+   "horizon_end": "2024-04-26",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-16",
+   "rev_fy_after": {
+    "val": 9657900000,
+    "end": "2023-12-31",
+    "filed": "2024-02-29",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.25,
+   "shares_after": {
+    "val": 65401118,
+    "end": "2024-04-18",
+    "filed": "2024-04-25",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.99,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-141": {
+   "horizon_end": "2024-05-04",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 3,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 16,
+   "unreg_equity_8k_24m": 9,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-16",
+   "rev_fy_after": {
+    "val": 32204000,
+    "end": "2023-12-31",
+    "filed": "2024-03-28",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.04,
+   "shares_after": {
+    "val": 8292518,
+    "end": "2024-05-14",
+    "filed": "2024-05-15",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.05,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "VLN reduced nicotine cigarettes",
+    "docs": 17,
+    "forms": [
+     "10-K",
+     "10-Q",
+     "424B3",
+     "424B5",
+     "S-3",
+     "S-3/A"
+    ]
+   }
+  },
+  "EC-142": {
+   "horizon_end": "2024-05-09",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 2,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-02",
+   "rev_fy_after": {
+    "val": 13094752,
+    "end": "2023-12-31",
+    "filed": "2024-03-12",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 9.4,
+   "shares_after": {
+    "val": 375229162,
+    "end": "2024-05-09",
+    "filed": "2024-05-20",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 2.29,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-143": {
+   "horizon_end": "2024-05-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 16,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-02",
+   "rev_fy_after": {
+    "val": 7644000,
+    "end": "2023-12-31",
+    "filed": "2024-02-29",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 176284698,
+    "end": "2024-07-30",
+    "filed": "2024-08-05",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.13,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-144": {
+   "horizon_end": "2024-05-11",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 6,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-04",
+   "rev_fy_after": {
+    "val": 1952441,
+    "end": "2023-09-30",
+    "filed": "2023-12-15",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 10.96,
+   "shares_after": {
+    "val": 27515921,
+    "end": "2024-05-10",
+    "filed": "2024-05-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.7,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "Evo sEEG electrode",
+    "docs": 30,
+    "forms": [
+     "10-K",
+     "10-K/A",
+     "10-Q",
+     "424B5",
+     "8-K",
+     "ARS",
+     "DEF 14A"
+    ]
+   }
+  },
+  "EC-145": {
+   "horizon_end": "2024-05-22",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 3,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 10,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2025-08-14",
+   "rev_fy_after": {
+    "val": 4445000,
+    "end": "2023-12-31",
+    "filed": "2024-03-26",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.5,
+   "shares_after": {
+    "val": 6005967,
+    "end": "2024-07-31",
+    "filed": "2024-08-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.03,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-146": {
+   "horizon_end": "2024-05-23",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": "2024-02-23",
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 8,
+   "unreg_equity_8k_24m": 3,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-11-14",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-147": {
+   "horizon_end": "2024-06-05",
+   "form25_delisting": "2023-03-24",
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2024-12-31",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "HearingAssist products (four new models)",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-148": {
+   "horizon_end": "2024-07-31",
+   "form25_delisting": "2023-07-24",
+   "form15_deregistration": "2023-08-11",
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 1,
+   "deal_target_signal": "2023-06-21",
+   "change_of_control_8k_5_01": "2023-07-24",
+   "financing_filings_24m": 10,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2023-08-11",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "mRNA vaccine candidate",
+    "docs": 6,
+    "forms": [
+     "10-K",
+     "424B3",
+     "8-K",
+     "S-1"
+    ]
+   }
+  },
+  "EC-149": {
+   "horizon_end": "2024-08-03",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 1,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-30",
+   "rev_fy_after": {
+    "val": 743952,
+    "end": "2023-12-31",
+    "filed": "2024-03-29",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 15.47,
+   "shares_after": {
+    "val": 132725652,
+    "end": "2024-08-12",
+    "filed": "2024-08-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.05,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-150": {
+   "horizon_end": "2024-08-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 38043360,
+    "end": "2023-12-31",
+    "filed": "2024-04-01",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 1.56,
+   "shares_after": {
+    "val": 11168273,
+    "end": "2024-08-07",
+    "filed": "2024-08-12",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.65,
+   "followon_phrase_docs": 1,
+   "followon_first": {
+    "date": "2022-11-14",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"follow-on order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/1085243/000149315222031998/ex99-1.htm"
+   },
+   "product_mentions_24m": {
+    "query": "VirTra training simulator systems",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-151": {
+   "horizon_end": "2024-08-10",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 4,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 11,
+   "unreg_equity_8k_24m": 4,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-10",
+   "rev_fy_after": {
+    "val": 5606000,
+    "end": "2023-12-31",
+    "filed": "2024-03-26",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": null,
+   "shares_after": {
+    "val": 6016326,
+    "end": "2024-08-13",
+    "filed": "2024-08-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.35,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-152": {
+   "horizon_end": "2024-08-10",
+   "form25_delisting": "2023-02-08",
+   "form15_deregistration": "2023-05-15",
+   "bankruptcy_8k_1_03": "2023-01-24",
+   "listing_deficiency_8k_3_01": 3,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 29,
+   "unreg_equity_8k_24m": 2,
+   "still_filing_after_horizon": false,
+   "last_filing_date": "2023-05-15",
+   "rev_fy_after": null,
+   "rev_growth_x": null,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-153": {
+   "horizon_end": "2024-09-05",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-12-03",
+   "rev_fy_after": {
+    "val": 1096960000,
+    "end": "2023-12-31",
+    "filed": "2024-02-29",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 2.5,
+   "shares_after": null,
+   "share_count_x": null,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-154": {
+   "horizon_end": "2024-10-16",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-10-19",
+   "rev_fy_after": {
+    "val": 19699886,
+    "end": "2024-02-29",
+    "filed": "2024-05-23",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.15,
+   "shares_after": {
+    "val": 15751153,
+    "end": "2025-01-10",
+    "filed": "2025-01-13",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 1.0,
+   "followon_phrase_docs": 6,
+   "followon_first": {
+    "date": "2023-01-12",
+    "form": "8-K",
+    "file_type": "EX-99.1",
+    "phrase": "\"second order\"",
+    "url": "https://www.sec.gov/Archives/edgar/data/806172/000117152023000021/ex99-1.htm"
+   }
+  },
+  "EC-155": {
+   "horizon_end": "2024-11-07",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 6,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-24",
+   "rev_fy_after": {
+    "val": 102093000,
+    "end": "2024-12-31",
+    "filed": "2025-03-20",
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+   },
+   "rev_growth_x": 3.0,
+   "shares_after": {
+    "val": 30778934,
+    "end": "2024-11-05",
+    "filed": "2024-11-07",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.25,
+   "followon_phrase_docs": 0,
+   "followon_first": null,
+   "product_mentions_24m": {
+    "query": "imagery services under CSDA program",
+    "docs": 0,
+    "forms": []
+   }
+  },
+  "EC-156": {
+   "horizon_end": "2024-11-13",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 6,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": "2024-08-05",
+   "financing_filings_24m": 7,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-07-22",
+   "rev_fy_after": {
+    "val": 4859000,
+    "end": "2023-12-31",
+    "filed": "2024-08-13",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.69,
+   "shares_after": {
+    "val": 2636508,
+    "end": "2024-12-24",
+    "filed": "2024-12-27",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.05,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-157": {
+   "horizon_end": "2024-11-17",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 0,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": null,
+   "financing_filings_24m": 0,
+   "unreg_equity_8k_24m": 0,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-27",
+   "rev_fy_after": {
+    "val": 135598000,
+    "end": "2024-09-30",
+    "filed": "2024-11-22",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 1.52,
+   "shares_after": {
+    "val": 12776752,
+    "end": "2025-01-31",
+    "filed": "2025-02-06",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.98,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  },
+  "EC-158": {
+   "horizon_end": "2024-11-20",
+   "form25_delisting": null,
+   "form15_deregistration": null,
+   "bankruptcy_8k_1_03": null,
+   "listing_deficiency_8k_3_01": 4,
+   "deal_target_signal": null,
+   "change_of_control_8k_5_01": "2024-08-12",
+   "financing_filings_24m": 2,
+   "unreg_equity_8k_24m": 1,
+   "still_filing_after_horizon": true,
+   "last_filing_date": "2026-11-10",
+   "rev_fy_after": {
+    "val": 108000,
+    "end": "2024-12-31",
+    "filed": "2025-04-03",
+    "tag": "Revenues"
+   },
+   "rev_growth_x": 0.01,
+   "shares_after": {
+    "val": 8503365,
+    "end": "2024-11-12",
+    "filed": "2024-11-14",
+    "tag": "EntityCommonStockSharesOutstanding"
+   },
+   "share_count_x": 0.44,
+   "followon_phrase_docs": 0,
+   "followon_first": null
+  }
+ }
+}

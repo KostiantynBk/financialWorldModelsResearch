@@ -1,0 +1,42 @@
+{
+  "PROTOCOL.md": {
+    "sealed_sha256": "16e943e7b3b85a51d031d014ce95cf1e790d9daa739e6452cdc8d370735a2417",
+    "archived_sha256": "16e943e7b3b85a51d031d014ce95cf1e790d9daa739e6452cdc8d370735a2417",
+    "status": "exact"
+  },
+  "code/discover.py": {
+    "sealed_sha256": "f8b3ac25d408f3bfb507a3f425349ed44b0e33a49f9ee54d7523e7123d2f10dc",
+    "archived_sha256": "f8b3ac25d408f3bfb507a3f425349ed44b0e33a49f9ee54d7523e7123d2f10dc",
+    "status": "exact"
+  },
+  "code/prefilter.py": {
+    "sealed_sha256": "89d19b21d52f724983c27ef61e18f528561d57c9b5244bb830faa346dee3d2da",
+    "archived_sha256": "89d19b21d52f724983c27ef61e18f528561d57c9b5244bb830faa346dee3d2da",
+    "status": "exact"
+  },
+  "code/sec_client.py": {
+    "sealed_sha256": "208637b286160c6e7d19d281d8234b40f269b700bba0f089304a1d08c3d21d43",
+    "archived_sha256": "f9304e16a0049eabaaa6a0f8e52f405b30c865249c5e0fcbb91428f5bb4cbf6f",
+    "status": "post-seal version"
+  },
+  "batches/batch1.jsonl": {
+    "sealed_sha256": "b0ca3e0b89d75b25d110fa52ff0024e8ffd0a66e32c2feffd441f6965c81d6bc",
+    "archived_sha256": null,
+    "status": "raw input local only"
+  },
+  "batches/batch2.jsonl": {
+    "sealed_sha256": "365f7591cc793cfaee955de84c2cb5817127247514ef0462dffe4fb126849fbb",
+    "archived_sha256": null,
+    "status": "raw input local only"
+  },
+  "batches/batch3.jsonl": {
+    "sealed_sha256": "a81518de8bbf67164ff59524981a96cdb172da7d468cdd743884a43d606d4243",
+    "archived_sha256": null,
+    "status": "raw input local only"
+  },
+  "batches/batch4.jsonl": {
+    "sealed_sha256": "e25704d07cc4052e9aa40931c26d3e92520929175588857e68850aeeca1685fd",
+    "archived_sha256": null,
+    "status": "raw input local only"
+  }
+}

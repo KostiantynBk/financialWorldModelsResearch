@@ -1,0 +1,30 @@
+{
+  "accession": "0001213900-24-042535",
+  "cik": "0001817232",
+  "company": "GLOBAL GAS CORP",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-13 21:30:47",
+    "actual_filed": "2024-05-14",
+    "listing": {
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Class A common stock",
+          "securityexchangename": "The Nasdaq Stock Market LLC",
+          "tradingsymbol": "HGAS"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "reused_original_visible_checkbox",
+    "shell": "yes"
+  },
+  "filed_et": "2024-05-14",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "unresolved_sales_margin",
+  "position": 5,
+  "positive_reported_sales": "Operations/R&D not established here",
+  "shell": "yes",
+  "source": "https://www.sec.gov/Archives/edgar/data/1817232/000121390024042535/0001213900-24-042535-index.html",
+  "structural": "Excluded: reported shell"
+}

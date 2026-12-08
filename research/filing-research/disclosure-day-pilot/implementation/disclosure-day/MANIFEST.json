@@ -1,0 +1,89 @@
+{
+ "files": {
+  "PROTOCOL.md": {
+   "bytes": 7732,
+   "sha256": "ade27a6cbe07ad1e05fe5e9e105f081f2f8ce4044e9da884f21f23f6054ed5d4"
+  },
+  "REPORT.md": {
+   "bytes": 5685,
+   "sha256": "f6eee6349861f138f6abc52fc811df9658ab35cfbcd2108171e08c4563ae6e46"
+  },
+  "code/detector.py": {
+   "bytes": 25409,
+   "sha256": "8d6c61f8af9519fa688e57877f1f52771c25652f70a18e39fa83a55581c3e8b8"
+  },
+  "code/runner.py": {
+   "bytes": 32227,
+   "sha256": "6ffc2561b05d7a7d768fcb2df8bef485ccc6651f26c1908c22da6f6a218666f5"
+  },
+  "code/seal.py": {
+   "bytes": 2619,
+   "sha256": "4954218d2efd37de802a7dc063964feb1a56dd8ccf451a4337edd54b59970f4a"
+  },
+  "code/test_offline.py": {
+   "bytes": 26898,
+   "sha256": "ed3e386ff79f7a2d647194742be1aee9827ad27ef40be00162d543328ca15def"
+  },
+  "live/audit-context.jsonl": {
+   "bytes": 6738,
+   "sha256": "973f677ddca2fbdd910bbdb85ca769c6f4d714d03de4acd589481cce924dd3ab"
+  },
+  "live/audit-labels.json": {
+   "bytes": 2401,
+   "sha256": "2038dd06012cd61b7f309d8a99670e9e3649964955b1131ebb79d7550ba8a49f"
+  },
+  "live/audit-set.json": {
+   "bytes": 6514,
+   "sha256": "5ea1654124e21d9b51b31505b4da6c6c2b6f56e34823efab15820e9a5e57094c"
+  },
+  "live/coverage.json": {
+   "bytes": 1157,
+   "sha256": "ab3c2a49a36f31d13cc170cbddb13743c38e3a1c66682cbc99110188fa9606ea"
+  },
+  "live/documents.jsonl": {
+   "bytes": 440707,
+   "sha256": "5f0f617602b002201b140778cd854fc1929246831031094a8cd6b94b61bd0512"
+  },
+  "live/flag-summary.json": {
+   "bytes": 4153,
+   "sha256": "6411703a8a21500cccd0e3ca802c847dbac0eb9d0d07940541183923e1a604c4"
+  },
+  "live/flags.jsonl": {
+   "bytes": 8488,
+   "sha256": "c9019f1bf2eac364578e920cede9593b66a26706799001d8c1f015ff23ffb9ce"
+  },
+  "live/identity.jsonl": {
+   "bytes": 188977,
+   "sha256": "dbe963eddf86eea290967000481ab95224249ffba286e29094829fdedbb5cc46"
+  },
+  "live/index-receipt.json": {
+   "bytes": 3149,
+   "sha256": "bd69b158fd9cc883f3170d92cb612ba9a3008559aa1e17f56dcf00feb4355901"
+  },
+  "live/queue.json": {
+   "bytes": 69189,
+   "sha256": "490326a5b068ed40ef152bb0cffb08493af71c613b6e79470afc82ce38d04894"
+  },
+  "live/requests.jsonl": {
+   "bytes": 96971,
+   "sha256": "fb47b43d6789fbed6dfae1e6d1cd42e3c32836421938b8f5eba3b9ff8e810a0d"
+  },
+  "live/stop-log.json": {
+   "bytes": 516,
+   "sha256": "e9d8fae3e6f14ce0149e7ec9f45acfce3c21748f0636db175c4190c6cee4cdcf"
+  },
+  "live/suppressed.jsonl": {
+   "bytes": 133099,
+   "sha256": "841ca27d8103ab2a7751240feb048b5cdbede4b9645ab851d9c7826908feaadb"
+  },
+  "seal/SEAL.json": {
+   "bytes": 1216,
+   "sha256": "87c81c0d8618bfcf608aef7d6ab5bb6cede425469671e23bf8477cdbbc541182"
+  },
+  "seal/test-output.txt": {
+   "bytes": 141,
+   "sha256": "153599f504038a972d73149294387b62607ba2f9ba988e8d85c7a9564037f5c2"
+  }
+ },
+ "root": "LOCAL/261207-soft-moor\\data\\disclosure-day"
+}

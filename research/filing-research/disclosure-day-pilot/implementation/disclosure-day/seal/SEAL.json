@@ -1,0 +1,25 @@
+{
+ "assignment_sha256": "92ab4a716b28340d3dadb71da019bd534868125d9bf341e602889cb0aac7b9df",
+ "executor": "Claude Max / Opus 5.5 / high, session 261207-soft-moor",
+ "files": {
+  "PROTOCOL.md": "ade27a6cbe07ad1e05fe5e9e105f081f2f8ce4044e9da884f21f23f6054ed5d4",
+  "code/detector.py": "8d6c61f8af9519fa688e57877f1f52771c25652f70a18e39fa83a55581c3e8b8",
+  "code/runner.py": "6ffc2561b05d7a7d768fcb2df8bef485ccc6651f26c1908c22da6f6a218666f5",
+  "code/seal.py": "4954218d2efd37de802a7dc063964feb1a56dd8ccf451a4337edd54b59970f4a",
+  "code/test_offline.py": "ed3e386ff79f7a2d647194742be1aee9827ad27ef40be00162d543328ca15def"
+ },
+ "live_reads_before_seal": 0,
+ "offline_tests": {
+  "output_sha256": "153599f504038a972d73149294387b62607ba2f9ba988e8d85c7a9564037f5c2",
+  "python": "3.14.3",
+  "returncode": 0,
+  "summary": [
+   "Ran 42 tests in 0.904s",
+   "OK"
+  ]
+ },
+ "rule_digest": "59bbbab5a0a45aa1ff5192276d88a18b3bccf4b8c91fd5a86e3a8fbdabc76166",
+ "rules_version": "disclosure-day-detector-v1",
+ "sealed_utc": "2026-12-07T10:23:54+00:00",
+ "statement": "Sealed before the daily index or any filing body was read. Rules are generic; no names, tickers, product terms, URLs, accessions or CIKs were supplied or embedded."
+}

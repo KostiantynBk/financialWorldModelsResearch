@@ -1,0 +1,27 @@
+{
+  "first_num_lines_verified": 135,
+  "frozen_sample_checked": true,
+  "independently_counted_quoting": {
+    "quoted_coreg": 0,
+    "quoted_empty_fields": 0,
+    "quoted_fields_with_literal_quote": 310,
+    "quoted_fields_with_tab": 18,
+    "quoted_footnote": 302,
+    "quoted_segments": 26,
+    "rows_with_quoted_fields": 328
+  },
+  "num_raw_field_count_deltas": {
+    "0": 3426152,
+    "1": 18
+  },
+  "num_rows": 3426170,
+  "sales_margin_direction_counts": {
+    "down_sales__down_margin": 5,
+    "down_sales__up_margin": 6,
+    "up_sales__down_margin": 3,
+    "up_sales__up_margin": 3
+  },
+  "sample_rows": 30,
+  "source_facts_matched": 135,
+  "usable_all_rows": 17
+}

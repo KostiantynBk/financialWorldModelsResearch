@@ -1,0 +1,15 @@
+{
+ "keep_docs": 470,
+ "keep_matches": 566,
+ "drop:skipped:filetype": 13,
+ "match_drop:boilerplate": 47,
+ "drop:all_matches_boilerplate": 42,
+ "drop:filetype_EX-10": 86,
+ "drop:skipped:sic6770": 34,
+ "drop:filetype_EX-2": 6,
+ "drop:unavailable:403 https": 1,
+ "drop:ok:nomatch": 3,
+ "drop:filetype_EX-96": 4,
+ "drop:filetype_EX-1": 5,
+ "drop:unavailable:oversize https": 1
+}

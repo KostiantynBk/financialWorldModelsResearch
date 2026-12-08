@@ -1,0 +1,417 @@
+{
+  "title": "Point-in-time cover check \u2014 30 frozen filings",
+  "columns": [
+    {
+      "key": "position",
+      "label": "Frozen sample order",
+      "type": "number"
+    },
+    {
+      "key": "company",
+      "label": "Company (as filed)",
+      "type": "text"
+    },
+    {
+      "key": "filed_et",
+      "label": "Filed",
+      "type": "date"
+    },
+    {
+      "key": "shell",
+      "label": "Shell at filing",
+      "type": "badge"
+    },
+    {
+      "key": "symbol",
+      "label": "As-filed common stock",
+      "type": "text"
+    },
+    {
+      "key": "structural",
+      "label": "Cover check",
+      "type": "badge"
+    },
+    {
+      "key": "activity",
+      "label": "Sales / business evidence",
+      "type": "text"
+    },
+    {
+      "key": "liquidity",
+      "label": "Liquidity at intended size",
+      "type": "text"
+    },
+    {
+      "key": "financial",
+      "label": "Operating-improvement tag",
+      "type": "text"
+    },
+    {
+      "key": "accession",
+      "label": "SEC accession",
+      "type": "text"
+    }
+  ],
+  "rows": [
+    {
+      "position": 1,
+      "company": "DUPONT DE NEMOURS, INC.",
+      "filed_et": "2024-05-01",
+      "shell": "no",
+      "symbol": "DD",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001666700-24-000013"
+    },
+    {
+      "position": 2,
+      "company": "HEXCEL CORP /DE/",
+      "filed_et": "2024-04-22",
+      "shell": "no",
+      "symbol": "HXL",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0000950170-24-046457"
+    },
+    {
+      "position": 3,
+      "company": "ADVANSIX INC.",
+      "filed_et": "2024-05-03",
+      "shell": "no",
+      "symbol": "ASIX",
+      "structural": "Non-shell and exchange common",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001673985-24-000067"
+    },
+    {
+      "position": 4,
+      "company": "AIR PRODUCTS & CHEMICALS, INC.",
+      "filed_et": "2024-04-30",
+      "shell": "no",
+      "symbol": "APD",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0000002969-24-000026"
+    },
+    {
+      "position": 5,
+      "company": "GLOBAL GAS CORP",
+      "filed_et": "2024-05-14",
+      "shell": "yes",
+      "symbol": "HGAS",
+      "structural": "Excluded: reported shell",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001213900-24-042535"
+    },
+    {
+      "position": 6,
+      "company": "ECOVYST INC.",
+      "filed_et": "2024-05-03",
+      "shell": "no",
+      "symbol": "ECVT",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0001708035-24-000083"
+    },
+    {
+      "position": 7,
+      "company": "BALCHEM CORP",
+      "filed_et": "2024-05-03",
+      "shell": "no",
+      "symbol": "BCPC",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both higher",
+      "accession": "0001628280-24-020268"
+    },
+    {
+      "position": 8,
+      "company": "BIOLARGO, INC.",
+      "filed_et": "2024-05-14",
+      "shell": "no",
+      "symbol": null,
+      "structural": "Needs cover verification",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001437749-24-016682"
+    },
+    {
+      "position": 9,
+      "company": "NL INDUSTRIES INC",
+      "filed_et": "2024-05-08",
+      "shell": "no",
+      "symbol": "NL",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both lower",
+      "accession": "0001558370-24-007351"
+    },
+    {
+      "position": 10,
+      "company": "HONG YUAN HOLDING GROUP",
+      "filed_et": "2024-05-28",
+      "shell": "yes",
+      "symbol": null,
+      "structural": "Excluded: reported shell",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001493152-24-021436"
+    },
+    {
+      "position": 11,
+      "company": "DANIMER SCIENTIFIC, INC.",
+      "filed_et": "2024-05-07",
+      "shell": "no",
+      "symbol": "DNMR",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0000950170-24-054709"
+    },
+    {
+      "position": 12,
+      "company": "AVIENT CORP",
+      "filed_et": "2024-05-07",
+      "shell": "no",
+      "symbol": "AVNT",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0001122976-24-000033"
+    },
+    {
+      "position": 13,
+      "company": "PURECYCLE TECHNOLOGIES, INC.",
+      "filed_et": "2024-05-08",
+      "shell": "no",
+      "symbol": "PCT",
+      "structural": "Non-shell and exchange common",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0000950170-24-055747"
+    },
+    {
+      "position": 14,
+      "company": "OLIN CORP",
+      "filed_et": "2024-04-26",
+      "shell": "no",
+      "symbol": "OLN",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0000074303-24-000105"
+    },
+    {
+      "position": 15,
+      "company": "LUXFER HOLDINGS PLC",
+      "filed_et": "2024-04-30",
+      "shell": "no",
+      "symbol": "LXFR",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both lower",
+      "accession": "0001096056-24-000027"
+    },
+    {
+      "position": 16,
+      "company": "GLOBAL PARTNER ACQUISITION CORP II",
+      "filed_et": "2024-05-15",
+      "shell": "yes",
+      "symbol": "GPAC",
+      "structural": "Excluded: reported shell",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001213900-24-043781"
+    },
+    {
+      "position": 17,
+      "company": "DOW INC.",
+      "filed_et": "2024-04-26",
+      "shell": "no",
+      "symbol": "DOW",
+      "structural": "Non-shell and exchange common",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001751788-24-000129"
+    },
+    {
+      "position": 18,
+      "company": "INGEVITY CORP",
+      "filed_et": "2024-05-02",
+      "shell": "no",
+      "symbol": "NGVT",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both lower",
+      "accession": "0001653477-24-000058"
+    },
+    {
+      "position": 19,
+      "company": "TRONOX HOLDINGS PLC",
+      "filed_et": "2024-05-02",
+      "shell": "no",
+      "symbol": "TROX",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0001530804-24-000025"
+    },
+    {
+      "position": 20,
+      "company": "INNOSPEC INC.",
+      "filed_et": "2024-05-10",
+      "shell": "no",
+      "symbol": "IOSP",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0000950170-24-057487"
+    },
+    {
+      "position": 21,
+      "company": "VALHI INC /DE/",
+      "filed_et": "2024-05-09",
+      "shell": "no",
+      "symbol": "VHI",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001558370-24-007618"
+    },
+    {
+      "position": 22,
+      "company": "ARCADIUM LITHIUM PLC",
+      "filed_et": "2024-05-10",
+      "shell": "no",
+      "symbol": "ALTM",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0001977303-24-000026"
+    },
+    {
+      "position": 23,
+      "company": "EASTMAN CHEMICAL CO",
+      "filed_et": "2024-04-26",
+      "shell": "no",
+      "symbol": "EMN",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0000915389-24-000133"
+    },
+    {
+      "position": 24,
+      "company": "HUNTSMAN CORP",
+      "filed_et": "2024-05-03",
+      "shell": "no",
+      "symbol": "HUN",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both lower",
+      "accession": "0001437749-24-014574"
+    },
+    {
+      "position": 25,
+      "company": "TRINSEO PLC",
+      "filed_et": "2024-05-09",
+      "shell": "no",
+      "symbol": "TSE",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0001558370-24-007569"
+    },
+    {
+      "position": 26,
+      "company": "KRONOS WORLDWIDE INC",
+      "filed_et": "2024-05-08",
+      "shell": "no",
+      "symbol": "KRO",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both higher",
+      "accession": "0001558370-24-007346"
+    },
+    {
+      "position": 27,
+      "company": "CHEMOURS CO",
+      "filed_et": "2024-04-30",
+      "shell": "no",
+      "symbol": "CC",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both lower",
+      "accession": "0000950170-24-050551"
+    },
+    {
+      "position": 28,
+      "company": "TLGY ACQUISITION CORP",
+      "filed_et": "2024-05-17",
+      "shell": "yes",
+      "symbol": "TLGY",
+      "structural": "Excluded: reported shell",
+      "activity": "Operations/R&D not established here",
+      "liquidity": "Not verified",
+      "financial": "Unresolved",
+      "accession": "0001104659-24-063043"
+    },
+    {
+      "position": 29,
+      "company": "SEALED AIR CORP/DE",
+      "filed_et": "2024-05-02",
+      "shell": "no",
+      "symbol": "SEE",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Mixed",
+      "accession": "0001628280-24-020037"
+    },
+    {
+      "position": 30,
+      "company": "PERIMETER SOLUTIONS, SA",
+      "filed_et": "2024-05-09",
+      "shell": "no",
+      "symbol": "PRM",
+      "structural": "Non-shell and exchange common",
+      "activity": "Positive reported sales",
+      "liquidity": "Not verified",
+      "financial": "Both higher",
+      "accession": "0001880319-24-000045"
+    }
+  ]
+}

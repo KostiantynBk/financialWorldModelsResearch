@@ -1,0 +1,10 @@
+{
+  "approved_at": "2026-12-06T16:39:39.866Z",
+  "archive_gets": 1,
+  "personal_contact": false,
+  "redirects_and_retries": 0,
+  "retention": "SUB selected public metadata and NUM field counts only; no raw archive",
+  "runner_sha256": "ce2163da85a1d0c7a0a58b8d039e72a3066f72710578fa7a001b5378ac726af2",
+  "scope": "same_archive_public_metadata_only",
+  "source_sha256": "698796e9f0946501d3dc74e7696a6c8c71cf32b66026e053722a784236b37761"
+}

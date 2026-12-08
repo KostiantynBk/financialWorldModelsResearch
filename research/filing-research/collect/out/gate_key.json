@@ -1,0 +1,282 @@
+[
+ {
+  "gid": "GATE-01",
+  "case_id": "EC-009",
+  "exchange_asof": null,
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3480",
+  "admitted": false,
+  "periodic_asof": {
+   "accessionNumber": "0001062993-08-003611",
+   "form": "10-Q",
+   "filingDate": "2008-08-14"
+  }
+ },
+ {
+  "gid": "GATE-02",
+  "case_id": "EC-141",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": "XXII",
+  "shell_asof": false,
+  "sic": "2111",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001558370-22-007204",
+   "form": "10-Q",
+   "filingDate": "2022-05-05"
+  }
+ },
+ {
+  "gid": "GATE-03",
+  "case_id": "EC-133",
+  "exchange_asof": "NYSE",
+  "symbol_asof": "SKY",
+  "shell_asof": false,
+  "sic": "2451",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0000950170-22-000741",
+   "form": "10-Q",
+   "filingDate": "2022-02-03"
+  }
+ },
+ {
+  "gid": "GATE-04",
+  "case_id": "EC-049",
+  "exchange_asof": "NYSE",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3812",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0000202058-19-000023",
+   "form": "10-Q",
+   "filingDate": "2019-01-30"
+  }
+ },
+ {
+  "gid": "GATE-05",
+  "case_id": "EC-054",
+  "exchange_asof": "NYSE",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "5331",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0000768835-19-000021",
+   "form": "10-K",
+   "filingDate": "2019-04-02"
+  }
+ },
+ {
+  "gid": "GATE-06",
+  "case_id": "EC-001",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3826",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0000021510-18-000007",
+   "form": "10-Q",
+   "filingDate": "2018-02-07"
+  }
+ },
+ {
+  "gid": "GATE-07",
+  "case_id": "EC-129",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": "SGLY",
+  "shell_asof": false,
+  "sic": "4731",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001213900-21-058706",
+   "form": "10-Q",
+   "filingDate": "2021-11-12"
+  }
+ },
+ {
+  "gid": "GATE-08",
+  "case_id": "EC-058",
+  "exchange_asof": "NYSE",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3823",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001564590-19-026982",
+   "form": "10-Q",
+   "filingDate": "2019-07-30"
+  }
+ },
+ {
+  "gid": "GATE-09",
+  "case_id": "EC-039",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3674",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001558370-18-009171",
+   "form": "10-Q",
+   "filingDate": "2018-11-09"
+  }
+ },
+ {
+  "gid": "GATE-10",
+  "case_id": "EC-101",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3678",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001437749-21-005709",
+   "form": "10-Q",
+   "filingDate": "2021-03-11"
+  }
+ },
+ {
+  "gid": "GATE-11",
+  "case_id": "EC-123",
+  "exchange_asof": "NYSE American",
+  "symbol_asof": "MIMO",
+  "shell_asof": true,
+  "sic": "3663",
+  "admitted": false,
+  "periodic_asof": {
+   "accessionNumber": "0001829126-21-007963",
+   "form": "10-Q",
+   "filingDate": "2021-08-12"
+  }
+ },
+ {
+  "gid": "GATE-12",
+  "case_id": "EC-037",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "4899",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001564590-18-027660",
+   "form": "10-Q",
+   "filingDate": "2018-11-07"
+  }
+ },
+ {
+  "gid": "GATE-13",
+  "case_id": "EC-117",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "2800",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001654954-21-007975",
+   "form": "10-Q",
+   "filingDate": "2021-07-15"
+  }
+ },
+ {
+  "gid": "GATE-14",
+  "case_id": "EC-027",
+  "exchange_asof": "NYSE",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3533",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001564590-18-025236",
+   "form": "10-Q",
+   "filingDate": "2018-10-26"
+  }
+ },
+ {
+  "gid": "GATE-15",
+  "case_id": "EC-002",
+  "exchange_asof": "NYSE American",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "4911",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001144204-18-007957",
+   "form": "10-Q",
+   "filingDate": "2018-02-13"
+  }
+ },
+ {
+  "gid": "GATE-16",
+  "case_id": "EC-045",
+  "exchange_asof": "none",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "8742",
+  "admitted": false,
+  "periodic_asof": {
+   "accessionNumber": "0001178913-19-000101",
+   "form": "10-K",
+   "filingDate": "2019-01-15"
+  }
+ },
+ {
+  "gid": "GATE-17",
+  "case_id": "EC-042",
+  "exchange_asof": "NYSE",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "2621",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001564590-19-004077",
+   "form": "10-K",
+   "filingDate": "2019-02-25"
+  }
+ },
+ {
+  "gid": "GATE-18",
+  "case_id": "EC-094",
+  "exchange_asof": "OTC",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "3841",
+  "admitted": false,
+  "periodic_asof": {
+   "accessionNumber": "0001493152-20-020984",
+   "form": "10-Q",
+   "filingDate": "2020-11-12"
+  }
+ },
+ {
+  "gid": "GATE-19",
+  "case_id": "EC-024",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": null,
+  "shell_asof": false,
+  "sic": "7372",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001213900-18-010824",
+   "form": "10-Q",
+   "filingDate": "2018-08-13"
+  }
+ },
+ {
+  "gid": "GATE-20",
+  "case_id": "EC-105",
+  "exchange_asof": "Nasdaq",
+  "symbol_asof": "IVAC",
+  "shell_asof": false,
+  "sic": "3559",
+  "admitted": true,
+  "periodic_asof": {
+   "accessionNumber": "0001193125-21-046477",
+   "form": "10-K",
+   "filingDate": "2021-02-17"
+  }
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-07T13:29:54.910192+00:00",
+  "bytes": 4668518,
+  "declared_bytes": 4668518,
+  "end": "2026-12-07T13:29:56.878948+00:00",
+  "evidence": {
+    "agency_headers": [
+      {
+        "font": "CourierStd-Bold",
+        "font_size": 5.85,
+        "markers": [],
+        "page": 18
+      }
+    ],
+    "alternate_oti_headers": 1,
+    "alternate_oti_pages": [
+      18
+    ],
+    "awards": [],
+    "pages": 20,
+    "pdf_sha256": "084a7f8dcd53d64a2543ed11c5550dddabd967cb134f0e9cffec72514de17e94"
+  },
+  "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-13-24.pdf",
+  "status": 200
+}

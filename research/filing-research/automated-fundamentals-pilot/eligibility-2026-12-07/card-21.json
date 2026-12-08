@@ -1,0 +1,37 @@
+{
+  "accession": "0001558370-24-007618",
+  "cik": "0000059255",
+  "company": "VALHI INC /DE/",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-09 16:15:48",
+    "actual_filed": "2024-05-09",
+    "listing": {
+      "as_filed_company_name": "VALHI, INC.",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common stock",
+          "securityexchangename": "NYSE",
+          "tradingsymbol": "VHI"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": [
+      false
+    ]
+  },
+  "filed_et": "2024-05-09",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "unresolved_sales_margin",
+  "position": 21,
+  "positive_reported_sales": "Positive reported sales",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/59255/000155837024007618/0001558370-24-007618-index.html",
+  "structural": "Non-shell and exchange common"
+}

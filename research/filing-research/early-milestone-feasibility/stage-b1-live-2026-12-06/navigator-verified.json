@@ -1,0 +1,28 @@
+{
+  "b2_prefix_count": 150,
+  "blocks_not_reached": 0,
+  "blocks_total": 24,
+  "coverage_summary": {
+    "COVERED_BY_DECLARED_RANGES": 24,
+    "GAP": 0,
+    "ROOT_UNAVAILABLE": 0
+  },
+  "excluded_receipt_count": 0,
+  "http_status_counts": {
+    "200": 23
+  },
+  "metadata_count": 170,
+  "queue_sha256": "45caef5e30f67f8317920815132710a42c1d68a97e1a37b2e136ab1e53aae79e",
+  "release_sha256": "ef5a639a9dcd3c2494b97b766fb2a21b5622d5ce478ad041ca1fdd6f8b377e4f",
+  "requests": {
+    "body_bytes_read": 3239484,
+    "planned_gets": 23,
+    "retries": 0
+  },
+  "result_hashes": {
+    "b1-ledger.jsonl": "62f743c760e719cf3401481e2cf0a469879d9ee52551c5f57759e5753af48c93",
+    "b1-result.json": "3f112ae049d1fd99b1c37e8295a1d5bd46b1860278e625dc423cb5462928a2db"
+  },
+  "run_status": "COMPLETE",
+  "stop_code": null
+}

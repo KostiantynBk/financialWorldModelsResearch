@@ -1,0 +1,13 @@
+{
+  "authorization_utc": "2026-12-06T09:04:49.742Z",
+  "header_consent": "user-approved address from exact local messages; no address persisted here",
+  "independent_offline_fixtures_passed": 33,
+  "label": "STAGE_A_RELEASE",
+  "launcher_sha256": "27060bbe5a735f1fcb5556e0370d181cb16364fcc0c72964046a7f9aa53541e4",
+  "next_gate": "no event documents, follow-up, or downstream release authorized by this receipt",
+  "purpose": "one read-only official SEC metadata run",
+  "retry_interpretation": "per request; global 3 retries; never retry a begun archive body",
+  "runner_sha256": "a1fe7daaadd6b2baa076b0d43f9c19893b83027f5038a59759bb2d1d2515363f",
+  "scope_sha256": "cfe28621c4f7ee919223c13303b1ba35314b70a4bbfec1c1fb89c9a6957892bf",
+  "spec_sha256": "f5130fdc0f73e64f02f9adfa9739ca0adb24bd7ffa71f749951e9ee43dd57b10"
+}

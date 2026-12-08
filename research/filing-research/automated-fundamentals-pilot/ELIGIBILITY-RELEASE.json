@@ -1,0 +1,9 @@
+{
+  "max_gets": 29,
+  "no_contact": true,
+  "prefix_cap": 1048576,
+  "request": "2026-12-07T09:04:39.098Z",
+  "runner_sha256": "aa29e8c4d9838a651dd9c7e5ce4d05c2dae07eec0c78f39ced2a7ab2afecdc66",
+  "scope": "sealed_30_structural_cover_only",
+  "scope_sha256": "bfc84b474b75a56302c1ce4153e4304437b1cbe723609cb207243b490b897e6d"
+}

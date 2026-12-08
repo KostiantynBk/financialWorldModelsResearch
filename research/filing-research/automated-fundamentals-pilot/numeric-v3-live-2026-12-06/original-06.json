@@ -1,0 +1,67 @@
+{
+  "accession": "0001708035-24-000083",
+  "all_pairs_and_dates_match": false,
+  "archive_clock_matches": false,
+  "archive_period_matches": true,
+  "listing": {
+    "as_filed_company_name": "Ecovyst Inc.",
+    "common_equity_cover_rows": [
+      {
+        "security12btitle": "Common stock, par value $0.01 per share",
+        "securityexchangename": "New York Stock Exchange",
+        "tradingsymbol": "ECVT"
+      }
+    ],
+    "status": "cover_common_major_us"
+  },
+  "metrics": {
+    "gross_profit": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "39223000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "36493000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "GrossProfit"
+    },
+    "operating_cash_flow": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "36503000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "4114000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "sales": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "160537000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "160874000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    }
+  },
+  "original_accepted_et_second": "2024-05-03 16:08:54",
+  "original_filed_et": "2024-05-03",
+  "original_report_period": "2024-03-31",
+  "path": "/Archives/edgar/data/1708035/000170803524000083/0001708035-24-000083.txt",
+  "position": 6,
+  "status": "original_checked"
+}

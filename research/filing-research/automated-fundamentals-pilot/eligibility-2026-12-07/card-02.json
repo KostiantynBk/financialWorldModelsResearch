@@ -1,0 +1,35 @@
+{
+  "accession": "0000950170-24-046457",
+  "cik": "0000717605",
+  "company": "HEXCEL CORP /DE/",
+  "cover_evidence": {
+    "accepted_et_second": "2024-04-22 16:30:30",
+    "actual_filed": "2024-04-22",
+    "listing": {
+      "as_filed_company_name": "Hexcel Corporation",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common Stock, par value $0.01",
+          "securityexchangename": "New York Stock Exchange",
+          "tradingsymbol": "HXL"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": []
+  },
+  "filed_et": "2024-04-22",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "up_sales__down_margin",
+  "position": 2,
+  "positive_reported_sales": "Positive reported sales",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/717605/000095017024046457/0000950170-24-046457-index.html",
+  "structural": "Non-shell and exchange common"
+}

@@ -1,0 +1,67 @@
+{
+  "accession": "0001558370-24-007346",
+  "all_pairs_and_dates_match": false,
+  "archive_clock_matches": false,
+  "archive_period_matches": true,
+  "listing": {
+    "as_filed_company_name": "KRONOS WORLDWIDE, INC.",
+    "common_equity_cover_rows": [
+      {
+        "security12btitle": "Common stock",
+        "securityexchangename": "NYSE",
+        "tradingsymbol": "KRO"
+      }
+    ],
+    "status": "cover_common_major_us"
+  },
+  "metrics": {
+    "gross_profit": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "71500000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "30800000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "GrossProfit"
+    },
+    "operating_cash_flow": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "-43300000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "-109800000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "sales": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "478800000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "426300000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    }
+  },
+  "original_accepted_et_second": "2024-05-08 16:15:50",
+  "original_filed_et": "2024-05-08",
+  "original_report_period": "2024-03-31",
+  "path": "/Archives/edgar/data/1257640/000155837024007346/0001558370-24-007346.txt",
+  "position": 26,
+  "status": "original_checked"
+}

@@ -1,0 +1,19 @@
+{
+  "blocks_selected": 24,
+  "completed_years": [
+    2018,
+    2021,
+    2024
+  ],
+  "ledger_sha256": "236ea23d61eb882deae653a80407651f00aac367c394f91c15214d49cca0c863",
+  "release_sha256": "51ee0627747bd1fa5bc13da1803fc1ab70a2310af3b4507f8b6075b449a71aa5",
+  "requests": {
+    "archive_body_reads": 3,
+    "planned_gets": 3,
+    "retries": 0
+  },
+  "result_sha256": "9d1e6fa8fbc614d0d13c85108d765103cc99924541f98cf885f7b5b4b6cae5ac",
+  "run_status": "COMPLETE",
+  "stop_code": null,
+  "verified_draws": 3
+}

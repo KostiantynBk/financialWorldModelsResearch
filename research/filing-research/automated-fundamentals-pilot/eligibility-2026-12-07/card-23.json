@@ -1,0 +1,37 @@
+{
+  "accession": "0000915389-24-000133",
+  "cik": "0000915389",
+  "company": "EASTMAN CHEMICAL CO",
+  "cover_evidence": {
+    "accepted_et_second": "2024-04-26 12:11:20",
+    "actual_filed": "2024-04-26",
+    "listing": {
+      "as_filed_company_name": "EASTMAN CHEMICAL CO",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common Stock, par value $0.01 per share",
+          "securityexchangename": "New York Stock Exchange",
+          "tradingsymbol": "EMN"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": [
+      false
+    ]
+  },
+  "filed_et": "2024-04-26",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "down_sales__up_margin",
+  "position": 23,
+  "positive_reported_sales": "Positive reported sales",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/915389/000091538924000133/0000915389-24-000133-index.html",
+  "structural": "Non-shell and exchange common"
+}

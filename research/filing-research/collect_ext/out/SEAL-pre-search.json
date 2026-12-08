@@ -1,0 +1,18 @@
+{
+ "sealed_at_utc": "2026-12-08T11:12:54.739033+00:00",
+ "stage": "pre-search",
+ "sha256": {
+  "PROTOCOL-EXT.md": "22d6d8f6b459f7047daeb55bf24525ee341281b749f3311517e59e644021c329",
+  "EXTRACT_PROMPT.md": "c28e8db1e9df5937eaba5a372bad08de1c44e90e33e7b2eb21c87bb1ee1d260b",
+  "TIMING_PROMPT.md": "0d4642ae1e2baa5875659e68e079960c5db2b04da46fdc9db8111c8b34f225cf",
+  "code/search.py": "1437dd5945b05b569cd4b77a922fc10b0e6a28c5aa8184a9d8307a4db1dcbc53",
+  "code/discover.py": "f8b3ac25d408f3bfb507a3f425349ed44b0e33a49f9ee54d7523e7123d2f10dc",
+  "code/prefilter.py": "89d19b21d52f724983c27ef61e18f528561d57c9b5244bb830faa346dee3d2da",
+  "code/sec_client.py": "9bf272a96c377efbda260a8b12df94aa26dc7b170b17d208765947cfdc133423",
+  "code/enrich.py": "c8d2de12ea81f8b6865965ec97177dad9bb52e63c63578b6169a14a3127c0487",
+  "code/build_register.py": "af6aa3f8109d6990bd43c2155f964335838ed90ed8370d9376dda56ddc1efcb3",
+  "code/validate_fix.py": "6de2aff987aea8017e4bac9c5ca7139fc53469bb8b431cc0ebf58c79c33f2aec",
+  "code/validate_fresh.py": "1d22ba135b69e75f99e9440681a81fc58d056050bd1ab05afd32bb3b9c2d3aeb",
+  "code/freshness_pack.py": "ef63e735626886d4da211d4d08298daf510603cece4c459026951e045e8af27a"
+ }
+}

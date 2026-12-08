@@ -1,0 +1,146 @@
+{
+  "early-milestone-feasibility/ACQUISITION-V1-REVIEW.md": {
+    "source_sha256": "cc0c033170fdc5640edcfbfdda597c85e78b1c384905ecf1e2088532871f8422",
+    "archive_sha256": "e379ceeb5a03a0968737aea9fdd818c769130f94dc55e9ae63ee8cd66ddd102a"
+  },
+  "early-milestone-feasibility/STAGE-B1-RELEASE.json": {
+    "source_sha256": "ef5a639a9dcd3c2494b97b766fb2a21b5622d5ce478ad041ca1fdd6f8b377e4f",
+    "archive_sha256": "433dd402c6efdf8712f2995aead2cbb58798dd63915f9108cf67282b234f5dd0"
+  },
+  "early-milestone-feasibility/STAGE-B2-RELEASE.json": {
+    "source_sha256": "5f9bd0eecc756df271010c463b8e970aa70386efc3bc5e3046a4a9e2f4c4a510",
+    "archive_sha256": "036b720ca0191a24476eb441dd2d1d971ad222dc892533ee12dc17809484ede9"
+  },
+  "early-milestone-feasibility/implementation/stage-a/STAGE-A-SPEC.md": {
+    "source_sha256": "3f6dadcfff5afd2ac35e3014cb9766f078cf3438b33d4964398afeb395a60629",
+    "archive_sha256": "7d5a36d6a54b67d8a2799cb04770d787407999d1420a2cc345f6ec4fb31afbf4"
+  },
+  "early-milestone-feasibility/implementation/stage-a/stage_a_runner.py": {
+    "source_sha256": "267ebf20cbd216f12dc87986cfb569a238bd9ced7d827e0663b2660924723685",
+    "archive_sha256": "4207ec5453a36876822daeb99f22758439c21de3b29114d21bc04a03ca2892b2"
+  },
+  "early-milestone-feasibility/implementation/stage-a-v2/stage_a_runner_v2.py": {
+    "source_sha256": "a1fe7daaadd6b2baa076b0d43f9c19893b83027f5038a59759bb2d1d2515363f",
+    "archive_sha256": "ce3e14805e3da80271d23dda39c0d4c2a13b46634b903e6634e71f7bde13c6fc"
+  },
+  "early-milestone-feasibility/implementation/stage-b1/stage_b1_runner.py": {
+    "source_sha256": "00e4c5732827d9c2b86ad1261ed00b593e1b0b3915f02dc4ac8816d1f1cd9624",
+    "archive_sha256": "aa29908fbf9e22eaf93abb241f748da72bff57909ced5617b8aabedfd74d81d7"
+  },
+  "early-milestone-feasibility/implementation/stage-b2/stage_b2_runner.py": {
+    "source_sha256": "192b5af23276a32eed6934b92fe14d207fbf52bc0cffd88e46733baf2814bf34",
+    "archive_sha256": "42f18c33d826e0db17e7bcb616375d71c0c6c7b95a1525ffefe10b9771a9f727"
+  },
+  "disclosure-day-pilot/implementation/disclosure-day/MANIFEST.json": {
+    "source_sha256": "22b31da32d183a136e5639e1d3775b4521cbcb537ead149258433a8ea8c16bbc",
+    "archive_sha256": "f04267caa5db5b8b3c6b3e56c97b3231defe5bb6a3d76deeba014cd214dddfdc"
+  },
+  "collect/out/snippets-index.jsonl": {
+    "source_sha256": "4538389d7fab0911afbf43994a346fb63bf6a50c43243d0f3f331052f2c5848f",
+    "archive_sha256": "f55bb1a80dcadf9362699c22dd5be179efa6d1e971270676c377426cd804cc7f"
+  },
+  "collect/out/candidates-index.jsonl": {
+    "source_sha256": "ce8efb64ebbfd960244165672b60c06eacc09df43a7f2ed9ee79bbeb22b28ed8",
+    "archive_sha256": "58de0c4235e0bd953f41147278678b44f9af6b892c1fde6f2859b3689d343951"
+  },
+  "collect_ext/EXTRACT_PROMPT.md": {
+    "source_sha256": "c28e8db1e9df5937eaba5a372bad08de1c44e90e33e7b2eb21c87bb1ee1d260b",
+    "archive_sha256": "7745629eac20409ca73605006f52275e9acbfe9b9f494e70a3bd672f570cec42"
+  },
+  "collect_ext/TIMING_PROMPT.md": {
+    "source_sha256": "0d4642ae1e2baa5875659e68e079960c5db2b04da46fdc9db8111c8b34f225cf",
+    "archive_sha256": "25c9aa5bf7106259d0975b0963df73f2b67a8cbb879ff6c5dd05ed69b2d6302c"
+  },
+  "collect_ext/out/snippets-index.jsonl": {
+    "source_sha256": "e3181997af7dbdb87be364ad8e206fdd86a6a71cce2eff764e366f22310cd174",
+    "archive_sha256": "de2f65982fd55a8d35ce79d4a11aae910452c4856a55b3d018899ad333d0618b"
+  },
+  "collect_ext/out/candidates-index.jsonl": {
+    "source_sha256": "f5173b0f18988c7ba6b7321168e584b2ff1d86eace191a1f4f7a0ec8755a347f",
+    "archive_sha256": "7ec0541a6ee52085737aa07c497a548ce4ea06ae87feaf8c344c40b482d3bec7"
+  },
+  "early-milestone-data-feasibility.md": {
+    "source_sha256": "2d3dda3838d0503335f758f03d24d77cb7e2f6b4e5143a3fe7b9e0ce0fdb08ba",
+    "archive_sha256": "beb438bff68ff01873324872a883b3b69d445d5315a29447670d72b7e307c460"
+  },
+  "joint-downside-capability-review.md": {
+    "source_sha256": "81bcfe6805c5a7b7e7b046fe1594c58bb8f498f3f03e5de099941b855c17aaad",
+    "archive_sha256": "91a1558d9bee37a8a5747bb57d1af39b55d305cf241d989f93bfb57d51ffb295"
+  },
+  "real-equity-data-options-2026-12-03.md": {
+    "source_sha256": "28f31643db10b4372f493b116a15fd3772d1c61c6531f979440f0a77d58a2fc3",
+    "archive_sha256": "0b77f79092fa14f64fbbaeeb571893015fa0cf5984f89c4c38fdc78bbdb70719"
+  },
+  "world-model-rl-capability-agenda.md": {
+    "source_sha256": "e2d14f89015fee4ccd5c3e373a756158dd63ee5c2f2e4a298040a748035dea5b",
+    "archive_sha256": "4f187086c6172865e2c6fd4140bcfc1ffafad20af0fdb3e801f20dab88f76cee"
+  },
+  "announcement-first-pilot/REPORT.md": {
+    "source_sha256": "7514c1f44cefcebd951b00cc421cce0e80bc8abd1c4114dd1c31e12b191a32a5",
+    "archive_sha256": "c14f3be97839e295d2bc01b594df64a60ccbc065ad2e280f72f22863cb1c8e81"
+  },
+  "automated-fundamentals-pilot/COMPANY-LIST.md": {
+    "source_sha256": "c922a5236167216a91655687e2aafc62387cf62624f62d439ab033ebef5c8e7f",
+    "archive_sha256": "246bd66dfa41b0aba11325d4e740a9b06ce07874a3a97e7ca89ed985fddc68c4"
+  },
+  "automated-fundamentals-pilot/ELIGIBILITY-AND-SEARCH.md": {
+    "source_sha256": "b3671819630190ef34d66cfd437a5c4dff2e33dfba4b05a0e54b0cf45836a8c5",
+    "archive_sha256": "3f0c523ac0da111362e0012979d65e0c483ea2fdb04a03d5a6f9f25695c68a0b"
+  },
+  "automated-fundamentals-pilot/NUMERIC-REPORT-v3.md": {
+    "source_sha256": "1589908b6b3a940c836f524ee7e46704330ca4c5ca9b4f9502d3e40c1e46e981",
+    "archive_sha256": "efb29d5d3bf0fdf58ff15655a0e08a2acd4f34efc52a6ada81c0cf4414a5e937"
+  },
+  "automated-fundamentals-pilot/OFFLINE-AUDIT-v1.md": {
+    "source_sha256": "f65fc695a508f9b1ea2b17779834b9ebf0f18fd7f856b4a3ab6225a6ed7f9a9b",
+    "archive_sha256": "34ad9427a70b064b1d8b3f3337ebb1b5594420cc2724a6fa1c432bc5bc5ede6a"
+  },
+  "automated-fundamentals-pilot/OFFLINE-AUDIT-v2.md": {
+    "source_sha256": "322c9dc29748a1be9eeaf0371c3557d3b73ceb7d3b9c19d6ae2af6a95cae3a8f",
+    "archive_sha256": "392ccd2c22d8f8984304958acfb897af1cc3a74d8aa518b7207fb27a3a065d4e"
+  },
+  "automated-fundamentals-pilot/OFFLINE-AUDIT-v3.md": {
+    "source_sha256": "87577066d6395c63203d04a631224da40c691acf2b6fc1aaa7bd3b37239c18d9",
+    "archive_sha256": "0c89b76f8581cdbd3beb336d1cf20039abc017c92c65961696ae54ebfd37b40c"
+  },
+  "automated-fundamentals-pilot/REPORT.md": {
+    "source_sha256": "05d68dec73133464c636dc124e94a0d4a0a15f476ff90b05c25fe63ea1b3bddb",
+    "archive_sha256": "0b46a617ec0849158d40d00a28319a2d4d46f6adda3e372eb31943727285b06f"
+  },
+  "buyer-first-pilot/REPORT.md": {
+    "source_sha256": "caaa514ee7307b9225de87bbbbb74679013facf917400cdaed2f49fe1fa43d1d",
+    "archive_sha256": "7e28a2e27f1ba2d13bf56c30536ed26e03d1e4e16a9833a2838e9c6296b6ba3a"
+  },
+  "disclosure-day-pilot/VERIFIED-REPORT.md": {
+    "source_sha256": "c8720684a86b02bc13caab287958646e94e84f3b5fa143ec13587cf1b729eed5",
+    "archive_sha256": "6e55f96979380aec895c7fb3f39d6e243446ce3811979af97528c0689f19d293"
+  },
+  "early-milestone-feasibility/ACQUISITION-V2-REVIEW.md": {
+    "source_sha256": "b611fcddf5571ab0c62396929be8c432dd3954ecbb41cd875ef46897170927e0",
+    "archive_sha256": "b8534e4a65558c96a0eaf7fda2c8d281b4977fa5a7237f2e07f386d3345a40b3"
+  },
+  "early-milestone-feasibility/CHECKPOINT.md": {
+    "source_sha256": "b9b34dee244de5975872dd505bbbc27e4666ecc75bb98e7eec9b00f4a6e5af84",
+    "archive_sha256": "7ef1c3a7ae98038448641bde4ea2a66e0a7f1d048617455a7ab6b68b5e5fcf0d"
+  },
+  "early-milestone-feasibility/PROTOCOL.md": {
+    "source_sha256": "bc424ca2c9e3745963be348a8da351c2c3852303d6c51784ba78d192898ede18",
+    "archive_sha256": "111f8650c68a32bf7a8285a8988cab3b5037855cafb31c029e2357c70e8e3cd4"
+  },
+  "collect/out/register-v1.json": {
+    "source_sha256": "1039c8c4b2bccf65efa2c89797071c26105fab296c77490cdbd4318dca8d659b",
+    "archive_sha256": "561a692e70b266225557af52221f1f9e7c9c22b17bb8e6abd9e8ad1b3e960381"
+  },
+  "collect/out/register-v2.json": {
+    "source_sha256": "1e138a0624ef4b0f34116eeb8dd2639d66ae1e152e938f74f6194f12775eb012",
+    "archive_sha256": "7a4ea231c4a5b923b4275bc7d4269212771cb40559e89c50fc8aae9a2911b574"
+  },
+  "collect/out/register-v3.json": {
+    "source_sha256": "4ab9311fd0a3a76cb1b1f8fa222ee86a0b4eb56a0b2a3d00d5d8938a3a359406",
+    "archive_sha256": "d58150ac1e170c3f590cfecddfcfc1edefb6b532f514bc0bf4ba2cf52e5a453e"
+  },
+  "collect/out/register.json": {
+    "source_sha256": "9f278cfa9ddfc88d0e8c7aa8bff3159465bb13a43dd1ea1faa049e62dc6d60b1",
+    "archive_sha256": "5bfca5612b943650db8a83166570ac76a061b4485ffe76ab4064eb1a0243fb7b"
+  }
+}

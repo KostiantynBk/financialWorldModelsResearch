@@ -1,0 +1,71 @@
+{
+ "classification": {
+  "n_items": 45,
+  "missing": 0,
+  "admitted_confirmed_by_auditor": "27/30",
+  "nonqualifying_auditor_would_admit": "0/15",
+  "event_type_exact_agreement": "40/45",
+  "milestone_vs_not_agreement": "45/45",
+  "admitted_auditor_timing": {
+   "announced_now": 27,
+   "historical": 3
+  },
+  "disagreements": [
+   {
+    "aid": "AUD-22",
+    "group": "A",
+    "case_id": "EC-042",
+    "ours_type": "first_commercial_deployment_or_delivery",
+    "aud_type": "first_production_scale_run",
+    "type_agree": false,
+    "milestone_agree": true,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "historical",
+    "ours_timing": "unclear",
+    "comment": "2018 recap inside a reorganization release; capacity expansion by an incumbent materials firm, not new-product validation."
+   },
+   {
+    "aid": "AUD-27",
+    "group": "A",
+    "case_id": "EC-031",
+    "ours_type": "first_order_new_customer",
+    "aud_type": "first_order_new_customer",
+    "type_agree": true,
+    "milestone_agree": true,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "historical",
+    "ours_timing": "announced_now",
+    "comment": "Completion of shipments on a previously received Avis order; the first order itself predates this filing, so this is follow-through, not news."
+   },
+   {
+    "aid": "AUD-33",
+    "group": "A",
+    "case_id": "EC-113",
+    "ours_type": "first_order_new_market",
+    "aud_type": "first_order_new_market",
+    "type_agree": true,
+    "milestone_agree": true,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "historical",
+    "ours_timing": "unclear",
+    "comment": "Refers to margin drag from earlier initial Navy nuclear orders; retrospective, not announcement of a new first order."
+   }
+  ]
+ },
+ "gates": {
+  "n_items": 20,
+  "missing": 0,
+  "exchange_exact_agreement": "18/20",
+  "major_listing_agreement": "20/20",
+  "shell_agreement_where_both_known": "20/20",
+  "ours_shell_unknown_auditor_resolved": 0,
+  "admission_agreement": "20/20",
+  "disagreements": []
+ }
+}

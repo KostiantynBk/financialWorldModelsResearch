@@ -1,5 +1,7 @@
 # Private research checkpoint — 5 December 2026
 
+**8 December update:** [Filing research checkpoint](filing-research/README.md) (discovery pilots, sealed 2018–2022 register, and the unfinished extension; no investment-performance test).
+
 The research question is whether a learned model improves an investment **decision** after costs, compared with a credible simple portfolio and an equally informed direct forecast. This snapshot separates historical development, simulation and planned prospective work. None of it is live performance.
 
 **[Experiment register](experiment-register.md)** lists every completed study, older and new, with its scope, measured effect and comparator in one table.

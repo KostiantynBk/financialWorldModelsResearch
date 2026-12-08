@@ -1,0 +1,423 @@
+{
+ "blocks_selected": 24,
+ "completed_years": [
+  2018,
+  2021,
+  2024
+ ],
+ "gate": {
+  "runner_sha256": "a1fe7daaadd6b2baa076b0d43f9c19893b83027f5038a59759bb2d1d2515363f",
+  "scope_sha256": "cfe28621c4f7ee919223c13303b1ba35314b70a4bbfec1c1fb89c9a6957892bf",
+  "spec_sha256": "f5130fdc0f73e64f02f9adfa9739ca0adb24bd7ffa71f749951e9ee43dd57b10"
+ },
+ "packages": [
+  {
+   "bands": [
+    {
+     "band": "2800-2829",
+     "denominator_ciks": 46,
+     "selected": [
+      {
+       "accepted_et": "2018-03-01 09:44:00.0",
+       "accession": "0001558370-18-001359",
+       "cik": "0000812701",
+       "filed": "20180301",
+       "form": "10-K",
+       "rank_sha256": "008f806416d1d64df81bb8624f6284a4757fdb59a93bf7a0220055a8b2a70874",
+       "sic": "2810"
+      },
+      {
+       "accepted_et": "2018-02-21 15:40:00.0",
+       "accession": "0001628280-18-001957",
+       "cik": "0001012100",
+       "filed": "20180221",
+       "form": "10-K",
+       "rank_sha256": "0958fc511798d254e39df3efc33a71357d1cee98ac9291c1ad197118610cd938",
+       "sic": "2820"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "2840-2899",
+     "denominator_ciks": 88,
+     "selected": [
+      {
+       "accepted_et": "2018-03-19 14:13:00.0",
+       "accession": "0001286964-18-000008",
+       "cik": "0001286964",
+       "filed": "20180319",
+       "form": "10-Q",
+       "rank_sha256": "0a56c3f39be65a7158910e9168b92d7dd55e5f2583814884a781e887f2d88601",
+       "sic": "2860"
+      },
+      {
+       "accepted_et": "2018-01-12 16:19:00.0",
+       "accession": "0001213900-18-000472",
+       "cik": "0001718500",
+       "filed": "20180112",
+       "form": "10-Q",
+       "rank_sha256": "0c92c922cb4a7f707c4bf31a666cc16f05992e5106f4f9cd8b53c04ad7d2d46b",
+       "sic": "2844"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "3330-3399",
+     "denominator_ciks": 21,
+     "selected": [
+      {
+       "accepted_et": "2018-02-23 18:27:00.0",
+       "accession": "0000850460-18-000008",
+       "cik": "0000850460",
+       "filed": "20180226",
+       "form": "10-K",
+       "rank_sha256": "0894752e9982efa7b4814063e24ccef4003005454548ca891f281fa335a50f50",
+       "sic": "3350"
+      },
+      {
+       "accepted_et": "2018-02-28 16:14:00.0",
+       "accession": "0000886035-18-000020",
+       "cik": "0000886035",
+       "filed": "20180228",
+       "form": "10-K",
+       "rank_sha256": "209418dabe6cc941b4e503effb04cb471945ef5c077c26265da48849eb547448",
+       "sic": "3357"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "3670-3679",
+     "denominator_ciks": 129,
+     "selected": [
+      {
+       "accepted_et": "2018-02-22 16:03:00.0",
+       "accession": "0001564590-18-002868",
+       "cik": "0001005284",
+       "filed": "20180222",
+       "form": "10-K",
+       "rank_sha256": "01ac3cce1146674c96051acddee8e94f3f9cdb75ab1f5d652a20f2f009f009d3",
+       "sic": "3670"
+      },
+      {
+       "accepted_et": "2018-02-08 15:57:00.0",
+       "accession": "0001387467-18-000006",
+       "cik": "0001387467",
+       "filed": "20180208",
+       "form": "10-Q",
+       "rank_sha256": "01f8737b472035c00ae0e8799c22d67c813949830d6689d91b078c9ded3451af",
+       "sic": "3674"
+      }
+     ],
+     "unfilled_slots": 0
+    }
+   ],
+   "coverage": {
+    "ciks_latest_sic_missing_or_malformed": 0,
+    "ciks_outside_bands": 4783,
+    "crlf_lines": 0,
+    "data_rows": 5984,
+    "distinct_ciks": 5067,
+    "duplicate_adsh_rows": 0,
+    "eligible_original_rows": 5276,
+    "original_rows_accepted_at_or_after_snapshot": 0,
+    "original_rows_accepted_fractional_suffix": 5276,
+    "original_rows_bad_accepted": 0,
+    "original_rows_bad_filed": 0,
+    "original_rows_filed_outside_q1": 0,
+    "rows_bad_adsh": 0,
+    "rows_bad_cik": 0,
+    "rows_form_10k": 3943,
+    "rows_form_10q": 1333,
+    "rows_other_form": 708,
+    "rows_wrong_field_count": 0
+   },
+   "package": {
+    "member": "sub.txt",
+    "member_bytes": 1763807,
+    "member_sha256": "329d23d92b3494fe264bc69aec420b7cd0c08f89f535d8cbac7295023af81802",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2018q1.zip",
+    "zip_bytes": 93176693,
+    "zip_sha256": "f7f0083d28779ff373cd097ded88d5408eae9cc178f89014ca3ed8b24dc84185"
+   },
+   "year": 2018
+  },
+  {
+   "bands": [
+    {
+     "band": "2800-2829",
+     "denominator_ciks": 40,
+     "selected": [
+      {
+       "accepted_et": "2021-02-26 17:06:00.0",
+       "accession": "0001742924-21-000016",
+       "cik": "0001742924",
+       "filed": "20210226",
+       "form": "10-K",
+       "rank_sha256": "00882e021c30ebee4cd0ab97a327768127afb4207df5ba4e723f0b78f9566dbd",
+       "sic": "2800"
+      },
+      {
+       "accepted_et": "2021-02-25 16:58:00.0",
+       "accession": "0001628280-21-003329",
+       "cik": "0001012100",
+       "filed": "20210225",
+       "form": "10-K",
+       "rank_sha256": "071ebcfc070dffb314efc856351b25a436407762c644269efcd5db01b74ad6f5",
+       "sic": "2820"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "2840-2899",
+     "denominator_ciks": 88,
+     "selected": [
+      {
+       "accepted_et": "2021-03-01 16:35:00.0",
+       "accession": "0000035214-21-000006",
+       "cik": "0000035214",
+       "filed": "20210301",
+       "form": "10-K",
+       "rank_sha256": "01e83934536cff7082179fa4e35ba48f07749b8b0862f90706f4150171c84162",
+       "sic": "2851"
+      },
+      {
+       "accepted_et": "2021-03-17 17:33:00.0",
+       "accession": "0001437749-21-006358",
+       "cik": "0001392380",
+       "filed": "20210318",
+       "form": "10-K",
+       "rank_sha256": "076d23dcba0d201f8bad1fa0a8444e8f7eedc957c6016c1a984ad2b65952a8c6",
+       "sic": "2860"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "3330-3399",
+     "denominator_ciks": 19,
+     "selected": [
+      {
+       "accepted_et": "2021-03-04 16:11:00.0",
+       "accession": "0000949157-21-000042",
+       "cik": "0000949157",
+       "filed": "20210304",
+       "form": "10-K",
+       "rank_sha256": "025c2d2e895ef573d83640e4ec40ec09953246e2e4d56050e6e30983a6faa52e",
+       "sic": "3334"
+      },
+      {
+       "accepted_et": "2021-01-29 16:13:00.0",
+       "accession": "0000063296-21-000012",
+       "cik": "0000063296",
+       "filed": "20210129",
+       "form": "10-Q",
+       "rank_sha256": "0d8ca54862bdde7853ddf02e132224fa1245f73961acec6a8cf6f183dfe0ca47",
+       "sic": "3360"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "3670-3679",
+     "denominator_ciks": 124,
+     "selected": [
+      {
+       "accepted_et": "2021-02-11 08:20:00.0",
+       "accession": "0001628280-21-001868",
+       "cik": "0000048898",
+       "filed": "20210211",
+       "form": "10-K",
+       "rank_sha256": "0167a809613ebb6a8303d7d019dd10dffcc38c1192be9511d422f3dca323ffe3",
+       "sic": "3670"
+      },
+      {
+       "accepted_et": "2021-03-04 07:21:00.0",
+       "accession": "0001564590-21-010722",
+       "cik": "0000065270",
+       "filed": "20210304",
+       "form": "10-Q",
+       "rank_sha256": "0490ed52accc56eee7b8cf11da5740a6c61b90fee00780b385d5e77372636f25",
+       "sic": "3678"
+      }
+     ],
+     "unfilled_slots": 0
+    }
+   ],
+   "coverage": {
+    "ciks_latest_sic_missing_or_malformed": 1,
+    "ciks_outside_bands": 5006,
+    "crlf_lines": 0,
+    "data_rows": 6316,
+    "distinct_ciks": 5278,
+    "duplicate_adsh_rows": 0,
+    "eligible_original_rows": 5465,
+    "original_rows_accepted_at_or_after_snapshot": 0,
+    "original_rows_accepted_fractional_suffix": 5465,
+    "original_rows_bad_accepted": 0,
+    "original_rows_bad_filed": 0,
+    "original_rows_filed_outside_q1": 0,
+    "rows_bad_adsh": 0,
+    "rows_bad_cik": 0,
+    "rows_form_10k": 4335,
+    "rows_form_10q": 1130,
+    "rows_other_form": 851,
+    "rows_wrong_field_count": 0
+   },
+   "package": {
+    "member": "sub.txt",
+    "member_bytes": 1889669,
+    "member_sha256": "1b6f2e9bf6d98b959c3150c4c86ccab3f5cfcc640bb66760fe23a44cc5972bfe",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2021q1.zip",
+    "zip_bytes": 97900752,
+    "zip_sha256": "6a776a9fa3d974476101efa9a4bfc531b7cdc2763abd45a6f70dd240a223843b"
+   },
+   "year": 2021
+  },
+  {
+   "bands": [
+    {
+     "band": "2800-2829",
+     "denominator_ciks": 36,
+     "selected": [
+      {
+       "accepted_et": "2024-03-06 16:11:00.0",
+       "accession": "0000950170-24-027144",
+       "cik": "0000060714",
+       "filed": "20240306",
+       "form": "10-K",
+       "rank_sha256": "0383636d0ad15adbae82c1118ead72f2e300aa7742447e2068ea626ea0c40177",
+       "sic": "2810"
+      },
+      {
+       "accepted_et": "2024-02-22 15:17:00.0",
+       "accession": "0000074303-24-000041",
+       "cik": "0000074303",
+       "filed": "20240222",
+       "form": "10-K",
+       "rank_sha256": "0960d675c36db56396abda9db4217cb4fceaab843b93bbd46077fae73db0e676",
+       "sic": "2800"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "2840-2899",
+     "denominator_ciks": 71,
+     "selected": [
+      {
+       "accepted_et": "2024-02-21 17:40:00.0",
+       "accession": "0001262823-24-000014",
+       "cik": "0001262823",
+       "filed": "20240222",
+       "form": "10-K",
+       "rank_sha256": "017c99a3400f883563f65ca91b2b39ca2945f1a5a276d363108e4ccef6712fab",
+       "sic": "2860"
+      },
+      {
+       "accepted_et": "2024-03-06 14:12:00.0",
+       "accession": "0001371451-24-000013",
+       "cik": "0001371451",
+       "filed": "20240306",
+       "form": "10-Q",
+       "rank_sha256": "079e550d73adb673fcf5f63dc19a1832f31e037ef196bd8d1584d6093b013fe5",
+       "sic": "2860"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "3330-3399",
+     "denominator_ciks": 17,
+     "selected": [
+      {
+       "accepted_et": "2024-02-13 16:17:00.0",
+       "accession": "0000913142-24-000007",
+       "cik": "0000913142",
+       "filed": "20240213",
+       "form": "10-K",
+       "rank_sha256": "03d78bb576efdbea79bab65a244448ba3f3a19cfb3b13f5e1e0779341b99ca94",
+       "sic": "3357"
+      },
+      {
+       "accepted_et": "2024-02-12 13:58:00.0",
+       "accession": "0001437749-24-003735",
+       "cik": "0000024741",
+       "filed": "20240212",
+       "form": "10-K",
+       "rank_sha256": "05a5a7f37d20c136c57f902309838d8a4ae3d8f8c9719dad7be469026f96e66c",
+       "sic": "3357"
+      }
+     ],
+     "unfilled_slots": 0
+    },
+    {
+     "band": "3670-3679",
+     "denominator_ciks": 116,
+     "selected": [
+      {
+       "accepted_et": "2024-02-06 16:03:00.0",
+       "accession": "0000772406-24-000011",
+       "cik": "0000772406",
+       "filed": "20240206",
+       "form": "10-Q",
+       "rank_sha256": "029f5e2a4bea88e964c7c5e3d4b5bcf5c65f7510b4fb05bcd764d271ebaa6434",
+       "sic": "3674"
+      },
+      {
+       "accepted_et": "2024-02-09 16:31:00.0",
+       "accession": "0001463101-24-000024",
+       "cik": "0001463101",
+       "filed": "20240209",
+       "form": "10-K",
+       "rank_sha256": "02da24ac0d144c0df684fec77eb10ff137eb20b36794dcf9d528ae9e00bf5e41",
+       "sic": "3674"
+      }
+     ],
+     "unfilled_slots": 0
+    }
+   ],
+   "coverage": {
+    "ciks_latest_sic_missing_or_malformed": 147,
+    "ciks_outside_bands": 4515,
+    "crlf_lines": 0,
+    "data_rows": 6028,
+    "distinct_ciks": 4902,
+    "duplicate_adsh_rows": 0,
+    "eligible_original_rows": 5018,
+    "original_rows_accepted_at_or_after_snapshot": 0,
+    "original_rows_accepted_fractional_suffix": 5018,
+    "original_rows_bad_accepted": 0,
+    "original_rows_bad_filed": 0,
+    "original_rows_filed_outside_q1": 0,
+    "rows_bad_adsh": 0,
+    "rows_bad_cik": 0,
+    "rows_form_10k": 3974,
+    "rows_form_10q": 1044,
+    "rows_other_form": 1010,
+    "rows_wrong_field_count": 0
+   },
+   "package": {
+    "member": "sub.txt",
+    "member_bytes": 1811493,
+    "member_sha256": "4a69e3aa0e42cac4056238f17c260ccb1a35b53cd67c76776c2581818fbfbb66",
+    "url": "https://www.sec.gov/files/dera/data/financial-statement-data-sets/2024q1.zip",
+    "zip_bytes": 124336804,
+    "zip_sha256": "94c7894b00903f8ff7186c4250ba1c1daa1bde8b3a0b26fae68f72608b2ffc9b"
+   },
+   "year": 2024
+  }
+ ],
+ "requests": {
+  "archive_body_reads": 3,
+  "planned_gets": 3,
+  "retries": 0
+ },
+ "run_status": "COMPLETE",
+ "runner_version": "stage-a-v2",
+ "stop_code": null,
+ "stop_detail": ""
+}

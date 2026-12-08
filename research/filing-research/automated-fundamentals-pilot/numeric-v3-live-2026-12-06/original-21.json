@@ -1,0 +1,60 @@
+{
+  "accession": "0001558370-24-007618",
+  "all_pairs_and_dates_match": false,
+  "archive_clock_matches": false,
+  "archive_period_matches": true,
+  "listing": {
+    "as_filed_company_name": "VALHI, INC.",
+    "common_equity_cover_rows": [
+      {
+        "security12btitle": "Common stock",
+        "securityexchangename": "NYSE",
+        "tradingsymbol": "VHI"
+      }
+    ],
+    "status": "cover_common_major_us"
+  },
+  "metrics": {
+    "gross_profit": {
+      "original_target_candidate_counts": {
+        "current": 1,
+        "prior": 1
+      },
+      "status": "bulk_unresolved"
+    },
+    "operating_cash_flow": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "-48800000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "-126800000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "sales": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "530600000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "492700000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    }
+  },
+  "original_accepted_et_second": "2024-05-09 16:15:48",
+  "original_filed_et": "2024-05-09",
+  "original_report_period": "2024-03-31",
+  "path": "/Archives/edgar/data/59255/000155837024007618/0001558370-24-007618.txt",
+  "position": 21,
+  "status": "original_checked"
+}

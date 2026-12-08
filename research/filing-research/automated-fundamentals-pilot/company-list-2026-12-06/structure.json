@@ -1,0 +1,50 @@
+{
+  "around_prior_stop": [
+    {
+      "begins_accession": true,
+      "byte_length": 230,
+      "empty_fields": [
+        8,
+        10
+      ],
+      "physical_line": 325968,
+      "quote_at_field_end": [],
+      "quote_at_field_start": [],
+      "width": 10
+    },
+    {
+      "begins_accession": true,
+      "byte_length": 197,
+      "empty_fields": [
+        9,
+        11
+      ],
+      "physical_line": 325969,
+      "quote_at_field_end": [
+        8
+      ],
+      "quote_at_field_start": [
+        7
+      ],
+      "width": 11
+    },
+    {
+      "begins_accession": true,
+      "byte_length": 162,
+      "empty_fields": [
+        8,
+        10
+      ],
+      "physical_line": 325970,
+      "quote_at_field_end": [],
+      "quote_at_field_start": [],
+      "width": 10
+    }
+  ],
+  "field_count_delta": {
+    "0": 3426152,
+    "1": 18
+  },
+  "header_fields": 10,
+  "num_physical_rows": 3426170
+}

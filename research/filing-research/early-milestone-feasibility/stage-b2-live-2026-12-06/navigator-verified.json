@@ -1,0 +1,116 @@
+{
+  "clock_skips_without_doc_read": 0,
+  "http_status_counts": {
+    "200": 371
+  },
+  "independently_checked_documents": 221,
+  "release_sha256": "5f9bd0eecc756df271010c463b8e970aa70386efc3bc5e3046a4a9e2f4c4a510",
+  "requests": {
+    "body_bytes_read": 101811755,
+    "planned_gets": 371,
+    "retries": 0
+  },
+  "result_hashes": {
+    "b2-ledger.jsonl": "f37ba7db11686d18dc7041b51ce6def2709766ae5981b52534648906c59bf1ba",
+    "b2-result.json": "ea327adf3cad96254bfabe3bef4022352c4a7acd8429bb4bfc2dbc76ddbfb7cb"
+  },
+  "run_status": "COMPLETE",
+  "stop_code": null,
+  "summary": {
+    "accessions_attempted": 150,
+    "accessions_screenable": 150,
+    "accessions_with_any_clue": 0,
+    "ciks_with_any_clue": 0,
+    "documents_not_screened": 0,
+    "documents_screened": 221,
+    "phrase_totals": {
+      "first batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 2
+      },
+      "first commercial batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first commercial lot": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first commercial production": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 2
+      },
+      "first commercial production run": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first commercial quantities": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 2
+      },
+      "first commercial scale batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first commercial-scale batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first commercial-scale production": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 2
+      },
+      "first commercial-scale production run": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first commercial-sized batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first full-scale batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first industrial-scale batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first production batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 2
+      },
+      "first production run": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 2
+      },
+      "first production scale batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      },
+      "first production-scale batch": {
+        "documents": 0,
+        "occurrences": 0,
+        "tier": 1
+      }
+    },
+    "prefix_size": 150,
+    "unscreenable_by_reason": {}
+  }
+}

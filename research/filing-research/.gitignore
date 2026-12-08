@@ -1,0 +1,11 @@
+# Full documents, source windows, transport logs, and live credentials stay local.
+**/cache/
+**/raw/
+**/requests.jsonl
+**/*.log
+/collect/out/snippets.jsonl
+/collect/out/candidates.jsonl
+/collect_ext/out/snippets.jsonl
+/collect_ext/out/candidates.jsonl
+/collect/batches/
+/collect_ext/batches/

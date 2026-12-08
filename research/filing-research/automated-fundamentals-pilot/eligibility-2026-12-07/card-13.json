@@ -1,0 +1,37 @@
+{
+  "accession": "0000950170-24-055747",
+  "cik": "0001830033",
+  "company": "PURECYCLE TECHNOLOGIES, INC.",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-08 16:26:19",
+    "actual_filed": "2024-05-08",
+    "listing": {
+      "as_filed_company_name": "PureCycle Technologies, Inc.",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common Stock, par value $0.001 per share",
+          "securityexchangename": "The Nasdaq Stock Market LLC",
+          "tradingsymbol": "PCT"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": [
+      false
+    ]
+  },
+  "filed_et": "2024-05-08",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "unresolved_sales_margin",
+  "position": 13,
+  "positive_reported_sales": "Operations/R&D not established here",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/1830033/000095017024055747/0000950170-24-055747-index.html",
+  "structural": "Non-shell and exchange common"
+}

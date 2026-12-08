@@ -1,0 +1,37 @@
+{
+  "accession": "0000950170-24-057487",
+  "cik": "0001054905",
+  "company": "INNOSPEC INC.",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-10 09:25:08",
+    "actual_filed": "2024-05-10",
+    "listing": {
+      "as_filed_company_name": "INNOSPEC INC.",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common stock",
+          "securityexchangename": "NASDAQ",
+          "tradingsymbol": "IOSP"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": [
+      false
+    ]
+  },
+  "filed_et": "2024-05-10",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "down_sales__up_margin",
+  "position": 20,
+  "positive_reported_sales": "Positive reported sales",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/1054905/000095017024057487/0000950170-24-057487-index.html",
+  "structural": "Non-shell and exchange common"
+}

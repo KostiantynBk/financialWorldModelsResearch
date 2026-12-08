@@ -1,0 +1,37 @@
+{
+  "accession": "0001530804-24-000025",
+  "cik": "0001530804",
+  "company": "TRONOX HOLDINGS PLC",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-02 09:15:54",
+    "actual_filed": "2024-05-02",
+    "listing": {
+      "as_filed_company_name": "TRONOX HOLDINGS PLC",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Ordinary Shares, par value $0.01 per share",
+          "securityexchangename": "New York Stock Exchange",
+          "tradingsymbol": "TROX"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": [
+      false
+    ]
+  },
+  "filed_et": "2024-05-02",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "up_sales__down_margin",
+  "position": 19,
+  "positive_reported_sales": "Positive reported sales",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/1530804/000153080424000025/0001530804-24-000025-index.html",
+  "structural": "Non-shell and exchange common"
+}

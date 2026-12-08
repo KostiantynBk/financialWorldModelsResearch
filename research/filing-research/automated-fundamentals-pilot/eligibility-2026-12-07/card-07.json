@@ -1,0 +1,37 @@
+{
+  "accession": "0001628280-24-020268",
+  "cik": "0000009326",
+  "company": "BALCHEM CORP",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-03 16:03:00",
+    "actual_filed": "2024-05-03",
+    "listing": {
+      "as_filed_company_name": "Balchem Corp",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common Stock, par value $.06-2/3 per share",
+          "securityexchangename": "The Nasdaq Stock Market LLC",
+          "tradingsymbol": "BCPC"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": [
+      false
+    ]
+  },
+  "filed_et": "2024-05-03",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "up_sales__up_margin",
+  "position": 7,
+  "positive_reported_sales": "Positive reported sales",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/9326/000162828024020268/0001628280-24-020268-index.html",
+  "structural": "Non-shell and exchange common"
+}

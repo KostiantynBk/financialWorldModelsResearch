@@ -1,0 +1,23 @@
+{
+ "rule": "first 15 flagged accessions (accession order), top hit each by stage priority, then document sequence, then offset; labels never add or remove flags",
+ "labelled_utc": "2026-12-07T10:35:00Z",
+ "labeller": "executor (Claude Max / Opus 5.5 / high), from stored excerpt + ±1-sentence audit context only; no re-read of sources",
+ "rows": [
+  {"accession": "0000783325-26-000117", "family": "QUAL", "stage": "independent_acceptance",
+   "label": "boilerplate_or_irrelevant",
+   "note": "Top hit is a regulatory/financial plant-category name in a non-GAAP adjustment list, not a hardware or customer qualification. S02 stoplist did not cover this phrase. Same accession also has a separate QUAL hit on a utility pilot-project list (planned_only); not the audited top hit."},
+  {"accession": "0001048695-26-000080", "family": "QUAL", "stage": "company_reported_complete",
+   "label": "boilerplate_or_irrelevant",
+   "note": "Risk-factor enumeration ('Such factors include, but are not limited to') following forward-looking boilerplate; S01 pattern did not cover this wording. Both hits in this accession (8-K and EX-99.1) are the same boilerplate."},
+  {"accession": "0001193125-26-487749", "family": "PROD", "stage": "company_reported_complete",
+   "label": "event_supported",
+   "note": "EX-99.1 dated 4 Dec 2026 reports completed construction and commissioning of a production facility and a company-described milestone. Stage is company-reported only: no independent acceptance, customer qualification or paid delivery stated in the cited sentences; the 'commercial scale' sentence is the company's stated belief."},
+  {"accession": "0001493152-26-055344", "family": "QUAL", "stage": "unsupported",
+   "label": "event_supported_stage_wrong",
+   "note": "Generic statement that a business-combination target is pursuing additional product qualifications: in-progress wording ('pursuing') should read as pending; no timing, customer or specific milestone given. Weak, generic."},
+  {"accession": "0001868878-26-000043", "family": "QUAL", "stage": "unsupported",
+   "label": "boilerplate_or_irrelevant",
+   "note": "Financial: investments that 'qualify for reinvestment' under a credit facility; Q01 context check passed only because of the word 'facility'."}
+ ],
+ "counts": {"event_supported": 1, "event_supported_stage_wrong": 1, "boilerplate_or_irrelevant": 3, "insufficient_context": 0}
+}

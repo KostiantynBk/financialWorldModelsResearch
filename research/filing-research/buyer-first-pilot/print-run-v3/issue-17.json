@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-07T13:30:00.654173+00:00",
+  "bytes": 2963055,
+  "declared_bytes": 2963055,
+  "end": "2026-12-07T13:30:00.963652+00:00",
+  "evidence": {
+    "agency_headers": [],
+    "alternate_oti_headers": 0,
+    "alternate_oti_pages": [],
+    "awards": [],
+    "pages": 20,
+    "pdf_sha256": "9f4ea68e19ec1e635e794ef63f308976a73ca15590ea7fff3a45557ad8dc59c8"
+  },
+  "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-17-24.pdf",
+  "status": 200
+}
