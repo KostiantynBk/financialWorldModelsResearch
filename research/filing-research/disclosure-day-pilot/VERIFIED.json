@@ -1,0 +1,47 @@
+{
+  "author_disclosed_injected_project_memory": true,
+  "builder_audit_label_clock_later_than_supplied_turn": true,
+  "document_retrieval_hit": true,
+  "exact_batch_flag": false,
+  "flagged_accessions": 5,
+  "full_author_blinding": false,
+  "get_count_including_index": 196,
+  "manifest_files_verified": 21,
+  "minimum_receipt_gap_s": 0.55,
+  "offline_fixture_tests_reproduced": 42,
+  "other_examples_tested": false,
+  "raw_flags": 8,
+  "receipt_verifier_sha256": "f4bef24d4ed1e386923d4963de155eb3f282b57f222557cd5a4fd78d985dc4c3",
+  "related_production_flag": true,
+  "scope": "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261204.idx",
+  "screened": {
+    "ex99": 64,
+    "primary_8k": 191
+  },
+  "sealed_rules_digest": "59bbbab5a0a45aa1ff5192276d88a18b3bccf4b8c91fd5a86e3a8fbdabc76166",
+  "target_accession": "0001193125-26-487749",
+  "target_header_acceptance_et": "20261204080756",
+  "target_saved_locators": [
+    "0001193125-26-487749#seq=2;type=EX-99.1;file=aspi-ex99_1.htm;chars=3720-3963",
+    "0001193125-26-487749#seq=2;type=EX-99.1;file=aspi-ex99_1.htm;chars=3965-4210"
+  ],
+  "target_stage": "commissioning/commercial scale claim; not the explicit first batch",
+  "unique_originals": 195,
+  "unscanned_oversize": 4,
+  "used_manual_label_time_to_order_automatic_flags": false,
+  "wire_bytes_including_index": 61052166,
+  "wire_cap_exceptions": [
+    {
+      "accession": "0000216228-26-000085",
+      "wire_bytes_over_cap": 65536
+    },
+    {
+      "accession": "0001477932-26-007410",
+      "wire_bytes_over_cap": 65536
+    },
+    {
+      "accession": "0001997859-26-000106",
+      "wire_bytes_over_cap": 65536
+    }
+  ]
+}

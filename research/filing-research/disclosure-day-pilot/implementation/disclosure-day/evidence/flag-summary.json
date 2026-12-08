@@ -1,0 +1,193 @@
+{
+ "best_stage_counts": {
+  "PROD:company_reported_complete": 1,
+  "QUAL:company_reported_complete": 1,
+  "QUAL:independent_acceptance": 1,
+  "QUAL:unsupported": 2
+ },
+ "by_family": {
+  "PROD": 1,
+  "QUAL": 4
+ },
+ "flagged_accessions": 5,
+ "rows": [
+  {
+   "acceptance_datetime_et": "20261204161513",
+   "accession": "0000783325-26-000117",
+   "ciks": [
+    783325
+   ],
+   "families": {
+    "QUAL": {
+     "best_stage": "independent_acceptance",
+     "count": 2,
+     "doc_roles": [
+      "ex99"
+     ],
+     "first_locator": "0000783325-26-000117#seq=2;type=EX-99.1;file=a122026decemberupdatedfi.htm;chars=20864-21604",
+     "rule_ids": [
+      "Q01_qualification",
+      "Q09_customer_pilot"
+     ],
+     "stages": {
+      "independent_acceptance": 1,
+      "planned_only": 1
+     }
+    }
+   },
+   "header_names": [
+    "WEC ENERGY GROUP, INC."
+   ],
+   "hits": 2,
+   "identity_mismatches": [],
+   "index_name": "WEC ENERGY GROUP, INC.",
+   "items": [
+    "Regulation FD Disclosure",
+    "Financial Statements and Exhibits"
+   ],
+   "n": 7
+  },
+  {
+   "acceptance_datetime_et": "20261203202211",
+   "accession": "0001048695-26-000080",
+   "ciks": [
+    1048695
+   ],
+   "families": {
+    "QUAL": {
+     "best_stage": "company_reported_complete",
+     "count": 2,
+     "doc_roles": [
+      "ex99",
+      "primary_8k"
+     ],
+     "first_locator": "0001048695-26-000080#seq=1;type=8-K;file=ffiv-20261203.htm;chars=9917-12172",
+     "rule_ids": [
+      "Q01_qualification",
+      "Q02_acceptance"
+     ],
+     "stages": {
+      "company_reported_complete": 1,
+      "planned_only": 1
+     }
+    }
+   },
+   "header_names": [
+    "F5, INC."
+   ],
+   "hits": 2,
+   "identity_mismatches": [],
+   "index_name": "F5, INC.",
+   "items": [
+    "Entry into a Material Definitive Agreement",
+    "Regulation FD Disclosure",
+    "Financial Statements and Exhibits"
+   ],
+   "n": 21
+  },
+  {
+   "acceptance_datetime_et": "20261204080756",
+   "accession": "0001193125-26-487749",
+   "ciks": [
+    1921865
+   ],
+   "families": {
+    "PROD": {
+     "best_stage": "company_reported_complete",
+     "count": 2,
+     "doc_roles": [
+      "ex99"
+     ],
+     "first_locator": "0001193125-26-487749#seq=2;type=EX-99.1;file=aspi-ex99_1.htm;chars=3720-3963",
+     "rule_ids": [
+      "P02_scale",
+      "P10_commissioning"
+     ],
+     "stages": {
+      "company_reported_complete": 2
+     }
+    }
+   },
+   "header_names": [
+    "ASP Isotopes Inc."
+   ],
+   "hits": 2,
+   "identity_mismatches": [],
+   "index_name": "ASP Isotopes Inc.",
+   "items": [
+    "Regulation FD Disclosure",
+    "Financial Statements and Exhibits"
+   ],
+   "n": 66
+  },
+  {
+   "acceptance_datetime_et": "20261204090054",
+   "accession": "0001493152-26-055344",
+   "ciks": [
+    2088626
+   ],
+   "families": {
+    "QUAL": {
+     "best_stage": "unsupported",
+     "count": 1,
+     "doc_roles": [
+      "ex99"
+     ],
+     "first_locator": "0001493152-26-055344#seq=6;type=EX-99.1;file=ex99-1.htm;chars=2593-2776",
+     "rule_ids": [
+      "Q01_qualification"
+     ],
+     "stages": {
+      "unsupported": 1
+     }
+    }
+   },
+   "header_names": [
+    "Peace Acquisition Corp."
+   ],
+   "hits": 1,
+   "identity_mismatches": [],
+   "index_name": "Peace Acquisition Corp.",
+   "items": [
+    "Entry into a Material Definitive Agreement",
+    "Regulation FD Disclosure",
+    "Financial Statements and Exhibits"
+   ],
+   "n": 126
+  },
+  {
+   "acceptance_datetime_et": "20261204163353",
+   "accession": "0001868878-26-000043",
+   "ciks": [
+    1868878
+   ],
+   "families": {
+    "QUAL": {
+     "best_stage": "unsupported",
+     "count": 1,
+     "doc_roles": [
+      "ex99"
+     ],
+     "first_locator": "0001868878-26-000043#seq=2;type=EX-99.1;file=gdlcq4fy2026earningspres.htm;chars=21952-22190",
+     "rule_ids": [
+      "Q01_qualification"
+     ],
+     "stages": {
+      "unsupported": 1
+     }
+    }
+   },
+   "header_names": [
+    "GOLUB CAPITAL DIRECT LENDING CORP"
+   ],
+   "hits": 1,
+   "identity_mismatches": [],
+   "index_name": "GOLUB CAPITAL DIRECT LENDING CORP",
+   "items": [
+    "Results of Operations and Financial Condition",
+    "Financial Statements and Exhibits"
+   ],
+   "n": 185
+  }
+ ]
+}

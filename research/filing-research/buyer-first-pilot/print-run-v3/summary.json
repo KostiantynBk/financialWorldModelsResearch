@@ -1,0 +1,339 @@
+{
+  "at": "2026-12-07T13:30:18.588931+00:00",
+  "days_returned": 19,
+  "issues": [
+    {
+      "at": "2026-12-07T13:29:34.363568+00:00",
+      "bytes": 13745800,
+      "declared_bytes": 13745800,
+      "end": "2026-12-07T13:29:35.882038+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 40,
+        "pdf_sha256": "e9c35761b0112fc39b68d882c5d2a61156fb8586a00343de42ea967246286b58"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-03-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:38.363465+00:00",
+      "bytes": 15129037,
+      "declared_bytes": 15129037,
+      "end": "2026-12-07T13:29:39.083475+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 36,
+        "pdf_sha256": "e5a48ce331948f1e74d19b464ba1475f75165db56a0e415ecb92c1ef2867a3ad"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-04-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:40.794716+00:00",
+      "bytes": 13696013,
+      "declared_bytes": 13696013,
+      "end": "2026-12-07T13:29:41.446826+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 36,
+        "pdf_sha256": "2dcb3a18ed826990f647fed85320e85659087a5d9f9bac4eaa474eb6b8c63707"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-05-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:43.516323+00:00",
+      "bytes": 13985380,
+      "declared_bytes": 13985380,
+      "end": "2026-12-07T13:29:44.354923+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 40,
+        "pdf_sha256": "a98377dff926076bd833ffc988ebe33c86605b976b3bff0b1c506d79516b06f5"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-06-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:46.484064+00:00",
+      "bytes": 2311822,
+      "declared_bytes": 2311822,
+      "end": "2026-12-07T13:29:46.814118+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 20,
+        "pdf_sha256": "38713a1d2fb160384117f54a81d3fd738ae01c0c6bbacfc5d367690d6eaa1d40"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-07-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:48.444083+00:00",
+      "bytes": 2102360,
+      "declared_bytes": 2102360,
+      "end": "2026-12-07T13:29:48.908567+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 16,
+        "pdf_sha256": "642f22315708d0ac594b945620bf9b6e1a1e13fce39f325ec9d7a3f413963a24"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-10-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:50.510942+00:00",
+      "bytes": 4065796,
+      "declared_bytes": 4065796,
+      "end": "2026-12-07T13:29:50.888621+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 24,
+        "pdf_sha256": "a9512f802183ff20941db2be6a8bae60a7bac45ba29dc5ec5fe5c2d85b3538a5"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-11-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:52.664522+00:00",
+      "bytes": 5306058,
+      "declared_bytes": 5306058,
+      "end": "2026-12-07T13:29:53.084990+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 28,
+        "pdf_sha256": "861fbba838e43ee692ffb795fe8e316e02edc0f934dceb088f10b7ccfc34e1b9"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-12-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:54.910192+00:00",
+      "bytes": 4668518,
+      "declared_bytes": 4668518,
+      "end": "2026-12-07T13:29:56.878948+00:00",
+      "evidence": {
+        "agency_headers": [
+          {
+            "font": "CourierStd-Bold",
+            "font_size": 5.85,
+            "markers": [],
+            "page": 18
+          }
+        ],
+        "alternate_oti_headers": 1,
+        "alternate_oti_pages": [
+          18
+        ],
+        "awards": [],
+        "pages": 20,
+        "pdf_sha256": "084a7f8dcd53d64a2543ed11c5550dddabd967cb134f0e9cffec72514de17e94"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-13-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:29:58.523057+00:00",
+      "bytes": 3474108,
+      "declared_bytes": 3474108,
+      "end": "2026-12-07T13:29:58.902392+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 24,
+        "pdf_sha256": "7d9afdd2fc5d66e61ebcdf680df1c46097b7309389bb31056a4212734013f034"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-14-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:00.654173+00:00",
+      "bytes": 2963055,
+      "declared_bytes": 2963055,
+      "end": "2026-12-07T13:30:00.963652+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 20,
+        "pdf_sha256": "9f4ea68e19ec1e635e794ef63f308976a73ca15590ea7fff3a45557ad8dc59c8"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-17-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:02.725874+00:00",
+      "bytes": 3048999,
+      "declared_bytes": 3048999,
+      "end": "2026-12-07T13:30:03.026416+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 20,
+        "pdf_sha256": "3ec3fa44ee15d2fb5a6736465e2ed69a4297379e379e93ff08ce7bdda148ebb0"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-18-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:04.433670+00:00",
+      "bytes": 4506540,
+      "declared_bytes": 4506540,
+      "end": "2026-12-07T13:30:04.922209+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 24,
+        "pdf_sha256": "8ad73d04f5e71e5a6cfbd632051caece29e63d0cb4bd7470be422a72ac3618cd"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-20-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:06.564166+00:00",
+      "bytes": 4321827,
+      "declared_bytes": 4321827,
+      "end": "2026-12-07T13:30:06.942639+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 24,
+        "pdf_sha256": "4bf06fa34292e4bd828ea4c47d146273fc58f2869f85d4714cf0b5bc573cb308"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-21-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:08.770887+00:00",
+      "bytes": 2532888,
+      "declared_bytes": 2532888,
+      "end": "2026-12-07T13:30:09.238404+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 20,
+        "pdf_sha256": "450a1fa52c275210df99ed92809ddc62f55d53cc1cda2a2c16cec78768ee08a5"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-24-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:10.675023+00:00",
+      "bytes": 2857111,
+      "declared_bytes": 2857111,
+      "end": "2026-12-07T13:30:11.039312+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 32,
+        "pdf_sha256": "40b0c394412c7bee43972ee158443935e447d88e9f46c8cd0f5031c9e494b594"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-25-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:12.991101+00:00",
+      "bytes": 2717740,
+      "declared_bytes": 2717740,
+      "end": "2026-12-07T13:30:13.439072+00:00",
+      "evidence": {
+        "agency_headers": [
+          {
+            "font": "CourierStd-Bold",
+            "font_size": 5.85,
+            "markers": [],
+            "page": 21
+          }
+        ],
+        "alternate_oti_headers": 1,
+        "alternate_oti_pages": [
+          21
+        ],
+        "awards": [],
+        "pages": 24,
+        "pdf_sha256": "46902b19806f258d40d247977d5fc3a2979d3005b1bfc4ea45d53838e9cb7826"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-26-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:15.013961+00:00",
+      "bytes": 739443,
+      "declared_bytes": 739443,
+      "end": "2026-12-07T13:30:15.295010+00:00",
+      "evidence": {
+        "agency_headers": [],
+        "alternate_oti_headers": 0,
+        "alternate_oti_pages": [],
+        "awards": [],
+        "pages": 16,
+        "pdf_sha256": "fbaaf4fad15afd3d397b39a72b70ef1c2db2227bc8b78112a541cb79e14c5cd6"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-27-24.pdf",
+      "status": 200
+    },
+    {
+      "at": "2026-12-07T13:30:16.635032+00:00",
+      "bytes": 984181,
+      "declared_bytes": 984181,
+      "end": "2026-12-07T13:30:17.106895+00:00",
+      "evidence": {
+        "agency_headers": [
+          {
+            "font": "NewCenturySchlbkLTStd-Bd",
+            "font_size": 8.0,
+            "markers": [],
+            "page": 24
+          }
+        ],
+        "alternate_oti_headers": 1,
+        "alternate_oti_pages": [
+          24
+        ],
+        "awards": [],
+        "pages": 28,
+        "pdf_sha256": "129d36a114aa721326593c4195a0b01037067a09e4964ba44888d4c06ec320f1"
+      },
+      "path": "/assets/dcas/downloads/pdf/cityrecord/2024/cityrecord-06-28-24.pdf",
+      "status": 200
+    }
+  ],
+  "scope": "June 2024 OTI, dated edition notices",
+  "stop": null
+}

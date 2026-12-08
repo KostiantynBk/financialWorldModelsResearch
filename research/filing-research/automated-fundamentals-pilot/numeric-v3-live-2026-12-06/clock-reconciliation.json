@@ -1,0 +1,142 @@
+{
+  "all_retained_acceptance_dates_within_window_if_utc": null,
+  "all_six_plus_4h_same_filed_date": false,
+  "assumption_test": "Treat offset-less SUB accepted stamp as UTC for this quarter only (EDT = UTC-4); compare to original SEC header at second precision. Not an original publication timestamp.",
+  "complete_numeric_original_positions": [
+    6,
+    26
+  ],
+  "day_level_cutoff_changes_if_utc": [],
+  "non_sampled_issuer_membership_not_recomputed": true,
+  "original_checks": [
+    {
+      "accession": "0001666700-24-000013",
+      "company": "DUPONT DE NEMOURS, INC.",
+      "difference_seconds_archive_minus_original": 14,
+      "numeric_status": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "bulk_unresolved",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_eastern": "2024-05-01 11:41:46",
+      "original_filed_date_match": true,
+      "period_match": true,
+      "position": 1,
+      "source_accepted_raw": "2024-05-01 11:42:00.0",
+      "unresolved_despite_original_target_candidates": {
+        "gross_profit": {
+          "current": 0,
+          "prior": 0
+        },
+        "operating_cash_flow": {
+          "current": 0,
+          "prior": 0
+        }
+      }
+    },
+    {
+      "accession": "0001708035-24-000083",
+      "company": "ECOVYST INC.",
+      "difference_seconds_archive_minus_original": 6,
+      "numeric_status": {
+        "gross_profit": "values_and_dates_match",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_eastern": "2024-05-03 16:08:54",
+      "original_filed_date_match": true,
+      "period_match": true,
+      "position": 6,
+      "source_accepted_raw": "2024-05-03 16:09:00.0",
+      "unresolved_despite_original_target_candidates": {}
+    },
+    {
+      "accession": "0000950170-24-054709",
+      "company": "DANIMER SCIENTIFIC, INC.",
+      "difference_seconds_archive_minus_original": 7,
+      "numeric_status": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_eastern": "2024-05-07 17:00:53",
+      "original_filed_date_match": true,
+      "period_match": true,
+      "position": 11,
+      "source_accepted_raw": "2024-05-07 17:01:00.0",
+      "unresolved_despite_original_target_candidates": {
+        "gross_profit": {
+          "current": 0,
+          "prior": 0
+        }
+      }
+    },
+    {
+      "accession": "0001213900-24-043781",
+      "company": "GLOBAL PARTNER ACQUISITION CORP II",
+      "difference_seconds_archive_minus_original": 29,
+      "numeric_status": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "bulk_unresolved"
+      },
+      "original_accepted_eastern": "2024-05-15 17:11:31",
+      "original_filed_date_match": true,
+      "period_match": true,
+      "position": 16,
+      "source_accepted_raw": "2024-05-15 17:12:00.0",
+      "unresolved_despite_original_target_candidates": {
+        "gross_profit": {
+          "current": 0,
+          "prior": 0
+        },
+        "sales": {
+          "current": 0,
+          "prior": 0
+        }
+      }
+    },
+    {
+      "accession": "0001558370-24-007618",
+      "company": "VALHI INC /DE/",
+      "difference_seconds_archive_minus_original": 12,
+      "numeric_status": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_eastern": "2024-05-09 16:15:48",
+      "original_filed_date_match": true,
+      "period_match": true,
+      "position": 21,
+      "source_accepted_raw": "2024-05-09 16:16:00.0",
+      "unresolved_despite_original_target_candidates": {
+        "gross_profit": {
+          "current": 1,
+          "prior": 1
+        }
+      }
+    },
+    {
+      "accession": "0001558370-24-007346",
+      "company": "KRONOS WORLDWIDE INC",
+      "difference_seconds_archive_minus_original": 10,
+      "numeric_status": {
+        "gross_profit": "values_and_dates_match",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_eastern": "2024-05-08 16:15:50",
+      "original_filed_date_match": true,
+      "period_match": true,
+      "position": 26,
+      "source_accepted_raw": "2024-05-08 16:16:00.0",
+      "unresolved_despite_original_target_candidates": {}
+    }
+  ],
+  "retained_rows_under_date_assumption_tested": 0,
+  "verified_orig_metric_counts": {
+    "bulk_unresolved": 6,
+    "values_and_dates_match": 12
+  }
+}

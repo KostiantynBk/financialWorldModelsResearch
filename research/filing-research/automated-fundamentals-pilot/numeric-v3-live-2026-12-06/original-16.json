@@ -1,0 +1,53 @@
+{
+  "accession": "0001213900-24-043781",
+  "all_pairs_and_dates_match": false,
+  "archive_clock_matches": false,
+  "archive_period_matches": true,
+  "listing": {
+    "as_filed_company_name": "GLOBAL PARTNER ACQUISITION CORP II",
+    "common_equity_cover_rows": [
+      {
+        "security12btitle": "Class A ordinary shares",
+        "securityexchangename": "Nasdaq",
+        "tradingsymbol": "GPAC"
+      }
+    ],
+    "status": "cover_common_major_us"
+  },
+  "metrics": {
+    "gross_profit": {
+      "original_target_candidate_counts": {
+        "current": 0,
+        "prior": 0
+      },
+      "status": "bulk_unresolved"
+    },
+    "operating_cash_flow": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "-481000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "-567000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "sales": {
+      "original_target_candidate_counts": {
+        "current": 0,
+        "prior": 0
+      },
+      "status": "bulk_unresolved"
+    }
+  },
+  "original_accepted_et_second": "2024-05-15 17:11:31",
+  "original_filed_et": "2024-05-15",
+  "original_report_period": "2024-03-31",
+  "path": "/Archives/edgar/data/1831979/000121390024043781/0001213900-24-043781.txt",
+  "position": 16,
+  "status": "original_checked"
+}

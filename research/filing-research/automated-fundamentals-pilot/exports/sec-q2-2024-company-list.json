@@ -1,0 +1,312 @@
+{
+  "title": "Q2 2024 SEC filings \u2014 30 automatically selected companies",
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Sample order",
+      "type": "number"
+    },
+    {
+      "key": "company",
+      "label": "Company (as filed)",
+      "type": "text"
+    },
+    {
+      "key": "sic",
+      "label": "SIC",
+      "type": "text"
+    },
+    {
+      "key": "filed_et",
+      "label": "Filed",
+      "type": "date"
+    },
+    {
+      "key": "report_period",
+      "label": "Report period",
+      "type": "date"
+    },
+    {
+      "key": "cik",
+      "label": "SEC CIK",
+      "type": "text"
+    },
+    {
+      "key": "accession",
+      "label": "10-Q accession",
+      "type": "text"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "company": "DUPONT DE NEMOURS, INC.",
+      "sic": "2821",
+      "filed_et": "2024-05-01",
+      "report_period": "2024-03-31",
+      "cik": "0001666700",
+      "accession": "0001666700-24-000013"
+    },
+    {
+      "rank": 2,
+      "company": "HEXCEL CORP /DE/",
+      "sic": "2821",
+      "filed_et": "2024-04-22",
+      "report_period": "2024-03-31",
+      "cik": "0000717605",
+      "accession": "0000950170-24-046457"
+    },
+    {
+      "rank": 3,
+      "company": "ADVANSIX INC.",
+      "sic": "2821",
+      "filed_et": "2024-05-03",
+      "report_period": "2024-03-31",
+      "cik": "0001673985",
+      "accession": "0001673985-24-000067"
+    },
+    {
+      "rank": 4,
+      "company": "AIR PRODUCTS & CHEMICALS, INC.",
+      "sic": "2810",
+      "filed_et": "2024-04-30",
+      "report_period": "2024-03-31",
+      "cik": "0000002969",
+      "accession": "0000002969-24-000026"
+    },
+    {
+      "rank": 5,
+      "company": "GLOBAL GAS CORP",
+      "sic": "2810",
+      "filed_et": "2024-05-14",
+      "report_period": "2024-03-31",
+      "cik": "0001817232",
+      "accession": "0001213900-24-042535"
+    },
+    {
+      "rank": 6,
+      "company": "ECOVYST INC.",
+      "sic": "2800",
+      "filed_et": "2024-05-03",
+      "report_period": "2024-03-31",
+      "cik": "0001708035",
+      "accession": "0001708035-24-000083"
+    },
+    {
+      "rank": 7,
+      "company": "BALCHEM CORP",
+      "sic": "2800",
+      "filed_et": "2024-05-03",
+      "report_period": "2024-03-31",
+      "cik": "0000009326",
+      "accession": "0001628280-24-020268"
+    },
+    {
+      "rank": 8,
+      "company": "BIOLARGO, INC.",
+      "sic": "2800",
+      "filed_et": "2024-05-14",
+      "report_period": "2024-03-31",
+      "cik": "0000880242",
+      "accession": "0001437749-24-016682"
+    },
+    {
+      "rank": 9,
+      "company": "NL INDUSTRIES INC",
+      "sic": "2810",
+      "filed_et": "2024-05-08",
+      "report_period": "2024-03-31",
+      "cik": "0000072162",
+      "accession": "0001558370-24-007351"
+    },
+    {
+      "rank": 10,
+      "company": "HONG YUAN HOLDING GROUP",
+      "sic": "2821",
+      "filed_et": "2024-05-28",
+      "report_period": "2024-03-31",
+      "cik": "0001324759",
+      "accession": "0001493152-24-021436"
+    },
+    {
+      "rank": 11,
+      "company": "DANIMER SCIENTIFIC, INC.",
+      "sic": "2821",
+      "filed_et": "2024-05-07",
+      "report_period": "2024-03-31",
+      "cik": "0001779020",
+      "accession": "0000950170-24-054709"
+    },
+    {
+      "rank": 12,
+      "company": "AVIENT CORP",
+      "sic": "2821",
+      "filed_et": "2024-05-07",
+      "report_period": "2024-03-31",
+      "cik": "0001122976",
+      "accession": "0001122976-24-000033"
+    },
+    {
+      "rank": 13,
+      "company": "PURECYCLE TECHNOLOGIES, INC.",
+      "sic": "2821",
+      "filed_et": "2024-05-08",
+      "report_period": "2024-03-31",
+      "cik": "0001830033",
+      "accession": "0000950170-24-055747"
+    },
+    {
+      "rank": 14,
+      "company": "OLIN CORP",
+      "sic": "2800",
+      "filed_et": "2024-04-26",
+      "report_period": "2024-03-31",
+      "cik": "0000074303",
+      "accession": "0000074303-24-000105"
+    },
+    {
+      "rank": 15,
+      "company": "LUXFER HOLDINGS PLC",
+      "sic": "2810",
+      "filed_et": "2024-04-30",
+      "report_period": "2024-03-31",
+      "cik": "0001096056",
+      "accession": "0001096056-24-000027"
+    },
+    {
+      "rank": 16,
+      "company": "GLOBAL PARTNER ACQUISITION CORP II",
+      "sic": "2800",
+      "filed_et": "2024-05-15",
+      "report_period": "2024-03-31",
+      "cik": "0001831979",
+      "accession": "0001213900-24-043781"
+    },
+    {
+      "rank": 17,
+      "company": "DOW INC.",
+      "sic": "2821",
+      "filed_et": "2024-04-26",
+      "report_period": "2024-03-31",
+      "cik": "0001751788",
+      "accession": "0001751788-24-000129"
+    },
+    {
+      "rank": 18,
+      "company": "INGEVITY CORP",
+      "sic": "2800",
+      "filed_et": "2024-05-02",
+      "report_period": "2024-03-31",
+      "cik": "0001653477",
+      "accession": "0001653477-24-000058"
+    },
+    {
+      "rank": 19,
+      "company": "TRONOX HOLDINGS PLC",
+      "sic": "2810",
+      "filed_et": "2024-05-02",
+      "report_period": "2024-03-31",
+      "cik": "0001530804",
+      "accession": "0001530804-24-000025"
+    },
+    {
+      "rank": 20,
+      "company": "INNOSPEC INC.",
+      "sic": "2800",
+      "filed_et": "2024-05-10",
+      "report_period": "2024-03-31",
+      "cik": "0001054905",
+      "accession": "0000950170-24-057487"
+    },
+    {
+      "rank": 21,
+      "company": "VALHI INC /DE/",
+      "sic": "2810",
+      "filed_et": "2024-05-09",
+      "report_period": "2024-03-31",
+      "cik": "0000059255",
+      "accession": "0001558370-24-007618"
+    },
+    {
+      "rank": 22,
+      "company": "ARCADIUM LITHIUM PLC",
+      "sic": "2810",
+      "filed_et": "2024-05-10",
+      "report_period": "2024-03-31",
+      "cik": "0001977303",
+      "accession": "0001977303-24-000026"
+    },
+    {
+      "rank": 23,
+      "company": "EASTMAN CHEMICAL CO",
+      "sic": "2821",
+      "filed_et": "2024-04-26",
+      "report_period": "2024-03-31",
+      "cik": "0000915389",
+      "accession": "0000915389-24-000133"
+    },
+    {
+      "rank": 24,
+      "company": "HUNTSMAN CORP",
+      "sic": "2800",
+      "filed_et": "2024-05-03",
+      "report_period": "2024-03-31",
+      "cik": "0001307954",
+      "accession": "0001437749-24-014574"
+    },
+    {
+      "rank": 25,
+      "company": "TRINSEO PLC",
+      "sic": "2821",
+      "filed_et": "2024-05-09",
+      "report_period": "2024-03-31",
+      "cik": "0001519061",
+      "accession": "0001558370-24-007569"
+    },
+    {
+      "rank": 26,
+      "company": "KRONOS WORLDWIDE INC",
+      "sic": "2810",
+      "filed_et": "2024-05-08",
+      "report_period": "2024-03-31",
+      "cik": "0001257640",
+      "accession": "0001558370-24-007346"
+    },
+    {
+      "rank": 27,
+      "company": "CHEMOURS CO",
+      "sic": "2800",
+      "filed_et": "2024-04-30",
+      "report_period": "2024-03-31",
+      "cik": "0001627223",
+      "accession": "0000950170-24-050551"
+    },
+    {
+      "rank": 28,
+      "company": "TLGY ACQUISITION CORP",
+      "sic": "2821",
+      "filed_et": "2024-05-17",
+      "report_period": "2024-03-31",
+      "cik": "0001879814",
+      "accession": "0001104659-24-063043"
+    },
+    {
+      "rank": 29,
+      "company": "SEALED AIR CORP/DE",
+      "sic": "2820",
+      "filed_et": "2024-05-02",
+      "report_period": "2024-03-31",
+      "cik": "0001012100",
+      "accession": "0001628280-24-020037"
+    },
+    {
+      "rank": 30,
+      "company": "PERIMETER SOLUTIONS, SA",
+      "sic": "2800",
+      "filed_et": "2024-05-09",
+      "report_period": "2024-03-31",
+      "cik": "0001880319",
+      "accession": "0001880319-24-000045"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Historical extension — checkpoint, not a result
+
+The [protocol](PROTOCOL-EXT.md) adds 2001–2017 and 2023–2024 and would reuse the 2018–2022 pilot. The only extension seal is the [pre-search seal](out/SEAL-pre-search.json). Search found 2,775 unique hits (2,402 HTM, 353 TXT, 20 PDF), with no search failures. The fetch index covers all hits with statuses, not necessarily retrieved bodies. The captured prefilter pass kept 1,803 documents and 2,118 matches, with 344 legacy text paths marked deferred. It is not a complete pass over the legacy documents.
+
+Five groups totaling 325 matches were queued from an earlier partial prefilter pass. Readers wrote 94 records (17, 21, 21, 20 and 15 by batch). These rows are **partial and unverified**; do not treat them as accepted cases. [Batch keys](out/batch-index.json) preserve what was queued. No timing pass, combined issuer register, cohort seal, follow-up outcomes or extension audit was completed. No prices or return analysis was performed for this extension.
+
+If a later run is authorized, recover the original local batches and source windows, reconcile and validate queued keys, and handle deferred legacy filings with a properly declared SEC client. A previous run's contact authorization does not authorize reuse. Before rereading candidates in parallel, make the prefilter output atomic. The combined register and issuer-level development/evaluation split still need implementation. Worktree archives intentionally do not contain the raw windows required by the original validators.

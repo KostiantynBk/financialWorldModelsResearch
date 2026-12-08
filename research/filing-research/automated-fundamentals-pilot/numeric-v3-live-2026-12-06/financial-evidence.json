@@ -1,0 +1,5227 @@
+{
+  "coverage": {
+    "eligible_ciks_outside_sample": 9,
+    "eligible_distinct_ciks": 39,
+    "eligible_original_sub_rows": 39,
+    "metric_status_counts": {
+      "gross_margin": {
+        "missing_pnl_pair": 13,
+        "usable": 17
+      },
+      "gross_profit": {
+        "missing_both": 12,
+        "usable": 18
+      },
+      "operating_cash_flow_ytd": {
+        "missing_both": 2,
+        "missing_prior": 1,
+        "usable": 27
+      },
+      "sales": {
+        "missing_both": 8,
+        "usable": 22
+      }
+    },
+    "num": {
+      "current_blank_value": 2,
+      "non_target_tag": 9723,
+      "not_consolidated_context": 662,
+      "not_sampled": 3415643,
+      "prior_blank_value": 2,
+      "rows": 3426170,
+      "unique_eligible_facts": 135,
+      "wrong_duration": 3
+    },
+    "original_audit_positions": [
+      {
+        "accession": "0001666700-24-000013",
+        "position": 1
+      },
+      {
+        "accession": "0001708035-24-000083",
+        "position": 6
+      },
+      {
+        "accession": "0000950170-24-054709",
+        "position": 11
+      },
+      {
+        "accession": "0001213900-24-043781",
+        "position": 16
+      },
+      {
+        "accession": "0001558370-24-007618",
+        "position": 21
+      },
+      {
+        "accession": "0001558370-24-007346",
+        "position": 26
+      }
+    ],
+    "sample_over_source_sub_rows": {
+      "denominator": 7675,
+      "numerator": 30
+    },
+    "sampled_rows": 30,
+    "sub_exclusions": {
+      "missing_or_invalid_sic": 168,
+      "not_original_10q": 12,
+      "outside_sic": 7456
+    },
+    "sub_identifiable_ciks": 6250,
+    "sub_rows": 7675,
+    "usable_all_over_sample": {
+      "denominator": 30,
+      "numerator": 17
+    },
+    "usable_all_over_source_eligible_ciks": {
+      "denominator": 39,
+      "numerator": 17
+    },
+    "usable_all_rows": 17
+  },
+  "provenance": {
+    "archive_bytes": 119119954,
+    "archive_identity": "not_authenticated_by_extractor",
+    "archive_sha256": "698796e9f0946501d3dc74e7696a6c8c71cf32b66026e053722a784236b37761",
+    "expected_archive": "2024q2.zip",
+    "listing_evidence": "not_checked",
+    "num_quoting": {
+      "grammar": "single physical line; TAB separator; a field is quoted only if its first character is a double quote; inside, a doubled quote is one literal quote and TAB is literal; the closing quote must be followed by TAB or end of line; quotes elsewhere are literal; quoted fields allowed only in segments/coreg/footnote; header and SUB unquoted as in v2",
+      "quoted_coreg": 0,
+      "quoted_empty_fields": 0,
+      "quoted_fields_with_literal_quote": 310,
+      "quoted_fields_with_tab": 18,
+      "quoted_footnote": 302,
+      "quoted_segments": 26,
+      "rows_with_quoted_fields": 328
+    },
+    "opened_members": [
+      "sub.txt",
+      "num.txt"
+    ],
+    "original_filings": "not_checked",
+    "sample_seed": "fundamentals-audit-v1",
+    "source_columns": {
+      "num.txt": [
+        "adsh",
+        "tag",
+        "version",
+        "ddate",
+        "qtrs",
+        "uom",
+        "segments",
+        "coreg",
+        "value"
+      ],
+      "sub.txt": [
+        "adsh",
+        "cik",
+        "sic",
+        "form",
+        "period",
+        "fp",
+        "filed",
+        "accepted"
+      ]
+    },
+    "spec_version": "filings-offline-v3",
+    "timezone_assumption": "America/New_York"
+  },
+  "rows": [
+    {
+      "accepted_et": "2024-05-01 11:42:00.0",
+      "accession": "0001666700-24-000013",
+      "cik": "0001666700",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-01",
+      "filed_et": "2024-05-01",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1666700/000166670024000013/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 171834,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "2931000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3272362,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "3018000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 171834,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "2931000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3272362,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "3018000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 32
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 1,
+      "sample_sha256": "0bc63969ec7868df0384e8ed0de0dc272cc5903e473fa4de35257c9e60a1289f",
+      "sic": "2821",
+      "sub_line": 6800,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-04-22 16:31:00.0",
+      "accession": "0000950170-24-046457",
+      "cik": "0000717605",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-04-22",
+      "filed_et": "2024-04-22",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/717605/000095017024046457/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-2.873905",
+          "current_percent": "25.026466",
+          "prior_percent": "27.900371",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 754403,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "118200000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2836699,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "127700000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 754403,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "118200000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2836699,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "127700000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2108195,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "472300000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1305395,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "457700000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2108195,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "472300000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1305395,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "457700000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 22
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 2,
+      "sample_sha256": "0fe94ef4570cc1b80437b22bbbe78c066ad66f058367357cb3c0d86a6a37fbf5",
+      "sic": "2821",
+      "sub_line": 844,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 549532,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-7000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 360726,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-23400000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 549532,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-7000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 360726,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-23400000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-03 16:10:00.0",
+      "accession": "0001673985-24-000067",
+      "cik": "0001673985",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-03",
+      "filed_et": "2024-05-03",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1673985/000167398524000067/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 3,
+      "sample_sha256": "0ff74d8578f7b83ccbb770b292eb9d22734e5be14adf46a4a0f88bd412a9e9af",
+      "sic": "2821",
+      "sub_line": 6810,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1172927,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-36202000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 89869,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "1575000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1172927,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-36202000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 89869,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "1575000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-04-30 10:57:00.0",
+      "accession": "0000002969-24-000026",
+      "cik": "0000002969",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-04-30",
+      "filed_et": "2024-04-30",
+      "fiscal_period": "Q2",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/2969/000000296924000026/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2351646,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "2930200000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3408158,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "3200100000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2351646,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "2930200000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3408158,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "3200100000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 104,
+            "wrong_duration": 2
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 4,
+      "sample_sha256": "11f0ec49fbdfabae9a09e31609fc3123b2bcfce93a054facc9c198b3368ac28a",
+      "sic": "2810",
+      "sub_line": 4,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1627772,
+                "occurrences": 1,
+                "qtrs": 2,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "1428300000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3417294,
+                "occurrences": 1,
+                "qtrs": 2,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "1358000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1627772,
+            "occurrences": 1,
+            "qtrs": 2,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "1428300000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3417294,
+            "occurrences": 1,
+            "qtrs": 2,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "1358000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-13 21:31:00.0",
+      "accession": "0001213900-24-042535",
+      "cik": "0001817232",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-14",
+      "filed_et": "2024-05-14",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1817232/000121390024042535/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 5,
+      "sample_sha256": "1203e855a1246a162cefbd9464a7557986c3790e9e759f560472a3c47986221d",
+      "sic": "2810",
+      "sub_line": 3096,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2996898,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-1029372",
+                "version": "us-gaap/2024"
+              }
+            ],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {
+            "wrong_duration": 1
+          },
+          "status": "missing_prior"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-03 16:09:00.0",
+      "accession": "0001708035-24-000083",
+      "cik": "0001708035",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-03",
+      "filed_et": "2024-05-03",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1708035/000170803524000083/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "1.748161",
+          "current_percent": "24.432374",
+          "prior_percent": "22.684212",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2990007,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "39223000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2580085,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "36493000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2990007,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "39223000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2580085,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "36493000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 2
+          },
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1021104,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "160537000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2823984,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "160874000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1021104,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "160537000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2823984,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "160874000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 30
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 6,
+      "sample_sha256": "15af1fc585d36f5b51343fbefe6400fc9d47e3228e7a2dde870a199bfe7959a2",
+      "sic": "2800",
+      "sub_line": 7017,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 301808,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "36503000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2589321,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "4114000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 301808,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "36503000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2589321,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "4114000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-03 16:03:00.0",
+      "accession": "0001628280-24-020268",
+      "cik": "0000009326",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-03",
+      "filed_et": "2024-05-03",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/9326/000162828024020268/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "2.546938",
+          "current_percent": "34.012493",
+          "prior_percent": "31.465554",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2208521,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "81514000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3159060,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "73170000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2208521,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "81514000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3159060,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "73170000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1318966,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "239659000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 247123,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "232540000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1318966,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "239659000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 247123,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "232540000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 16
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 7,
+      "sample_sha256": "30bb91018e6c77b106b5b36141c4db05ce221203532078c867e9892c2ee8c3e6",
+      "sic": "2800",
+      "sub_line": 6338,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2956309,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "33388000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3228430,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "34838000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2956309,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "33388000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3228430,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "34838000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-14 16:52:00.0",
+      "accession": "0001437749-24-016682",
+      "cik": "0000880242",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-14",
+      "filed_et": "2024-05-14",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/880242/000143774924016682/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 576071,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "2246000",
+                "version": "us-gaap/2024"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 311628,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "1810000",
+                "version": "us-gaap/2024"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 576071,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "2246000",
+            "version": "us-gaap/2024"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 311628,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "1810000",
+            "version": "us-gaap/2024"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 8,
+      "sample_sha256": "323dbf5d9eb174205cdd16ed47bfadc34969b5190b5175dc91e83a1fe0d7e3f5",
+      "sic": "2800",
+      "sub_line": 4230,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2351298,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "481000",
+                "version": "us-gaap/2024"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 764449,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-43000",
+                "version": "us-gaap/2024"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2351298,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "481000",
+            "version": "us-gaap/2024"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 764449,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-43000",
+            "version": "us-gaap/2024"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-08 16:21:00.0",
+      "accession": "0001558370-24-007351",
+      "cik": "0000072162",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-08",
+      "filed_et": "2024-05-08",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/72162/000155837024007351/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-5.412765",
+          "current_percent": "25.458903",
+          "prior_percent": "30.871668",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1550177,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "9667000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 926988,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "12704000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1550177,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "9667000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 926988,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "12704000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2572161,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "37971000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 744118,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "41151000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2572161,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "37971000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 744118,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "41151000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 6
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 9,
+      "sample_sha256": "37a3ea8f55914de5c651a33f8adf2933365359011115d19021674a3ee152141d",
+      "sic": "2810",
+      "sub_line": 5755,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2655307,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "6744000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2938758,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "7278000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2655307,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "6744000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2938758,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "7278000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-28 06:11:00.0",
+      "accession": "0001493152-24-021436",
+      "cik": "0001324759",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-28",
+      "filed_et": "2024-05-28",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1324759/000149315224021436/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 10,
+      "sample_sha256": "3d5cccb1b12827f3374b1fd69a9b55e9f9e12d919a454b018eee13458bc4d188",
+      "sic": "2821",
+      "sub_line": 5247,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {
+            "current_blank_value": 1,
+            "prior_blank_value": 1
+          },
+          "status": "missing_both"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-07 17:01:00.0",
+      "accession": "0000950170-24-054709",
+      "cik": "0001779020",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-07",
+      "filed_et": "2024-05-07",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1779020/000095017024054709/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1700492,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "10224000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 288196,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "11926000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1700492,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "10224000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 288196,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "11926000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 14
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 11,
+      "sample_sha256": "40339f3d6cf07c17c70a4db6bfd4662cf03dc030812a4f87803aa8a87ac2123c",
+      "sic": "2821",
+      "sub_line": 1153,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 190029,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-12991000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2125181,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-5865000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 190029,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-12991000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2125181,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-5865000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-07 13:01:00.0",
+      "accession": "0001122976-24-000033",
+      "cik": "0001122976",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-07",
+      "filed_et": "2024-05-07",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1122976/000112297624000033/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "4.280983",
+          "current_percent": "33.558504",
+          "prior_percent": "29.277522",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1611969,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "278200000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3195585,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "247600000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1611969,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "278200000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3195585,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "247600000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 242434,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "829000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 499358,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "845700000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 242434,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "829000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 499358,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "845700000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 8
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 12,
+      "sample_sha256": "444ffa056b6eea732a9e369a794ac067ae94fb72fd3ae5491ddef11352d31616",
+      "sic": "2821",
+      "sub_line": 2223,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1753996,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-42800000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2993750,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-22200000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1753996,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-42800000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2993750,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-22200000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-08 16:26:00.0",
+      "accession": "0000950170-24-055747",
+      "cik": "0001830033",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-08",
+      "filed_et": "2024-05-08",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1830033/000095017024055747/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 13,
+      "sample_sha256": "547e628d9ef8a13468286c50d802164549e4f2150115c898b292e68f82643e31",
+      "sic": "2821",
+      "sub_line": 1251,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1220772,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-39178000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 625051,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-14755000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1220772,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-39178000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 625051,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-14755000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-04-26 13:00:00.0",
+      "accession": "0000074303-24-000105",
+      "cik": "0000074303",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-04-26",
+      "filed_et": "2024-04-26",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/74303/000007430324000105/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1893153,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "1635300000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1780949,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "1844300000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1893153,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "1635300000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1780949,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "1844300000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 44
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 14,
+      "sample_sha256": "5f94394a1c11892a89be4d7f20ffe54ba1338b4a9aefbfb7cdf5f0add4dc7038",
+      "sic": "2800",
+      "sub_line": 190,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2145260,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "81000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2890486,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "37500000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2145260,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "81000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2890486,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "37500000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-04-30 16:32:00.0",
+      "accession": "0001096056-24-000027",
+      "cik": "0001096056",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-04-30",
+      "filed_et": "2024-04-30",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1096056/000109605624000027/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-0.247565",
+          "current_percent": "20.581655",
+          "prior_percent": "20.829220",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1370352,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "18400000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2845212,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "21100000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1370352,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "18400000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2845212,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "21100000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2095241,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "89400000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2277442,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "101300000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2095241,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "89400000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2277442,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "101300000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 54
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 15,
+      "sample_sha256": "659750d12e95d2a83c5dbdf48a038e1f23fb6880a5bf15a8fd6d5a61d22f4f8a",
+      "sic": "2810",
+      "sub_line": 1989,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2142753,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "3700000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 489029,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-14400000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2142753,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "3700000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 489029,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-14400000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-15 17:12:00.0",
+      "accession": "0001213900-24-043781",
+      "cik": "0001831979",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-15",
+      "filed_et": "2024-05-15",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1831979/000121390024043781/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {
+            "current_blank_value": 1,
+            "prior_blank_value": 1
+          },
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 16,
+      "sample_sha256": "6949b4692d194698b914a3c5ba4e2b6679f95e77bc7c10b17291f9e73b9930df",
+      "sic": "2800",
+      "sub_line": 3229,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 466893,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-481000",
+                "version": "us-gaap/2024"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 187462,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-567000",
+                "version": "us-gaap/2024"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 466893,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-481000",
+            "version": "us-gaap/2024"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 187462,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-567000",
+            "version": "us-gaap/2024"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-04-26 08:01:00.0",
+      "accession": "0001751788-24-000129",
+      "cik": "0001751788",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-04-26",
+      "filed_et": "2024-04-26",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1751788/000175178824000129/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 17,
+      "sample_sha256": "6a354806af2fe09671b0fb1b595e2ca207c0600bc9bad5bb07e4019dd56428d3",
+      "sic": "2821",
+      "sub_line": 7124,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2590284,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "464000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2673940,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "535000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2590284,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "464000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2673940,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "535000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 2
+          },
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-02 16:17:00.0",
+      "accession": "0001653477-24-000058",
+      "cik": "0001653477",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-02",
+      "filed_et": "2024-05-02",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1653477/000165347724000058/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-3.899560",
+          "current_percent": "29.314907",
+          "prior_percent": "33.214468",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1189292,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "99700000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 340582,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "130400000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1189292,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "99700000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 340582,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "130400000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2589389,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "340100000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3188270,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "392600000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2589389,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "340100000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3188270,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "392600000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 24
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 18,
+      "sample_sha256": "725bbded155680ee918ff5e38170f203e7ee75a761c438bb5a5acfb4c65d9c1a",
+      "sic": "2800",
+      "sub_line": 6682,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 398058,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-12100000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3273947,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "5300000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 398058,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-12100000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3273947,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "5300000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-02 09:16:00.0",
+      "accession": "0001530804-24-000025",
+      "cik": "0001530804",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-02",
+      "filed_et": "2024-05-02",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1530804/000153080424000025/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-3.281435",
+          "current_percent": "15.503876",
+          "prior_percent": "18.785311",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2594282,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "120000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 790200,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "133000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2594282,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "120000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 790200,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "133000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1355566,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "774000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2706403,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "708000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1355566,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "774000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2706403,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "708000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 16
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 19,
+      "sample_sha256": "7348a160c2a19e92c46fb467014a4a2f938778072d6786e62d46f3f3512ce15f",
+      "sic": "2810",
+      "sub_line": 5479,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1025338,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-29000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1138099,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-79000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1025338,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-29000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1138099,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-79000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-10 09:25:00.0",
+      "accession": "0000950170-24-057487",
+      "cik": "0001054905",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-10",
+      "filed_et": "2024-05-10",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1054905/000095017024057487/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "2.124409",
+          "current_percent": "31.127549",
+          "prior_percent": "29.003140",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2800577,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "155700000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2698624,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "147800000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2800577,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "155700000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2698624,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "147800000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1955576,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "500200000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1999702,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "509600000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1955576,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "500200000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1999702,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "509600000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 16
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 20,
+      "sample_sha256": "75f3582e6afe34bee82352c93c9bfb9199487ee2968a085d644ca75a1af74735",
+      "sic": "2800",
+      "sub_line": 1425,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1804381,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "80600000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1329895,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "21800000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1804381,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "80600000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1329895,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "21800000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-09 16:16:00.0",
+      "accession": "0001558370-24-007618",
+      "cik": "0000059255",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-09",
+      "filed_et": "2024-05-09",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/59255/000155837024007618/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1747450,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "530600000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1892254,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "492700000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1747450,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "530600000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1892254,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "492700000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 32
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 21,
+      "sample_sha256": "7decef8e9cbcff5f68709d4c5e53c398539b930d6acf64e01b882729efb1c185",
+      "sic": "2810",
+      "sub_line": 5796,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 760449,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-48800000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 852978,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-126800000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 760449,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-48800000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 852978,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-126800000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-10 17:10:00.0",
+      "accession": "0001977303-24-000026",
+      "cik": "0001977303",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-10",
+      "filed_et": "2024-05-10",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1977303/000197730324000026/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-10.199927",
+          "current_percent": "55.283308",
+          "prior_percent": "65.483235",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1244069,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "144400000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3306383,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "166000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1244069,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "144400000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3306383,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "166000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 3122705,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "261200000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1566673,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "253500000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 3122705,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "261200000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1566673,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "253500000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 23
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 22,
+      "sample_sha256": "8553511b847b3a057917ea69ee4ff7aebe9088121195968e6f89a8f03cc7f49c",
+      "sic": "2810",
+      "sub_line": 7639,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 916100,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-52800000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 548355,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "102900000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 916100,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-52800000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 548355,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "102900000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-04-26 12:11:00.0",
+      "accession": "0000915389-24-000133",
+      "cik": "0000915389",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-04-26",
+      "filed_et": "2024-04-26",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/915389/000091538924000133/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "1.098296",
+          "current_percent": "23.030303",
+          "prior_percent": "21.932007",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 3193430,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "532000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 683023,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "529000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 3193430,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "532000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 683023,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "529000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2594784,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "2310000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2428252,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "2412000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2594784,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "2310000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2428252,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "2412000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 12
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 23,
+      "sample_sha256": "8b59ee239d48469312bc32a1bed1239b1f3a5d5ac18b809ddce07cde9b37da1b",
+      "sic": "2821",
+      "sub_line": 694,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 457155,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-16000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1596481,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-2000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 457155,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-16000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1596481,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-2000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-03 12:28:00.0",
+      "accession": "0001437749-24-014574",
+      "cik": "0001307954",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-03",
+      "filed_et": "2024-05-03",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1307954/000143774924014574/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-3.076219",
+          "current_percent": "13.673469",
+          "prior_percent": "16.749689",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2812251,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "201000000",
+                "version": "us-gaap/2024"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2568297,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "269000000",
+                "version": "us-gaap/2024"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2812251,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "201000000",
+            "version": "us-gaap/2024"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2568297,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "269000000",
+            "version": "us-gaap/2024"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 2
+          },
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1320031,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "1470000000",
+                "version": "us-gaap/2024"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2288734,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "1606000000",
+                "version": "us-gaap/2024"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1320031,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "1470000000",
+            "version": "us-gaap/2024"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2288734,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "1606000000",
+            "version": "us-gaap/2024"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 76
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 24,
+      "sample_sha256": "8fd45a5389c08f3778e230ed2188b089225ef8f92c7637b03013f29d99f3a930",
+      "sic": "2800",
+      "sub_line": 4073,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1268171,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-65000000",
+                "version": "us-gaap/2024"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 603876,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-154000000",
+                "version": "us-gaap/2024"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1268171,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-65000000",
+            "version": "us-gaap/2024"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 603876,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-154000000",
+            "version": "us-gaap/2024"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 4
+          },
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-09 15:05:00.0",
+      "accession": "0001558370-24-007569",
+      "cik": "0001519061",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-09",
+      "filed_et": "2024-05-09",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1519061/000155837024007569/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "2.969725",
+          "current_percent": "6.703540",
+          "prior_percent": "3.733815",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1917220,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "60600000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2406752,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "37200000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1917220,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "60600000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2406752,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "37200000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 2
+          },
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1995873,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "904000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2185063,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "996300000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1995873,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "904000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2185063,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "996300000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      },
+      "sample_position": 25,
+      "sample_sha256": "9291f9a370e7b9c52d9cc3da893be7e6cc473025a727d6cc30265dcece7c8615",
+      "sic": "2821",
+      "sub_line": 5781,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 359894,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-66200000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1058740,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "45400000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 359894,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-66200000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1058740,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "45400000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-08 16:16:00.0",
+      "accession": "0001558370-24-007346",
+      "cik": "0001257640",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-08",
+      "filed_et": "2024-05-08",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1257640/000155837024007346/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "7.708207",
+          "current_percent": "14.933166",
+          "prior_percent": "7.224959",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2358296,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "71500000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3166558,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "30800000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2358296,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "71500000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3166558,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "30800000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 275980,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "478800000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1025304,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "426300000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 275980,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "478800000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1025304,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "426300000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 22
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 26,
+      "sample_sha256": "93afbc4e61a3a6b99afa9ef65d6d7ec049c72ad92544bdf29b5c7a3785129aa5",
+      "sic": "2810",
+      "sub_line": 5752,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1124977,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-43300000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2162142,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-109800000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1124977,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-43300000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2162142,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-109800000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-04-30 16:26:00.0",
+      "accession": "0000950170-24-050551",
+      "cik": "0001627223",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-04-30",
+      "filed_et": "2024-04-30",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1627223/000095017024050551/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "-2.773148",
+          "current_percent": "21.185185",
+          "prior_percent": "23.958333",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 123120,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "286000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2236264,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "368000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 123120,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "286000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2236264,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "368000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2802483,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "1350000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 246063,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "1536000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2802483,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "1350000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 246063,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "1536000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 71
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 27,
+      "sample_sha256": "94cb2ec376db40201d7ed64d34c2c4975dc985e328259992a65652fae62c809e",
+      "sic": "2800",
+      "sub_line": 915,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1203584,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-290000000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3295102,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-124000000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1203584,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-290000000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3295102,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-124000000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 4
+          },
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-17 16:31:00.0",
+      "accession": "0001104659-24-063043",
+      "cik": "0001879814",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-17",
+      "filed_et": "2024-05-17",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1879814/000110465924063043/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": null,
+          "current_percent": null,
+          "prior_percent": null,
+          "status": "missing_pnl_pair"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        },
+        "sales": {
+          "candidates": {
+            "current": [],
+            "prior": []
+          },
+          "current": null,
+          "prior": null,
+          "rejected_num_rows": {},
+          "status": "missing_both"
+        }
+      },
+      "sample_position": 28,
+      "sample_sha256": "96cdf0b6b1957be221382f18bac633b009f13b7871eb489d198b37c9e194495d",
+      "sic": "2821",
+      "sub_line": 2180,
+      "usable_all": false,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1672404,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-319551",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1024393,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-394148",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1672404,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-319551",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1024393,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-394148",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-02 16:36:00.0",
+      "accession": "0001628280-24-020037",
+      "cik": "0001012100",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-02",
+      "filed_et": "2024-05-02",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1012100/000162828024020037/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "0.110300",
+          "current_percent": "30.144404",
+          "prior_percent": "30.034104",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2666359,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "400800000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1275996,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "405100000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2666359,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "400800000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1275996,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "405100000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1295316,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "1329600000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 3274770,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "Revenues",
+                "uom": "USD",
+                "value": "1348800000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1295316,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "1329600000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 3274770,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "Revenues",
+            "uom": "USD",
+            "value": "1348800000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 8
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 29,
+      "sample_sha256": "9fcc3ed854a0cead5c522d8c0be3c7316ef77b29d362066236a87a8a2cefc16c",
+      "sic": "2820",
+      "sub_line": 6321,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 2647535,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "125100000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 1644006,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "51900000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 2647535,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "125100000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 1644006,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "51900000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    },
+    {
+      "accepted_et": "2024-05-09 09:03:00.0",
+      "accession": "0001880319-24-000045",
+      "cik": "0001880319",
+      "current_month_end": "2024-03-31",
+      "cutoff_day_et": "2024-05-09",
+      "filed_et": "2024-05-09",
+      "fiscal_period": "Q1",
+      "form": "10-Q",
+      "listing_status": "unknown",
+      "original_filing_directory_unverified": "/Archives/edgar/data/1880319/000188031924000045/",
+      "period": "2024-03-31",
+      "period_alignment": "matched_month_end",
+      "prior_month_end": "2023-03-31",
+      "quarterly_pnl": {
+        "gross_margin": {
+          "change_percentage_points": "11.355936",
+          "current_percent": "35.061988",
+          "prior_percent": "23.706051",
+          "status": "usable"
+        },
+        "gross_profit": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 315610,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "20702000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 620101,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "GrossProfit",
+                "uom": "USD",
+                "value": "10397000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 315610,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "20702000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 620101,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "GrossProfit",
+            "uom": "USD",
+            "value": "10397000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 2
+          },
+          "status": "usable"
+        },
+        "sales": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 1984613,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "59044000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 2392057,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+                "uom": "USD",
+                "value": "43858000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 1984613,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "59044000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 2392057,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+            "uom": "USD",
+            "value": "43858000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {
+            "not_consolidated_context": 14
+          },
+          "status": "usable"
+        }
+      },
+      "sample_position": 30,
+      "sample_sha256": "ab3be78067285c8a228d4ed751fe0bea8cf5130defd9b25d1f63967fb5660966",
+      "sic": "2800",
+      "sub_line": 7543,
+      "usable_all": true,
+      "ytd_cash": {
+        "operating_cash_flow": {
+          "candidates": {
+            "current": [
+              {
+                "coreg": "",
+                "ddate": "20240331",
+                "first_num_line": 136940,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "2786000",
+                "version": "us-gaap/2023"
+              }
+            ],
+            "prior": [
+              {
+                "coreg": "",
+                "ddate": "20230331",
+                "first_num_line": 741327,
+                "occurrences": 1,
+                "qtrs": 1,
+                "segments": "",
+                "tag": "NetCashProvidedByUsedInOperatingActivities",
+                "uom": "USD",
+                "value": "-31616000",
+                "version": "us-gaap/2023"
+              }
+            ]
+          },
+          "current": {
+            "coreg": "",
+            "ddate": "20240331",
+            "first_num_line": 136940,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "2786000",
+            "version": "us-gaap/2023"
+          },
+          "prior": {
+            "coreg": "",
+            "ddate": "20230331",
+            "first_num_line": 741327,
+            "occurrences": 1,
+            "qtrs": 1,
+            "segments": "",
+            "tag": "NetCashProvidedByUsedInOperatingActivities",
+            "uom": "USD",
+            "value": "-31616000",
+            "version": "us-gaap/2023"
+          },
+          "rejected_num_rows": {},
+          "status": "usable"
+        }
+      }
+    }
+  ]
+}

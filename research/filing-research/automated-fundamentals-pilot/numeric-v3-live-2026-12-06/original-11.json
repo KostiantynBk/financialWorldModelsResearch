@@ -1,0 +1,60 @@
+{
+  "accession": "0000950170-24-054709",
+  "all_pairs_and_dates_match": false,
+  "archive_clock_matches": false,
+  "archive_period_matches": true,
+  "listing": {
+    "as_filed_company_name": "DANIMER SCIENTIFIC, INC.",
+    "common_equity_cover_rows": [
+      {
+        "security12btitle": "Class A Common stock, $0.0001 par value per share",
+        "securityexchangename": "New York Stock Exchange",
+        "tradingsymbol": "DNMR"
+      }
+    ],
+    "status": "cover_common_major_us"
+  },
+  "metrics": {
+    "gross_profit": {
+      "original_target_candidate_counts": {
+        "current": 0,
+        "prior": 0
+      },
+      "status": "bulk_unresolved"
+    },
+    "operating_cash_flow": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "-12991000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "-5865000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "NetCashProvidedByUsedInOperatingActivities"
+    },
+    "sales": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "10224000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "11926000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "Revenues"
+    }
+  },
+  "original_accepted_et_second": "2024-05-07 17:00:53",
+  "original_filed_et": "2024-05-07",
+  "original_report_period": "2024-03-31",
+  "path": "/Archives/edgar/data/1779020/000095017024054709/0000950170-24-054709.txt",
+  "position": 11,
+  "status": "original_checked"
+}

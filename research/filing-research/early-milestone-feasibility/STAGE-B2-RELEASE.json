@@ -1,0 +1,14 @@
+{
+  "attempt_marker_path": "LOCAL/261129-frosty-jasmine\\data\\early-milestone-feasibility\\STAGE-B2-ATTEMPT.json",
+  "authorization_utc": "2026-12-06T09:04:49.742Z",
+  "independent_offline_fixtures_passed": 36,
+  "input_sha256": "3f112ae049d1fd99b1c37e8295a1d5bd46b1860278e625dc423cb5462928a2db",
+  "label": "STAGE_B2_RELEASE",
+  "launcher_sha256": "7c2cd3cbb3901b52f9a83f5a3899a6b638d5f1601e053030591e70a1d2cc658f",
+  "next_gate": "case adjudication and two reviews if warranted; no follow-up, prices or next phase authorized by this receipt",
+  "purpose": "single literal-wording screen of at most the 150 frozen official EDGAR filings",
+  "queue_sha256": "45caef5e30f67f8317920815132710a42c1d68a97e1a37b2e136ab1e53aae79e",
+  "runner_sha256": "192b5af23276a32eed6934b92fe14d207fbf52bc0cffd88e46733baf2814bf34",
+  "scope_sha256": "23ec50ed053293f7a2a2493da477bd00c8a1a4215825d328cda9b306520b3a0f",
+  "spec_sha256": "b07921f262fb4ed528d4995da3b4bdbee310c0b528cfd4ac1baf211f634b26fa"
+}

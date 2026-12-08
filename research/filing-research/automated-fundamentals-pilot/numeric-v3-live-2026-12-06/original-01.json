@@ -1,0 +1,53 @@
+{
+  "accession": "0001666700-24-000013",
+  "all_pairs_and_dates_match": false,
+  "archive_clock_matches": false,
+  "archive_period_matches": true,
+  "listing": {
+    "as_filed_company_name": "DUPONT DE NEMOURS, INC.",
+    "common_equity_cover_rows": [
+      {
+        "security12btitle": "Common Stock, par value $0.01 per share",
+        "securityexchangename": "New York Stock Exchange",
+        "tradingsymbol": "DD"
+      }
+    ],
+    "status": "cover_common_major_us"
+  },
+  "metrics": {
+    "gross_profit": {
+      "original_target_candidate_counts": {
+        "current": 0,
+        "prior": 0
+      },
+      "status": "bulk_unresolved"
+    },
+    "operating_cash_flow": {
+      "original_target_candidate_counts": {
+        "current": 0,
+        "prior": 0
+      },
+      "status": "bulk_unresolved"
+    },
+    "sales": {
+      "current": {
+        "period_end": "2024-03-31",
+        "period_start": "2024-01-01",
+        "value_usd": "2931000000"
+      },
+      "prior": {
+        "period_end": "2023-03-31",
+        "period_start": "2023-01-01",
+        "value_usd": "3018000000"
+      },
+      "status": "values_and_dates_match",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax"
+    }
+  },
+  "original_accepted_et_second": "2024-05-01 11:41:46",
+  "original_filed_et": "2024-05-01",
+  "original_report_period": "2024-03-31",
+  "path": "/Archives/edgar/data/1666700/000166670024000013/0001666700-24-000013.txt",
+  "position": 1,
+  "status": "original_checked"
+}

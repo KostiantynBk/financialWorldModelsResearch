@@ -1,0 +1,3335 @@
+{
+ "b2_prefix": {
+  "cap": 150,
+  "outside_prefix": 20,
+  "size": 150
+ },
+ "blocks": [
+  {
+   "cik": "0000812701",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0000850460",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0000886035",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0001005284",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0001012100",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0001012100",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0001286964",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0001387467",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0001718500",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2018-04-01",
+    "2018-09-30"
+   ],
+   "year": 2018
+  },
+  {
+   "cik": "0000035214",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0000048898",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0000063296",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0000065270",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0000949157",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0001392380",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0001742924",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2021-04-01",
+    "2021-09-30"
+   ],
+   "year": 2021
+  },
+  {
+   "cik": "0000024741",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  },
+  {
+   "cik": "0000060714",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  },
+  {
+   "cik": "0000074303",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  },
+  {
+   "cik": "0000772406",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  },
+  {
+   "cik": "0000913142",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  },
+  {
+   "cik": "0001262823",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  },
+  {
+   "cik": "0001371451",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  },
+  {
+   "cik": "0001463101",
+   "coverage": "COVERED_BY_DECLARED_RANGES",
+   "flags": [],
+   "pages": [],
+   "root": "OK",
+   "window": [
+    "2024-04-01",
+    "2024-09-30"
+   ],
+   "year": 2024
+  }
+ ],
+ "blocks_not_reached": 0,
+ "blocks_total": 24,
+ "ciks": [
+  {
+   "cik": "0000812701",
+   "root": "OK"
+  },
+  {
+   "cik": "0000850460",
+   "root": "OK"
+  },
+  {
+   "cik": "0000886035",
+   "root": "OK"
+  },
+  {
+   "cik": "0001005284",
+   "root": "OK"
+  },
+  {
+   "cik": "0001012100",
+   "root": "OK"
+  },
+  {
+   "cik": "0001286964",
+   "root": "OK"
+  },
+  {
+   "cik": "0001387467",
+   "root": "OK"
+  },
+  {
+   "cik": "0001718500",
+   "root": "OK"
+  },
+  {
+   "cik": "0000035214",
+   "root": "OK"
+  },
+  {
+   "cik": "0000048898",
+   "root": "OK"
+  },
+  {
+   "cik": "0000063296",
+   "root": "OK"
+  },
+  {
+   "cik": "0000065270",
+   "root": "OK"
+  },
+  {
+   "cik": "0000949157",
+   "root": "OK"
+  },
+  {
+   "cik": "0001392380",
+   "root": "OK"
+  },
+  {
+   "cik": "0001742924",
+   "root": "OK"
+  },
+  {
+   "cik": "0000024741",
+   "root": "OK"
+  },
+  {
+   "cik": "0000060714",
+   "root": "OK"
+  },
+  {
+   "cik": "0000074303",
+   "root": "OK"
+  },
+  {
+   "cik": "0000772406",
+   "root": "OK"
+  },
+  {
+   "cik": "0000913142",
+   "root": "OK"
+  },
+  {
+   "cik": "0001262823",
+   "root": "OK"
+  },
+  {
+   "cik": "0001371451",
+   "root": "OK"
+  },
+  {
+   "cik": "0001463101",
+   "root": "OK"
+  }
+ ],
+ "counts": {
+  "contradictory_rows_excluded": 0,
+  "excluded_acceptance_ambiguous": 0,
+  "excluded_acceptance_malformed": 0,
+  "excluded_acceptance_missing": 0,
+  "excluded_acceptance_out": 0,
+  "in_window_bad_accession": 0,
+  "in_window_other_or_amended_form": 544,
+  "in_window_rows_seen": 714,
+  "merged_duplicate_rows": 0,
+  "unparseable_filing_date_rows": 0,
+  "unsafe_or_missing_primary_document": 0
+ },
+ "coverage_summary": {
+  "COVERED_BY_DECLARED_RANGES": 24,
+  "GAP": 0,
+  "ROOT_UNAVAILABLE": 0
+ },
+ "excluded_receipts": [],
+ "gate": {
+  "input_sha256": "9d1e6fa8fbc614d0d13c85108d765103cc99924541f98cf885f7b5b4b6cae5ac",
+  "runner_sha256": "00e4c5732827d9c2b86ad1261ed00b593e1b0b3915f02dc4ac8816d1f1cd9624",
+  "scope_sha256": "23ec50ed053293f7a2a2493da477bd00c8a1a4215825d328cda9b306520b3a0f",
+  "spec_sha256": "7a3f9e6e1d42093378756899deda95dd1cf16b45fb6bb1a8754d0e85edbb9b74"
+ },
+ "queue": [
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-04-09T20:28:05.000Z",
+   "accession": "0001286964-18-000012",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001286964",
+   "filing_date": "2018-04-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "c964-20180409x8k.htm",
+   "seq": 1,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-05T20:38:05.000Z",
+   "accession": "0001193125-21-106401",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000048898",
+   "filing_date": "2021-04-05",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d142577d8k.htm",
+   "seq": 2,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-03T20:26:32.000Z",
+   "accession": "0000074303-24-000093",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-04-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240403.htm",
+   "seq": 3,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-04-13T17:59:19.000Z",
+   "accession": "0001213900-18-004412",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001718500",
+   "filing_date": "2018-04-13",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "f10q0218_reviv3procare.htm",
+   "seq": 4,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-05T11:58:42.000Z",
+   "accession": "0000949157-21-000058",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-04-05",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210405.htm",
+   "seq": 5,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-03T20:30:52.000Z",
+   "accession": "0001262823-24-000017",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-04-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "wlk-20240403.htm",
+   "seq": 6,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-01T20:05:37.000Z",
+   "accession": "0000850460-18-000016",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000850460",
+   "filing_date": "2018-05-01",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "wire-20180331x8k.htm",
+   "seq": 7,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-12T20:10:11.000Z",
+   "accession": "0000949157-21-000061",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-04-12",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210406.htm",
+   "seq": 8,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-04T20:13:51.000Z",
+   "accession": "0001463101-24-000052",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001463101",
+   "filing_date": "2024-04-04",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "enph-20240331.htm",
+   "seq": 9,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-02T20:06:20.000Z",
+   "accession": "0001157523-18-000945",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001387467",
+   "filing_date": "2018-05-02",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "a51799511.htm",
+   "seq": 10,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-15T20:06:55.000Z",
+   "accession": "0000949157-21-000065",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-04-15",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210414.htm",
+   "seq": 11,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-22T22:03:16.000Z",
+   "accession": "0000913142-24-000014",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000913142",
+   "filing_date": "2024-04-23",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "bdc-20240416.htm",
+   "seq": 12,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-03T15:40:17.000Z",
+   "accession": "0000850460-18-000019",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000850460",
+   "filing_date": "2018-05-03",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "wire-20180331x10q.htm",
+   "seq": 13,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-15T20:05:29.000Z",
+   "accession": "0001437749-21-009027",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-04-15",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210414_8k.htm",
+   "seq": 14,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-23T20:06:50.000Z",
+   "accession": "0001463101-24-000070",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001463101",
+   "filing_date": "2024-04-23",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "enph-20240423.htm",
+   "seq": 15,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-03T20:02:22.000Z",
+   "accession": "0001564590-18-010659",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001005284",
+   "filing_date": "2018-05-03",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "oled-10q_20180331.htm",
+   "seq": 16,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-27T12:12:23.000Z",
+   "accession": "0001628280-21-007636",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000048898",
+   "filing_date": "2021-04-27",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "hubb-20210427.htm",
+   "seq": 17,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-23T20:28:47.000Z",
+   "accession": "0001463101-24-000071",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001463101",
+   "filing_date": "2024-04-23",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "enph-20240331.htm",
+   "seq": 18,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-03T20:12:15.000Z",
+   "accession": "0001564590-18-010677",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001005284",
+   "filing_date": "2018-05-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oled-8k_20180331.htm",
+   "seq": 19,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-28T12:08:11.000Z",
+   "accession": "0001628280-21-007817",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000048898",
+   "filing_date": "2021-04-28",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "hubb-20210331.htm",
+   "seq": 20,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-23T20:31:17.000Z",
+   "accession": "0001463101-24-000072",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001463101",
+   "filing_date": "2024-04-23",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "enph-20240419.htm",
+   "seq": 21,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-03T11:01:04.000Z",
+   "accession": "0001628280-18-005762",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2018-05-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "q120188-kcover.htm",
+   "seq": 22,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-29T14:22:14.000Z",
+   "accession": "0000063296-21-000043",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-04-29",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210428.htm",
+   "seq": 23,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-25T20:27:36.000Z",
+   "accession": "0000074303-24-000100",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-04-25",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240424.htm",
+   "seq": 24,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-03T19:00:17.000Z",
+   "accession": "0001387467-18-000033",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001387467",
+   "filing_date": "2018-05-03",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "aosl0331201810q.htm",
+   "seq": 25,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-30T20:27:02.000Z",
+   "accession": "0001193125-21-145219",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-04-30",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d153290d8k.htm",
+   "seq": 26,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-25T20:59:05.000Z",
+   "accession": "0001193125-24-114209",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-04-25",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d812147d8k.htm",
+   "seq": 27,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-07T20:23:02.000Z",
+   "accession": "0000886035-18-000025",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-05-07",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "bgc2018q1earnings8-k.htm",
+   "seq": 28,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-30T13:48:16.000Z",
+   "accession": "0000063296-21-000046",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-04-30",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210429.htm",
+   "seq": 29,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-26T16:59:39.000Z",
+   "accession": "0000074303-24-000105",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-04-26",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240331.htm",
+   "seq": 30,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-07T20:29:35.000Z",
+   "accession": "0000886035-18-000026",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-05-07",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "bgc-20180330.htm",
+   "seq": 31,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-04-30T15:58:00.000Z",
+   "accession": "0000063296-21-000048",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-04-30",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210331.htm",
+   "seq": 32,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-29T20:29:54.000Z",
+   "accession": "0000950170-24-049926",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-04-29",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lxu-20240429.htm",
+   "seq": 33,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-07T18:59:09.000Z",
+   "accession": "0001628280-18-006036",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2018-05-07",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "q1201810-qdocument.htm",
+   "seq": 34,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-03T20:35:47.000Z",
+   "accession": "0001742924-21-000021",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-05-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lthm-20210503.htm",
+   "seq": 35,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-30T11:15:53.000Z",
+   "accession": "0001437749-24-013839",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-04-30",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "glw20231130_8k.htm",
+   "seq": 36,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-09T12:17:02.000Z",
+   "accession": "0001193125-18-156865",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-05-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d565938d8k.htm",
+   "seq": 37,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-04T11:04:01.000Z",
+   "accession": "0001628280-21-008741",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2021-05-04",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "see-20210504.htm",
+   "seq": 38,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-04-30T20:07:27.000Z",
+   "accession": "0000950170-24-050522",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-04-30",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "lxu-20240331.htm",
+   "seq": 39,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-11T18:17:12.000Z",
+   "accession": "0001387467-18-000035",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001387467",
+   "filing_date": "2018-05-11",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "a8-konleasefinancingmay2018.htm",
+   "seq": 40,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-04T20:06:45.000Z",
+   "accession": "0001628280-21-008866",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2021-05-04",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "see-20210331.htm",
+   "seq": 41,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-01T11:27:09.000Z",
+   "accession": "0001262823-24-000023",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-05-01",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "wlk-20240501.htm",
+   "seq": 42,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-14T21:06:55.000Z",
+   "accession": "0001193125-18-162792",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000850460",
+   "filing_date": "2018-05-14",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d585960d8k.htm",
+   "seq": 43,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-04T21:10:26.000Z",
+   "accession": "0001387131-21-005302",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-05-04",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lthm-8k_042921.htm",
+   "seq": 44,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-02T17:40:38.000Z",
+   "accession": "0001437749-24-014319",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-05-02",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "glw20240331_10q.htm",
+   "seq": 45,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-14T20:39:02.000Z",
+   "accession": "0001193125-18-162705",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-05-14",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d769936d8k.htm",
+   "seq": 46,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-05T20:08:05.000Z",
+   "accession": "0000949157-21-000077",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-05-05",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210505.htm",
+   "seq": 47,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-02T12:00:04.000Z",
+   "accession": "0000913142-24-000016",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000913142",
+   "filing_date": "2024-05-02",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "bdc-20240502.htm",
+   "seq": 48,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-18T18:34:17.000Z",
+   "accession": "0001628280-18-006961",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2018-05-18",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "a2018form8-kannualmeeting.htm",
+   "seq": 49,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-06T21:12:02.000Z",
+   "accession": "0001742924-21-000026",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-05-06",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "lthm-20210331.htm",
+   "seq": 50,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-02T16:25:08.000Z",
+   "accession": "0000913142-24-000018",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000913142",
+   "filing_date": "2024-05-02",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "bdc-20240331.htm",
+   "seq": 51,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-05-23T10:06:04.000Z",
+   "accession": "0001193125-18-171307",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-05-23",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d589810d8k.htm",
+   "seq": 52,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-07T20:35:56.000Z",
+   "accession": "0001193125-21-155018",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000048898",
+   "filing_date": "2021-05-07",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d79254d8k.htm",
+   "seq": 53,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-02T17:28:13.000Z",
+   "accession": "0001262823-24-000025",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-05-02",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "wlk-20240331.htm",
+   "seq": 54,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-06-04T10:08:58.000Z",
+   "accession": "0001193125-18-182408",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-06-04",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d565928d8k.htm",
+   "seq": 55,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-07T20:10:42.000Z",
+   "accession": "0000949157-21-000080",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-05-07",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210331.htm",
+   "seq": 56,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-03T21:00:45.000Z",
+   "accession": "0001193125-24-130861",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-05-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d808850d8k.htm",
+   "seq": 57,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-06-06T13:06:06.000Z",
+   "accession": "0001193125-18-185029",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-06-06",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d600292d8k.htm",
+   "seq": 58,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-10T20:35:59.000Z",
+   "accession": "0000035214-21-000009",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-05-10",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "foe-20210331x10q.htm",
+   "seq": 59,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-06T10:00:31.000Z",
+   "accession": "0001206774-24-000544",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-05-06",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "glw4332161-8k.htm",
+   "seq": 60,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-06-06T13:09:05.000Z",
+   "accession": "0001193125-18-185031",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000886035",
+   "filing_date": "2018-06-06",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d599269d8k.htm",
+   "seq": 61,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-11T14:26:39.000Z",
+   "accession": "0000035214-21-000011",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-05-11",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "foe-20210511x8k.htm",
+   "seq": 62,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-06T20:15:13.000Z",
+   "accession": "0000950170-24-053565",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-05-06",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lxu-20240506.htm",
+   "seq": 63,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-06-07T20:49:05.000Z",
+   "accession": "0001193125-18-186890",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2018-06-07",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d578954d8k.htm",
+   "seq": 64,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-11T20:19:36.000Z",
+   "accession": "0000035214-21-000013",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-05-11",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "foe-20210511x8k.htm",
+   "seq": 65,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-07T20:00:42.000Z",
+   "accession": "0000772406-24-000015",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000772406",
+   "filing_date": "2024-05-07",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "crus-20240507.htm",
+   "seq": 66,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-06-14T15:56:16.000Z",
+   "accession": "0001286964-18-000014",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001286964",
+   "filing_date": "2018-06-14",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "c964-20180430x10q.htm",
+   "seq": 67,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-13T20:09:02.000Z",
+   "accession": "0001437749-21-012054",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-05-13",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210507_8k.htm",
+   "seq": 68,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-13T20:31:07.000Z",
+   "accession": "0001193125-24-137266",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-05-13",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d825298d8k.htm",
+   "seq": 69,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-06-25T20:03:35.000Z",
+   "accession": "0001564590-18-016133",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001005284",
+   "filing_date": "2018-06-25",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oled-8k_20180621.htm",
+   "seq": 70,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-13T21:31:52.000Z",
+   "accession": "0001437749-21-012120",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-05-14",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210331_10q.htm",
+   "seq": 71,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-16T20:46:35.000Z",
+   "accession": "0000772406-24-000019",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000772406",
+   "filing_date": "2024-05-16",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "crus-20240511.htm",
+   "seq": 72,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-07-18T20:34:11.000Z",
+   "accession": "0001628280-18-009323",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2018-07-18",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "form8-kcreditfacilityrefi.htm",
+   "seq": 73,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-17T21:03:54.000Z",
+   "accession": "0000949157-21-000085",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-05-17",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210517.htm",
+   "seq": 74,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-16T20:05:55.000Z",
+   "accession": "0001463101-24-000088",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001463101",
+   "filing_date": "2024-05-16",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "enph-20240515.htm",
+   "seq": 75,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-07-25T21:42:36.000Z",
+   "accession": "0001286964-18-000016",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001286964",
+   "filing_date": "2018-07-26",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "c964-20180725x8k.htm",
+   "seq": 76,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-24T19:21:56.000Z",
+   "accession": "0000063296-21-000052",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-05-24",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210524.htm",
+   "seq": 77,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-17T12:15:24.000Z",
+   "accession": "0001206774-24-000570",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-05-17",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "glw4336691-8k.htm",
+   "seq": 78,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-07-31T20:09:30.000Z",
+   "accession": "0000850460-18-000026",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000850460",
+   "filing_date": "2018-07-31",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "wire-20180630x8k.htm",
+   "seq": 79,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-24T20:23:34.000Z",
+   "accession": "0001628280-21-010972",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2021-05-24",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "see-20210518.htm",
+   "seq": 80,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-17T20:14:29.000Z",
+   "accession": "0000074303-24-000128",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-05-17",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240513.htm",
+   "seq": 81,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-02T20:53:41.000Z",
+   "accession": "0000850460-18-000028",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000850460",
+   "filing_date": "2018-08-02",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "wire-20180630x10q.htm",
+   "seq": 82,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-05-28T20:03:51.000Z",
+   "accession": "0000949157-21-000094",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-05-28",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210526.htm",
+   "seq": 83,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-22T19:32:06.000Z",
+   "accession": "0000772406-24-000024",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000772406",
+   "filing_date": "2024-05-22",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "crus-20240517.htm",
+   "seq": 84,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-02T11:01:33.000Z",
+   "accession": "0001628280-18-010254",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2018-08-02",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "q220188-kcover.htm",
+   "seq": 85,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-06-09T20:03:17.000Z",
+   "accession": "0001742924-21-000032",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-06-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lthm-20210609.htm",
+   "seq": 86,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-23T20:07:11.000Z",
+   "accession": "0000074303-24-000132",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-05-23",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240523.htm",
+   "seq": 87,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-06T20:28:38.000Z",
+   "accession": "0001628280-18-010542",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2018-08-06",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "q2201810-qdocument.htm",
+   "seq": 88,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-06-10T19:37:27.000Z",
+   "accession": "0001140361-21-020511",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-06-10",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "nt10023560x4_8k.htm",
+   "seq": 89,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-24T20:01:20.000Z",
+   "accession": "0000772406-24-000031",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000772406",
+   "filing_date": "2024-05-24",
+   "flags": [],
+   "form": "10-K",
+   "in_b2_prefix": true,
+   "primary_document": "crus-20240330.htm",
+   "seq": 90,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-08T20:07:50.000Z",
+   "accession": "0001157523-18-001770",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001387467",
+   "filing_date": "2018-08-08",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "a51849827.htm",
+   "seq": 91,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-06-11T20:05:11.000Z",
+   "accession": "0001437749-21-014595",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-06-11",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210610_8k.htm",
+   "seq": 92,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-29T11:50:09.000Z",
+   "accession": "0000913142-24-000023",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000913142",
+   "filing_date": "2024-05-29",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "bdc-20240523.htm",
+   "seq": 93,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-09T20:03:03.000Z",
+   "accession": "0001564590-18-021028",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001005284",
+   "filing_date": "2018-08-09",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "oled-10q_20180630.htm",
+   "seq": 94,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-06-14T21:07:56.000Z",
+   "accession": "0001140361-21-020822",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-06-14",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "nt10023560x5_8k.htm",
+   "seq": 95,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-29T20:33:45.000Z",
+   "accession": "0001193125-24-149225",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-05-29",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d798140d8k.htm",
+   "seq": 96,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-09T20:10:31.000Z",
+   "accession": "0001564590-18-021050",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001005284",
+   "filing_date": "2018-08-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oled-8k_20180809.htm",
+   "seq": 97,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-06-17T20:22:49.000Z",
+   "accession": "0000949157-21-000108",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-06-17",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210614.htm",
+   "seq": 98,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-05-29T21:59:53.000Z",
+   "accession": "0000950170-24-066121",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-05-30",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lxu-20240523.htm",
+   "seq": 99,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-10T21:13:07.000Z",
+   "accession": "0001520138-18-000178",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001718500",
+   "filing_date": "2018-08-10",
+   "flags": [],
+   "form": "10-K",
+   "in_b2_prefix": true,
+   "primary_document": "rviv-20180531_10k.htm",
+   "seq": 100,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-06-24T11:15:45.000Z",
+   "accession": "0001564590-21-034112",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000065270",
+   "filing_date": "2021-06-24",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "mei-8k_20210624.htm",
+   "seq": 101,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-06-10T17:03:28.000Z",
+   "accession": "0001206774-24-000616",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-06-10",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "glw4344521-8k.htm",
+   "seq": 102,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-08-23T19:42:19.000Z",
+   "accession": "0001387467-18-000046",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001387467",
+   "filing_date": "2018-08-23",
+   "flags": [],
+   "form": "10-K",
+   "in_b2_prefix": true,
+   "primary_document": "aosl630201810k.htm",
+   "seq": 103,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-06-24T11:31:07.000Z",
+   "accession": "0001564590-21-034113",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000065270",
+   "filing_date": "2021-06-24",
+   "flags": [],
+   "form": "10-K",
+   "in_b2_prefix": true,
+   "primary_document": "mei-10k_20210501.htm",
+   "seq": 104,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-06-13T12:55:55.000Z",
+   "accession": "0001262823-24-000033",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-06-13",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "wlk-20240613.htm",
+   "seq": 105,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-09-14T20:00:20.000Z",
+   "accession": "0001286964-18-000018",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001286964",
+   "filing_date": "2018-09-14",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "c964-20180731x10q.htm",
+   "seq": 106,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-07-09T20:11:01.000Z",
+   "accession": "0001193125-21-211830",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-07-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d193446d8k.htm",
+   "seq": 107,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-06-13T19:42:37.000Z",
+   "accession": "0001371451-24-000018",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001371451",
+   "filing_date": "2024-06-13",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "highwater-20240430.htm",
+   "seq": 108,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2018-09-17T20:06:41.000Z",
+   "accession": "0001387467-18-000048",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001387467",
+   "filing_date": "2018-09-17",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "changeinauditor.htm",
+   "seq": 109,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2018
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-07-27T12:10:37.000Z",
+   "accession": "0001628280-21-014491",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000048898",
+   "filing_date": "2021-07-27",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "hubb-20210727.htm",
+   "seq": 110,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-01T11:30:24.000Z",
+   "accession": "0000074303-24-000155",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-07-01",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240701.htm",
+   "seq": 111,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-07-28T12:16:50.000Z",
+   "accession": "0001628280-21-014632",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000048898",
+   "filing_date": "2021-07-28",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "hubb-20210630.htm",
+   "seq": 112,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-01T10:05:00.000Z",
+   "accession": "0001193125-24-172673",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-07-01",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d830374d8k.htm",
+   "seq": 113,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-07-29T14:16:10.000Z",
+   "accession": "0000063296-21-000065",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-07-29",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210728.htm",
+   "seq": 114,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-01T19:16:12.000Z",
+   "accession": "0001371451-24-000021",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001371451",
+   "filing_date": "2024-07-01",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "highwater-20240626.htm",
+   "seq": 115,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-07-30T14:08:32.000Z",
+   "accession": "0000063296-21-000068",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-07-30",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210729.htm",
+   "seq": 116,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-08T11:15:34.000Z",
+   "accession": "0001206774-24-000650",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-07-08",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "glw4353151-8k.htm",
+   "seq": 117,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-07-30T16:01:31.000Z",
+   "accession": "0000063296-21-000069",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-07-30",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210630.htm",
+   "seq": 118,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-09T15:51:53.000Z",
+   "accession": "0001371451-24-000023",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001371451",
+   "filing_date": "2024-07-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "highwater-20240709.htm",
+   "seq": 119,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-02T13:05:29.000Z",
+   "accession": "0001437749-21-018081",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-08-02",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210729_8k.htm",
+   "seq": 120,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-10T20:17:56.000Z",
+   "accession": "0000074303-24-000159",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-07-10",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240710.htm",
+   "seq": 121,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-03T20:14:16.000Z",
+   "accession": "0000035214-21-000016",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-08-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "foe-20210729x8k.htm",
+   "seq": 122,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-15T12:32:03.000Z",
+   "accession": "0001193125-24-178846",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-07-15",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d849268d8k.htm",
+   "seq": 123,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-03T11:03:20.000Z",
+   "accession": "0001628280-21-015237",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2021-08-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "see-20210803.htm",
+   "seq": 124,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-23T20:06:46.000Z",
+   "accession": "0001463101-24-000116",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001463101",
+   "filing_date": "2024-07-23",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "enph-20240723.htm",
+   "seq": 125,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-03T20:27:17.000Z",
+   "accession": "0001628280-21-015340",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2021-08-03",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "see-20210630.htm",
+   "seq": 126,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-23T20:25:59.000Z",
+   "accession": "0001463101-24-000119",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001463101",
+   "filing_date": "2024-07-23",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "enph-20240630.htm",
+   "seq": 127,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-04T20:04:12.000Z",
+   "accession": "0000035214-21-000020",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-08-04",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "foe-20210630x10q.htm",
+   "seq": 128,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-25T20:14:24.000Z",
+   "accession": "0000074303-24-000165",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-07-25",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240724.htm",
+   "seq": 129,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-04T20:20:15.000Z",
+   "accession": "0000035214-21-000022",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-08-04",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "foe-20210804x8k.htm",
+   "seq": 130,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-26T15:51:21.000Z",
+   "accession": "0000074303-24-000168",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-07-26",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "oln-20240630.htm",
+   "seq": 131,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-04T20:10:17.000Z",
+   "accession": "0000949157-21-000115",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-08-04",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210804.htm",
+   "seq": 132,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-29T20:00:40.000Z",
+   "accession": "0000772406-24-000050",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000772406",
+   "filing_date": "2024-07-29",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "crus-20240726.htm",
+   "seq": 133,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-05T15:46:57.000Z",
+   "accession": "0000063296-21-000071",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-08-05",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210802.htm",
+   "seq": 134,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-29T10:04:04.000Z",
+   "accession": "0001193125-24-186619",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-07-29",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d837479d8k.htm",
+   "seq": 135,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-05T20:10:25.000Z",
+   "accession": "0000949157-21-000119",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000949157",
+   "filing_date": "2021-08-05",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "cenx-20210630.htm",
+   "seq": 136,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-30T11:12:14.000Z",
+   "accession": "0001437749-24-023825",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-07-30",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "glw20240513_8k.htm",
+   "seq": 137,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-05T20:17:00.000Z",
+   "accession": "0001742924-21-000039",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-08-05",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lthm-20210805.htm",
+   "seq": 138,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-07-31T20:22:01.000Z",
+   "accession": "0000950170-24-088612",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-07-31",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "lxu-20240731.htm",
+   "seq": 139,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-05T21:04:50.000Z",
+   "accession": "0001742924-21-000041",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001742924",
+   "filing_date": "2021-08-05",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "lthm-20210630.htm",
+   "seq": 140,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-01T20:13:22.000Z",
+   "accession": "0000950170-24-089292",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-08-01",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "lxu-20240630.htm",
+   "seq": 141,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-09T13:00:56.000Z",
+   "accession": "0001437749-21-019010",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-08-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210726_8k.htm",
+   "seq": 142,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-01T11:50:18.000Z",
+   "accession": "0000913142-24-000027",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000913142",
+   "filing_date": "2024-08-01",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "bdc-20240801.htm",
+   "seq": 143,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-12T20:02:13.000Z",
+   "accession": "0001437749-21-019684",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-08-12",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210811_8k.htm",
+   "seq": 144,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-01T16:01:48.000Z",
+   "accession": "0000913142-24-000029",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000913142",
+   "filing_date": "2024-08-01",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "bdc-20240630.htm",
+   "seq": 145,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-13T00:42:44.000Z",
+   "accession": "0001437749-21-019785",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-08-13",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "gevo20210630_10q.htm",
+   "seq": 146,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-02T20:20:53.000Z",
+   "accession": "0001437749-24-024494",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-08-02",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": true,
+   "primary_document": "glw20240630_10q.htm",
+   "seq": 147,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-19T18:21:50.000Z",
+   "accession": "0000063296-21-000075",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000063296",
+   "filing_date": "2021-08-19",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "matw-20210819.htm",
+   "seq": 148,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-06T20:00:27.000Z",
+   "accession": "0000772406-24-000056",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000772406",
+   "filing_date": "2024-08-06",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "crus-20240806.htm",
+   "seq": 149,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-08-31T13:23:31.000Z",
+   "accession": "0001193125-21-261396",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-08-31",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": true,
+   "primary_document": "d538216d8k.htm",
+   "seq": 150,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-06T20:03:30.000Z",
+   "accession": "0000772406-24-000057",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000772406",
+   "filing_date": "2024-08-06",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": false,
+   "primary_document": "crus-20240629.htm",
+   "seq": 151,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-02T11:15:49.000Z",
+   "accession": "0001564590-21-046799",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000065270",
+   "filing_date": "2021-09-02",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "mei-8k_20210902.htm",
+   "seq": 152,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-06T11:25:53.000Z",
+   "accession": "0001262823-24-000041",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-08-06",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "wlk-20240806.htm",
+   "seq": 153,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-02T11:30:59.000Z",
+   "accession": "0001564590-21-046801",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000065270",
+   "filing_date": "2021-09-02",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": false,
+   "primary_document": "mei-10q_20210731.htm",
+   "seq": 154,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-09T16:30:17.000Z",
+   "accession": "0001262823-24-000045",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-08-09",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": false,
+   "primary_document": "wlk-20240630.htm",
+   "seq": 155,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-09T20:35:08.000Z",
+   "accession": "0001193125-21-268863",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000035214",
+   "filing_date": "2021-09-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "d191002d8k.htm",
+   "seq": 156,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-12T20:15:23.000Z",
+   "accession": "0000950170-24-095454",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000060714",
+   "filing_date": "2024-08-12",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "lxu-20240807.htm",
+   "seq": 157,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-09T11:11:21.000Z",
+   "accession": "0001437749-21-021740",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-09-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "gevo20210908b_8k.htm",
+   "seq": 158,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-12T10:07:32.000Z",
+   "accession": "0001193125-24-198308",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001262823",
+   "filing_date": "2024-08-12",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "d750281d8k.htm",
+   "seq": 159,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-09T13:01:13.000Z",
+   "accession": "0001437749-21-021752",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-09-09",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "gevo20210908_8k.htm",
+   "seq": 160,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-08-28T12:33:50.000Z",
+   "accession": "0000074303-24-000174",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-08-28",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "oln-20240828.htm",
+   "seq": 161,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-15T22:29:31.000Z",
+   "accession": "0001628280-21-018729",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001012100",
+   "filing_date": "2021-09-16",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "see-20210915.htm",
+   "seq": 162,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-09-03T14:53:09.000Z",
+   "accession": "0001206774-24-000883",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-09-03",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "glw4372761-8k.htm",
+   "seq": 163,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-17T20:30:52.000Z",
+   "accession": "0001564590-21-048238",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000065270",
+   "filing_date": "2021-09-17",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "mei-8k_20210915.htm",
+   "seq": 164,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-09-06T15:31:22.000Z",
+   "accession": "0000074303-24-000178",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000074303",
+   "filing_date": "2024-09-06",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "oln-20240906.htm",
+   "seq": 165,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2021-09-23T13:06:24.000Z",
+   "accession": "0001437749-21-022543",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001392380",
+   "filing_date": "2021-09-23",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "gevo20210922_8k.htm",
+   "seq": 166,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2021
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-09-12T18:55:44.000Z",
+   "accession": "0001371451-24-000026",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001371451",
+   "filing_date": "2024-09-12",
+   "flags": [],
+   "form": "10-Q",
+   "in_b2_prefix": false,
+   "primary_document": "highwater-20240731.htm",
+   "seq": 167,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-09-16T20:59:32.000Z",
+   "accession": "0001206774-24-000900",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-09-16",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "glw4380411-8k.htm",
+   "seq": 168,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-09-19T12:16:56.000Z",
+   "accession": "0001206774-24-000907",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0000024741",
+   "filing_date": "2024-09-19",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "glw4381481-8k.htm",
+   "seq": 169,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  },
+  {
+   "acceptance_basis": "timezone_unverified; literal and UTC-as-ET dates both in window",
+   "acceptance_raw": "2024-09-25T15:14:37.000Z",
+   "accession": "0001371451-24-000029",
+   "as_of": "day-level proxy; first-public time not claimed",
+   "cik": "0001371451",
+   "filing_date": "2024-09-25",
+   "flags": [],
+   "form": "8-K",
+   "in_b2_prefix": false,
+   "primary_document": "highwater-20240925.htm",
+   "seq": 170,
+   "sources": [
+    "root_recent"
+   ],
+   "year": 2024
+  }
+ ],
+ "queue_sha256": "45caef5e30f67f8317920815132710a42c1d68a97e1a37b2e136ab1e53aae79e",
+ "queue_status": "COMPLETE_RUN",
+ "requests": {
+  "body_bytes_read": 3239484,
+  "planned_gets": 23,
+  "retries": 0
+ },
+ "run_status": "COMPLETE",
+ "runner_version": "stage-b1-v1",
+ "stop_code": null,
+ "stop_detail": "",
+ "windows": {
+  "2018": [
+   "2018-04-01",
+   "2018-09-30"
+  ],
+  "2021": [
+   "2021-04-01",
+   "2021-09-30"
+  ],
+  "2024": [
+   "2024-04-01",
+   "2024-09-30"
+  ]
+ }
+}

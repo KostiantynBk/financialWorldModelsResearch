@@ -1,0 +1,35 @@
+{
+  "accession": "0001673985-24-000067",
+  "cik": "0001673985",
+  "company": "ADVANSIX INC.",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-03 16:09:42",
+    "actual_filed": "2024-05-03",
+    "listing": {
+      "as_filed_company_name": "AdvanSix Inc.",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common Stock, par value $0.01 per share",
+          "securityexchangename": "New York Stock Exchange",
+          "tradingsymbol": "ASIX"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": []
+  },
+  "filed_et": "2024-05-03",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "unresolved_sales_margin",
+  "position": 3,
+  "positive_reported_sales": "Operations/R&D not established here",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/1673985/000167398524000067/0001673985-24-000067-index.html",
+  "structural": "Non-shell and exchange common"
+}

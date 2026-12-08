@@ -1,0 +1,29 @@
+Python 3.14.3
+test_acceptance_fraction_widths_and_no_timezone (__main__.Extraction.test_acceptance_fraction_widths_and_no_timezone) ... ok
+test_ambiguity_february_and_unresolved_rounding (__main__.Extraction.test_ambiguity_february_and_unresolved_rounding) ... ok
+test_durations_q1_q2_q3_separate_pnl_and_ytd (__main__.Extraction.test_durations_q1_q2_q3_separate_pnl_and_ytd) ... ok
+test_empty_source_is_not_a_success_yield (__main__.Extraction.test_empty_source_is_not_a_success_yield) ... ok
+test_exact_margin_rounds_once_without_decimal_context (__main__.Extraction.test_exact_margin_rounds_once_without_decimal_context) ... ok
+test_fractional_quarter_end_is_exclusive_at_july_midnight (__main__.Extraction.test_fractional_quarter_end_is_exclusive_at_july_midnight) ... ok
+test_fractional_same_second_rank_and_raw_stamp (__main__.Extraction.test_fractional_same_second_rank_and_raw_stamp) ... ok
+test_frozen_hash_sample_and_no_replacement (__main__.Extraction.test_frozen_hash_sample_and_no_replacement) ... ok
+test_member_and_record_order_reordered_headers_and_crlf (__main__.Extraction.test_member_and_record_order_reordered_headers_and_crlf) ... ok
+test_order_does_not_change_frozen_membership_or_duplicate_exclusions (__main__.Extraction.test_order_does_not_change_frozen_membership_or_duplicate_exclusions) ... ok
+test_policy_rejections_and_same_accession (__main__.Extraction.test_policy_rejections_and_same_accession) ... ok
+test_sample_is_frozen_before_num_is_opened (__main__.Extraction.test_sample_is_frozen_before_num_is_opened) ... ok
+test_temporal_order_window_and_cik_padding (__main__.Extraction.test_temporal_order_window_and_cik_padding) ... ok
+test_deflate_declared_underflow_and_trailing (__main__.Guards.test_deflate_declared_underflow_and_trailing) ... ok
+test_deflate_multiple_blocks_does_not_drop_records (__main__.Guards.test_deflate_multiple_blocks_does_not_drop_records) ... ok
+test_fixture_files_match_generator (__main__.Guards.test_fixture_files_match_generator) ... ok
+test_memory_caps_fail_without_silent_trimming (__main__.Guards.test_memory_caps_fail_without_silent_trimming) ... ok
+test_path_lookalike_and_duplicate_central_names (__main__.Guards.test_path_lookalike_and_duplicate_central_names) ... ok
+test_schema_column_merge_is_not_guessed (__main__.Guards.test_schema_column_merge_is_not_guessed) ... ok
+test_truncated_deflate_and_descriptor_field_mismatch (__main__.Guards.test_truncated_deflate_and_descriptor_field_mismatch) ... ok
+test_tsv_truncation_width_utf8_and_cap (__main__.Guards.test_tsv_truncation_width_utf8_and_cap) ... ok
+test_unrelated_payload_is_never_opened_or_checked (__main__.Guards.test_unrelated_payload_is_never_opened_or_checked) ... ok
+test_zip_corruption_local_mismatch_encrypted_crc_truncated (__main__.Guards.test_zip_corruption_local_mismatch_encrypted_crc_truncated) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.120s
+
+OK

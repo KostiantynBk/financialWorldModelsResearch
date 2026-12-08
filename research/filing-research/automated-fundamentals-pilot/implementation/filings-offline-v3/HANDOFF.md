@@ -1,0 +1,9 @@
+# filings-offline-v3 — restricted builder handoff to 261129-frosty-jasmine
+
+Builder: `261206-long-island`, Claude Max / `claude-opus-5-5` / high. Scope: `261129-frosty-jasmine/data/automated-fundamentals-pilot/PARSER-FIX-SCOPE.md` (requested 2026-12-06T16:50:56.170Z). Offline only: no archive, network, SEC request, contact/transcript, repo/Git, fitting, sharing or agent spawn. Inputs used: immutable v2 folder (hashes re-verified against its manifest), scope file, PROTOCOL.md, and the no-content `company-list-2026-12-06/structure.json` receipt. All fixture data invented.
+
+- **Change:** NUM data rows only — quoted fields (first char `"`, `""` = literal quote, TAB literal inside, closing quote followed by TAB/EOL) in `segments`/`coreg`/`footnote`; one physical line per record, never stitched. New fatal codes `tsv_quote_unclosed`, `tsv_quote_trailing`, `tsv_quoted_key_field`; width still exact (`tsv_width`). Quoted `segments`/`coreg` (even `""`) → `not_consolidated_context`. SUB, headers, cohort/SIC/calendar/sampling, tags, periods, values, admission, envelope, caps and numeric policy unchanged. Provenance: `spec_version='filings-offline-v3'` plus `num_quoting` counts. Details and unverified behaviours in `SPEC.md`.
+- **Target fixture** `invented-quoted-segments-tab.zip`: v2 → `tsv_width:num.txt:3`; v3 frames it, excludes the quoted-TAB segmented fact and returns sales 20/10 (first line 4, 2 occurrences), gross profit 3/2, margin 15%→20% (−5 pp), YTD cash −2/−2, matched by an independent zipfile+`csv` (excel-tab, strict, QUOTE_NOTNULL) oracle.
+- **Tests:** 36/36 with sockets stubbed (`TEST-RESULTS.txt`); 5/5 deliberate mutations detected.
+- **Not done (navigator):** independent review, live cross-check adaptation, any approved replay. Not verified: the other 17 +1-cell live lines, general SEC quoting conventions, yield/listing.
+- Builder stopped after sending this handoff.

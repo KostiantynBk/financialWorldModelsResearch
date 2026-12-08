@@ -1,0 +1,9 @@
+{
+ "sealed_at_utc": "2026-12-08T07:21:18.265034+00:00",
+ "register_sha256": "5bfca5612b943650db8a83166570ac76a061b4485ffe76ab4064eb1a0243fb7b",
+ "n_cases": 158,
+ "n_admitted_investable": 123,
+ "missing_extractions": 0,
+ "bad_lines": [],
+ "freshness_dropped_issuers": 13
+}

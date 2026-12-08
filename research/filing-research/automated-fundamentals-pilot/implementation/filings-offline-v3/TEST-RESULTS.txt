@@ -1,0 +1,51 @@
+Python 3.14.3
+Command: python -I -B test_offline.py -v  (run with socket.socket.connect/connect_ex, socket.getaddrinfo and socket.create_connection replaced by raising stubs)
+test_acceptance_fraction_widths_and_no_timezone (__main__.Extraction.test_acceptance_fraction_widths_and_no_timezone) ... ok
+test_ambiguity_february_and_unresolved_rounding (__main__.Extraction.test_ambiguity_february_and_unresolved_rounding) ... ok
+test_durations_q1_q2_q3_separate_pnl_and_ytd (__main__.Extraction.test_durations_q1_q2_q3_separate_pnl_and_ytd) ... ok
+test_empty_source_is_not_a_success_yield (__main__.Extraction.test_empty_source_is_not_a_success_yield) ... ok
+test_exact_margin_rounds_once_without_decimal_context (__main__.Extraction.test_exact_margin_rounds_once_without_decimal_context) ... ok
+test_fractional_quarter_end_is_exclusive_at_july_midnight (__main__.Extraction.test_fractional_quarter_end_is_exclusive_at_july_midnight) ... ok
+test_fractional_same_second_rank_and_raw_stamp (__main__.Extraction.test_fractional_same_second_rank_and_raw_stamp) ... ok
+test_frozen_hash_sample_and_no_replacement (__main__.Extraction.test_frozen_hash_sample_and_no_replacement) ... ok
+test_member_and_record_order_reordered_headers_and_crlf (__main__.Extraction.test_member_and_record_order_reordered_headers_and_crlf) ... ok
+test_order_does_not_change_frozen_membership_or_duplicate_exclusions (__main__.Extraction.test_order_does_not_change_frozen_membership_or_duplicate_exclusions) ... ok
+test_policy_rejections_and_same_accession (__main__.Extraction.test_policy_rejections_and_same_accession) ... ok
+test_sample_is_frozen_before_num_is_opened (__main__.Extraction.test_sample_is_frozen_before_num_is_opened) ... ok
+test_temporal_order_window_and_cik_padding (__main__.Extraction.test_temporal_order_window_and_cik_padding) ... ok
+test_deflate_declared_underflow_and_trailing (__main__.Guards.test_deflate_declared_underflow_and_trailing) ... ok
+test_deflate_multiple_blocks_does_not_drop_records (__main__.Guards.test_deflate_multiple_blocks_does_not_drop_records) ... ok
+test_fixture_files_match_generator (__main__.Guards.test_fixture_files_match_generator) ... ok
+test_memory_caps_fail_without_silent_trimming (__main__.Guards.test_memory_caps_fail_without_silent_trimming) ... ok
+test_path_lookalike_and_duplicate_central_names (__main__.Guards.test_path_lookalike_and_duplicate_central_names) ... ok
+test_schema_column_merge_is_not_guessed (__main__.Guards.test_schema_column_merge_is_not_guessed) ... ok
+test_truncated_deflate_and_descriptor_field_mismatch (__main__.Guards.test_truncated_deflate_and_descriptor_field_mismatch) ... ok
+test_tsv_truncation_width_utf8_and_cap (__main__.Guards.test_tsv_truncation_width_utf8_and_cap) ... ok
+test_unrelated_payload_is_never_opened_or_checked (__main__.Guards.test_unrelated_payload_is_never_opened_or_checked) ... ok
+test_zip_corruption_local_mismatch_encrypted_crc_truncated (__main__.Guards.test_zip_corruption_local_mismatch_encrypted_crc_truncated) ... ok
+test_baseline_copy_is_byte_identical_to_immutable_v2 (__main__.Quoting.test_baseline_copy_is_byte_identical_to_immutable_v2) ... ok
+test_exact_trailing_cells_crlf_and_last_quoted_field (__main__.Quoting.test_exact_trailing_cells_crlf_and_last_quoted_field) ... ok
+test_explicit_divergence_quoted_key_or_value_column_is_fatal (__main__.Quoting.test_explicit_divergence_quoted_key_or_value_column_is_fatal) ... ok
+test_header_and_sub_are_not_quote_decoded (__main__.Quoting.test_header_and_sub_are_not_quote_decoded) ... ok
+test_line_cap_and_deflate_blocks_with_quoted_rows (__main__.Quoting.test_line_cap_and_deflate_blocks_with_quoted_rows) ... ok
+test_malformed_fixture_files_fail_closed_at_exact_line (__main__.Quoting.test_malformed_fixture_files_fail_closed_at_exact_line) ... ok
+test_more_malformed_and_width_cases (__main__.Quoting.test_more_malformed_and_width_cases) ... ok
+test_split_matches_csv_on_encoded_and_random_lines (__main__.Quoting.test_split_matches_csv_on_encoded_and_random_lines) ... ok
+test_target_fixture_fails_in_v2_at_quoted_tab_row (__main__.Quoting.test_target_fixture_fails_in_v2_at_quoted_tab_row) ... ok
+test_target_fixture_matches_independent_csv_oracle (__main__.Quoting.test_target_fixture_matches_independent_csv_oracle) ... ok
+test_target_fixture_v3_excludes_segmented_fact_and_keeps_neighbours (__main__.Quoting.test_target_fixture_v3_excludes_segmented_fact_and_keeps_neighbours) ... ok
+test_v2_parity_on_v2_fixtures_and_quote_free_archives (__main__.Quoting.test_v2_parity_on_v2_fixtures_and_quote_free_archives) ... ok
+test_v2_parity_when_quotes_do_not_change_width (__main__.Quoting.test_v2_parity_when_quotes_do_not_change_width) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.905s
+
+OK
+
+Notes:
+- 23 v2 regression tests are carried over unchanged except one assertion: spec_version 'filings-offline-v2' -> 'filings-offline-v3'. 13 new Quoting tests.
+- The four v2 fixture ZIPs regenerated by --build-fixtures are byte-identical to the immutable v2 copies (same SHA-256 as v2 SHA256SUMS.txt).
+- Mutation check (scratch copies, since deleted): each of these single deliberate breakages of extractor.py made the suite fail:
+  removing the quoted-context exclusion (failures=2, errors=1); disabling NUM quote decoding (failures=9, errors=5);
+  allowing quoted key/value columns (failures=8, errors=1); dropping doubled-quote literals (failures=2);
+  allowing text after a closing quote (failures=3).

@@ -1,0 +1,1090 @@
+{
+  "at": "2026-12-07T09:10:01.222577+00:00",
+  "categories": {
+    "Excluded: reported shell": 4,
+    "Needs cover verification": 1,
+    "Non-shell and exchange common": 25
+  },
+  "fully_investable_verified": 0,
+  "no_price_or_liquidity_data": true,
+  "records": [
+    {
+      "accession": "0001666700-24-000013",
+      "cik": "0001666700",
+      "company": "DUPONT DE NEMOURS, INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-01 11:41:46",
+        "actual_filed": "2024-05-01",
+        "listing": {
+          "as_filed_company_name": "DUPONT DE NEMOURS, INC.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "DD"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-05-01",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 1,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1666700/000166670024000013/0001666700-24-000013-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0000950170-24-046457",
+      "cik": "0000717605",
+      "company": "HEXCEL CORP /DE/",
+      "cover_evidence": {
+        "accepted_et_second": "2024-04-22 16:30:30",
+        "actual_filed": "2024-04-22",
+        "listing": {
+          "as_filed_company_name": "Hexcel Corporation",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.01",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "HXL"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-04-22",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "up_sales__down_margin",
+      "position": 2,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/717605/000095017024046457/0000950170-24-046457-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001673985-24-000067",
+      "cik": "0001673985",
+      "company": "ADVANSIX INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-03 16:09:42",
+        "actual_filed": "2024-05-03",
+        "listing": {
+          "as_filed_company_name": "AdvanSix Inc.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "ASIX"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-05-03",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 3,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1673985/000167398524000067/0001673985-24-000067-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0000002969-24-000026",
+      "cik": "0000002969",
+      "company": "AIR PRODUCTS & CHEMICALS, INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-04-30 10:57:18",
+        "actual_filed": "2024-04-30",
+        "listing": {
+          "as_filed_company_name": "AIR PRODUCTS AND CHEMICALS, INC.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $1.00 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "APD"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-04-30",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 4,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/2969/000000296924000026/0000002969-24-000026-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001213900-24-042535",
+      "cik": "0001817232",
+      "company": "GLOBAL GAS CORP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-13 21:30:47",
+        "actual_filed": "2024-05-14",
+        "listing": {
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Class A common stock",
+              "securityexchangename": "The Nasdaq Stock Market LLC",
+              "tradingsymbol": "HGAS"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "reused_original_visible_checkbox",
+        "shell": "yes"
+      },
+      "filed_et": "2024-05-14",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 5,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "yes",
+      "source": "https://www.sec.gov/Archives/edgar/data/1817232/000121390024042535/0001213900-24-042535-index.html",
+      "structural": "Excluded: reported shell"
+    },
+    {
+      "accession": "0001708035-24-000083",
+      "cik": "0001708035",
+      "company": "ECOVYST INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-03 16:08:54",
+        "actual_filed": "2024-05-03",
+        "listing": {
+          "as_filed_company_name": "Ecovyst Inc.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common stock, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "ECVT"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-03",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__up_margin",
+      "position": 6,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1708035/000170803524000083/0001708035-24-000083-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001628280-24-020268",
+      "cik": "0000009326",
+      "company": "BALCHEM CORP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-03 16:03:00",
+        "actual_filed": "2024-05-03",
+        "listing": {
+          "as_filed_company_name": "Balchem Corp",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $.06-2/3 per share",
+              "securityexchangename": "The Nasdaq Stock Market LLC",
+              "tradingsymbol": "BCPC"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-03",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "up_sales__up_margin",
+      "position": 7,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/9326/000162828024020268/0001628280-24-020268-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001437749-24-016682",
+      "cik": "0000880242",
+      "company": "BIOLARGO, INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-14 16:51:44",
+        "actual_filed": "2024-05-14",
+        "listing": {
+          "as_filed_company_name": "BIOLARGO, INC.",
+          "common_equity_cover_rows": [],
+          "status": "cover_unresolved"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-14",
+      "liquidity": "Not verified",
+      "listing_checked": false,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 8,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/880242/000143774924016682/0001437749-24-016682-index.html",
+      "structural": "Needs cover verification"
+    },
+    {
+      "accession": "0001558370-24-007351",
+      "cik": "0000072162",
+      "company": "NL INDUSTRIES INC",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-08 16:20:38",
+        "actual_filed": "2024-05-08",
+        "listing": {
+          "as_filed_company_name": "NL INDUSTRIES, INC.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common stock",
+              "securityexchangename": "NYSE",
+              "tradingsymbol": "NL"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-08",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__down_margin",
+      "position": 9,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/72162/000155837024007351/0001558370-24-007351-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001493152-24-021436",
+      "cik": "0001324759",
+      "company": "HONG YUAN HOLDING GROUP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-28 06:11:25",
+        "actual_filed": "2024-05-28",
+        "listing": {
+          "as_filed_company_name": "HONG YUAN HOLDING GROUP",
+          "common_equity_cover_rows": [],
+          "status": "cover_unresolved"
+        },
+        "note": "dated_cover_flag",
+        "shell": "yes",
+        "structured_dei": [
+          true
+        ],
+        "visible_checkbox": [
+          true
+        ]
+      },
+      "filed_et": "2024-05-28",
+      "liquidity": "Not verified",
+      "listing_checked": false,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 10,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "yes",
+      "source": "https://www.sec.gov/Archives/edgar/data/1324759/000149315224021436/0001493152-24-021436-index.html",
+      "structural": "Excluded: reported shell"
+    },
+    {
+      "accession": "0000950170-24-054709",
+      "cik": "0001779020",
+      "company": "DANIMER SCIENTIFIC, INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-07 17:00:53",
+        "actual_filed": "2024-05-07",
+        "listing": {
+          "as_filed_company_name": "DANIMER SCIENTIFIC, INC.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Class A Common stock, $0.0001 par value per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "DNMR"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-07",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 11,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1779020/000095017024054709/0000950170-24-054709-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001122976-24-000033",
+      "cik": "0001122976",
+      "company": "AVIENT CORP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-07 13:01:03",
+        "actual_filed": "2024-05-07",
+        "listing": {
+          "as_filed_company_name": "AVIENT CORPORATION",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Shares, par value $.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "AVNT"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-05-07",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__up_margin",
+      "position": 12,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1122976/000112297624000033/0001122976-24-000033-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0000950170-24-055747",
+      "cik": "0001830033",
+      "company": "PURECYCLE TECHNOLOGIES, INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-08 16:26:19",
+        "actual_filed": "2024-05-08",
+        "listing": {
+          "as_filed_company_name": "PureCycle Technologies, Inc.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.001 per share",
+              "securityexchangename": "The Nasdaq Stock Market LLC",
+              "tradingsymbol": "PCT"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-08",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 13,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1830033/000095017024055747/0000950170-24-055747-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0000074303-24-000105",
+      "cik": "0000074303",
+      "company": "OLIN CORP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-04-26 12:59:39",
+        "actual_filed": "2024-04-26",
+        "listing": {
+          "as_filed_company_name": "Olin Corporation",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, $1.00 par value per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "OLN"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-04-26",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 14,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/74303/000007430324000105/0000074303-24-000105-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001096056-24-000027",
+      "cik": "0001096056",
+      "company": "LUXFER HOLDINGS PLC",
+      "cover_evidence": {
+        "accepted_et_second": "2024-04-30 16:32:17",
+        "actual_filed": "2024-04-30",
+        "listing": {
+          "as_filed_company_name": "Luxfer Holdings PLC",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Ordinary Shares, nominal value \u00a30.50 each",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "LXFR"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-04-30",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__down_margin",
+      "position": 15,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1096056/000109605624000027/0001096056-24-000027-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001213900-24-043781",
+      "cik": "0001831979",
+      "company": "GLOBAL PARTNER ACQUISITION CORP II",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-15 17:11:31",
+        "actual_filed": "2024-05-15",
+        "listing": {
+          "as_filed_company_name": "GLOBAL PARTNER ACQUISITION CORP II",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Class A ordinary shares",
+              "securityexchangename": "Nasdaq",
+              "tradingsymbol": "GPAC"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "yes",
+        "structured_dei": [
+          true
+        ],
+        "visible_checkbox": [
+          true
+        ]
+      },
+      "filed_et": "2024-05-15",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 16,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "yes",
+      "source": "https://www.sec.gov/Archives/edgar/data/1831979/000121390024043781/0001213900-24-043781-index.html",
+      "structural": "Excluded: reported shell"
+    },
+    {
+      "accession": "0001751788-24-000129",
+      "cik": "0001751788",
+      "company": "DOW INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-04-26 08:01:27",
+        "actual_filed": "2024-04-26",
+        "listing": {
+          "as_filed_company_name": null,
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "DOW"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-04-26",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 17,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1751788/000175178824000129/0001751788-24-000129-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001653477-24-000058",
+      "cik": "0001653477",
+      "company": "INGEVITY CORP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-02 16:16:54",
+        "actual_filed": "2024-05-02",
+        "listing": {
+          "as_filed_company_name": "INGEVITY CORPORATION",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock ($0.01 par value)",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "NGVT"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-05-02",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__down_margin",
+      "position": 18,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1653477/000165347724000058/0001653477-24-000058-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001530804-24-000025",
+      "cik": "0001530804",
+      "company": "TRONOX HOLDINGS PLC",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-02 09:15:54",
+        "actual_filed": "2024-05-02",
+        "listing": {
+          "as_filed_company_name": "TRONOX HOLDINGS PLC",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Ordinary Shares, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "TROX"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-02",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "up_sales__down_margin",
+      "position": 19,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1530804/000153080424000025/0001530804-24-000025-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0000950170-24-057487",
+      "cik": "0001054905",
+      "company": "INNOSPEC INC.",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-10 09:25:08",
+        "actual_filed": "2024-05-10",
+        "listing": {
+          "as_filed_company_name": "INNOSPEC INC.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common stock",
+              "securityexchangename": "NASDAQ",
+              "tradingsymbol": "IOSP"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-10",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__up_margin",
+      "position": 20,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1054905/000095017024057487/0000950170-24-057487-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001558370-24-007618",
+      "cik": "0000059255",
+      "company": "VALHI INC /DE/",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-09 16:15:48",
+        "actual_filed": "2024-05-09",
+        "listing": {
+          "as_filed_company_name": "VALHI, INC.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common stock",
+              "securityexchangename": "NYSE",
+              "tradingsymbol": "VHI"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-09",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 21,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/59255/000155837024007618/0001558370-24-007618-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001977303-24-000026",
+      "cik": "0001977303",
+      "company": "ARCADIUM LITHIUM PLC",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-10 17:10:10",
+        "actual_filed": "2024-05-10",
+        "listing": {
+          "as_filed_company_name": "ARCADIUM LITHIUM PLC",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Ordinary Shares, par value $1.00 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "ALTM"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-10",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "up_sales__down_margin",
+      "position": 22,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1977303/000197730324000026/0001977303-24-000026-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0000915389-24-000133",
+      "cik": "0000915389",
+      "company": "EASTMAN CHEMICAL CO",
+      "cover_evidence": {
+        "accepted_et_second": "2024-04-26 12:11:20",
+        "actual_filed": "2024-04-26",
+        "listing": {
+          "as_filed_company_name": "EASTMAN CHEMICAL CO",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "EMN"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-04-26",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__up_margin",
+      "position": 23,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/915389/000091538924000133/0000915389-24-000133-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001437749-24-014574",
+      "cik": "0001307954",
+      "company": "HUNTSMAN CORP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-03 12:28:22",
+        "actual_filed": "2024-05-03",
+        "listing": {
+          "as_filed_company_name": null,
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "HUN"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-05-03",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__down_margin",
+      "position": 24,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1307954/000143774924014574/0001437749-24-014574-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001558370-24-007569",
+      "cik": "0001519061",
+      "company": "TRINSEO PLC",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-09 15:05:27",
+        "actual_filed": "2024-05-09",
+        "listing": {
+          "as_filed_company_name": "Trinseo PLC",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Ordinary Shares, par value $0.01 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "TSE"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-09",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__up_margin",
+      "position": 25,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1519061/000155837024007569/0001558370-24-007569-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001558370-24-007346",
+      "cik": "0001257640",
+      "company": "KRONOS WORLDWIDE INC",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-08 16:15:50",
+        "actual_filed": "2024-05-08",
+        "listing": {
+          "as_filed_company_name": "KRONOS WORLDWIDE, INC.",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common stock",
+              "securityexchangename": "NYSE",
+              "tradingsymbol": "KRO"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-05-08",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "up_sales__up_margin",
+      "position": 26,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1257640/000155837024007346/0001558370-24-007346-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0000950170-24-050551",
+      "cik": "0001627223",
+      "company": "CHEMOURS CO",
+      "cover_evidence": {
+        "accepted_et_second": "2024-04-30 16:25:57",
+        "actual_filed": "2024-04-30",
+        "listing": {
+          "as_filed_company_name": "The Chemours Company",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock ($0.01 par value)",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "CC"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": [
+          false
+        ]
+      },
+      "filed_et": "2024-04-30",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__down_margin",
+      "position": 27,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1627223/000095017024050551/0000950170-24-050551-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001104659-24-063043",
+      "cik": "0001879814",
+      "company": "TLGY ACQUISITION CORP",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-17 16:30:41",
+        "actual_filed": "2024-05-17",
+        "listing": {
+          "as_filed_company_name": "TLGY Acquisition Corp",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Class A ordinary shares, par value $0.0001 per share",
+              "securityexchangename": "NASDAQ Stock Market LLC",
+              "tradingsymbol": "TLGY"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "yes",
+        "structured_dei": [
+          true
+        ],
+        "visible_checkbox": [
+          true
+        ]
+      },
+      "filed_et": "2024-05-17",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "unresolved_sales_margin",
+      "position": 28,
+      "positive_reported_sales": "Operations/R&D not established here",
+      "shell": "yes",
+      "source": "https://www.sec.gov/Archives/edgar/data/1879814/000110465924063043/0001104659-24-063043-index.html",
+      "structural": "Excluded: reported shell"
+    },
+    {
+      "accession": "0001628280-24-020037",
+      "cik": "0001012100",
+      "company": "SEALED AIR CORP/DE",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-02 16:35:48",
+        "actual_filed": "2024-05-02",
+        "listing": {
+          "as_filed_company_name": "SEALED AIR CORP/DE",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Common Stock, par value $0.10 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "SEE"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-05-02",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "down_sales__up_margin",
+      "position": 29,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1012100/000162828024020037/0001628280-24-020037-index.html",
+      "structural": "Non-shell and exchange common"
+    },
+    {
+      "accession": "0001880319-24-000045",
+      "cik": "0001880319",
+      "company": "PERIMETER SOLUTIONS, SA",
+      "cover_evidence": {
+        "accepted_et_second": "2024-05-09 09:03:09",
+        "actual_filed": "2024-05-09",
+        "listing": {
+          "as_filed_company_name": "PERIMETER SOLUTIONS, SA",
+          "common_equity_cover_rows": [
+            {
+              "security12btitle": "Ordinary Shares, nominal value $1.00 per share",
+              "securityexchangename": "New York Stock Exchange",
+              "tradingsymbol": "PRM"
+            }
+          ],
+          "status": "cover_common_major_us"
+        },
+        "note": "dated_cover_flag",
+        "shell": "no",
+        "structured_dei": [
+          false
+        ],
+        "visible_checkbox": []
+      },
+      "filed_et": "2024-05-09",
+      "liquidity": "Not verified",
+      "listing_checked": true,
+      "old_financial_flag": "up_sales__up_margin",
+      "position": 30,
+      "positive_reported_sales": "Positive reported sales",
+      "shell": "no",
+      "source": "https://www.sec.gov/Archives/edgar/data/1880319/000188031924000045/0001880319-24-000045-index.html",
+      "structural": "Non-shell and exchange common"
+    }
+  ],
+  "requests": 29,
+  "scope": "sealed_30_structural_cover_only",
+  "shell_counts": {
+    "no": 26,
+    "yes": 4
+  },
+  "stop": null
+}

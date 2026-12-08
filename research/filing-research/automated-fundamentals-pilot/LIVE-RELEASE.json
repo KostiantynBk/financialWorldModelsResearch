@@ -1,0 +1,34 @@
+{
+  "archive_cap": 201326592,
+  "archive_path": "/files/dera/data/financial-statement-data-sets/2024q2.zip",
+  "hashes": {
+    "LIVE-SCOPE.md": "74361762b42041a384211a527eb66a1e4be878c798bd72dda375d5a4241317bc",
+    "OFFLINE-AUDIT-v2.md": "322c9dc29748a1be9eeaf0371c3557d3b73ceb7d3b9c19d6ae2af6a95cae3a8f",
+    "PROTOCOL.md": "49a42f028c261a2fa494c014e3e84ec12761e3f2e085f344d186d0ae263a1b9c",
+    "SPEC.md": "076a834e398d2a9143fdd978844544aa128aef4898dc5d4bf16d9d588e250a31",
+    "check_original.py": "1fdcd3524412fa0c4870189fe96e45bee44eb8748b58bd89a9ff1e7a96bb7d49",
+    "extractor.py": "2a62be21fa6dc190874421e5b7839f6cd24136d97de55047c0f4ff527f252d6b",
+    "independent_bulk.py": "4055efd7649f496fe3480ad73c3d24ea431096868dd18cb19c8f77ccf776a046",
+    "run_verified.py": "f23998d4ef830000a6107243ebde2f1a39630fdf8947c7dbf68f98200635e86d",
+    "test_navigator.py": "94dac996eab051ba8a3f68ae8d61785f0a49da2f10fc086b60acdad8942727f8"
+  },
+  "host": "www.sec.gov",
+  "independent_navigator_tests": 11,
+  "label": "ONE_USE_SEC_Q2_2024",
+  "local_approval_message_ms": 1796573171208,
+  "max_gets": 7,
+  "no_returns_outcomes_training_git": true,
+  "offline_builder_tests": 23,
+  "original_cap": 33554432,
+  "original_positions": [
+    1,
+    6,
+    11,
+    16,
+    21,
+    26
+  ],
+  "retries": 0,
+  "user_agent_scope": "prior user-supplied contact; purpose-only; not stored",
+  "user_approval": "2026-12-06T16:06:11.508Z"
+}

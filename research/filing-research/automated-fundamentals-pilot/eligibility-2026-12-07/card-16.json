@@ -1,0 +1,37 @@
+{
+  "accession": "0001213900-24-043781",
+  "cik": "0001831979",
+  "company": "GLOBAL PARTNER ACQUISITION CORP II",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-15 17:11:31",
+    "actual_filed": "2024-05-15",
+    "listing": {
+      "as_filed_company_name": "GLOBAL PARTNER ACQUISITION CORP II",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Class A ordinary shares",
+          "securityexchangename": "Nasdaq",
+          "tradingsymbol": "GPAC"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "yes",
+    "structured_dei": [
+      true
+    ],
+    "visible_checkbox": [
+      true
+    ]
+  },
+  "filed_et": "2024-05-15",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "unresolved_sales_margin",
+  "position": 16,
+  "positive_reported_sales": "Operations/R&D not established here",
+  "shell": "yes",
+  "source": "https://www.sec.gov/Archives/edgar/data/1831979/000121390024043781/0001213900-24-043781-index.html",
+  "structural": "Excluded: reported shell"
+}

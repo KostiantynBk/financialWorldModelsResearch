@@ -1,0 +1,124 @@
+{
+  "complete_metric_match_positions": [
+    6,
+    26
+  ],
+  "conclusion": "All six offsets +6 to +29 seconds, consistent with nearest-minute rounding on these six, not universal proof. Do not use archive acceptance as exact or assume original acceptance equals public dissemination.",
+  "metric_counts": {
+    "bulk_unresolved": 6,
+    "values_and_dates_match": 12
+  },
+  "originals_checked": 6,
+  "spot_checks": [
+    {
+      "accession": "0001666700-24-000013",
+      "archive_accepted_raw": "2024-05-01 11:42:00.0",
+      "archive_minus_original_seconds": 14,
+      "as_filed_period_matches": true,
+      "bulk_missing_but_original_target_present": [],
+      "cover_common_major_us": true,
+      "day_level_cutoff_unchanged": true,
+      "metrics": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "bulk_unresolved",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_et_second": "2024-05-01 11:41:46",
+      "original_filed_date": "2024-05-01",
+      "original_matches_nearest_minute": true,
+      "position": 1
+    },
+    {
+      "accession": "0001708035-24-000083",
+      "archive_accepted_raw": "2024-05-03 16:09:00.0",
+      "archive_minus_original_seconds": 6,
+      "as_filed_period_matches": true,
+      "bulk_missing_but_original_target_present": [],
+      "cover_common_major_us": true,
+      "day_level_cutoff_unchanged": true,
+      "metrics": {
+        "gross_profit": "values_and_dates_match",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_et_second": "2024-05-03 16:08:54",
+      "original_filed_date": "2024-05-03",
+      "original_matches_nearest_minute": true,
+      "position": 6
+    },
+    {
+      "accession": "0000950170-24-054709",
+      "archive_accepted_raw": "2024-05-07 17:01:00.0",
+      "archive_minus_original_seconds": 7,
+      "as_filed_period_matches": true,
+      "bulk_missing_but_original_target_present": [],
+      "cover_common_major_us": true,
+      "day_level_cutoff_unchanged": true,
+      "metrics": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_et_second": "2024-05-07 17:00:53",
+      "original_filed_date": "2024-05-07",
+      "original_matches_nearest_minute": true,
+      "position": 11
+    },
+    {
+      "accession": "0001213900-24-043781",
+      "archive_accepted_raw": "2024-05-15 17:12:00.0",
+      "archive_minus_original_seconds": 29,
+      "as_filed_period_matches": true,
+      "bulk_missing_but_original_target_present": [],
+      "cover_common_major_us": true,
+      "day_level_cutoff_unchanged": true,
+      "metrics": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "bulk_unresolved"
+      },
+      "original_accepted_et_second": "2024-05-15 17:11:31",
+      "original_filed_date": "2024-05-15",
+      "original_matches_nearest_minute": true,
+      "position": 16
+    },
+    {
+      "accession": "0001558370-24-007618",
+      "archive_accepted_raw": "2024-05-09 16:16:00.0",
+      "archive_minus_original_seconds": 12,
+      "as_filed_period_matches": true,
+      "bulk_missing_but_original_target_present": [
+        "gross_profit"
+      ],
+      "cover_common_major_us": true,
+      "day_level_cutoff_unchanged": true,
+      "metrics": {
+        "gross_profit": "bulk_unresolved",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_et_second": "2024-05-09 16:15:48",
+      "original_filed_date": "2024-05-09",
+      "original_matches_nearest_minute": true,
+      "position": 21
+    },
+    {
+      "accession": "0001558370-24-007346",
+      "archive_accepted_raw": "2024-05-08 16:16:00.0",
+      "archive_minus_original_seconds": 10,
+      "as_filed_period_matches": true,
+      "bulk_missing_but_original_target_present": [],
+      "cover_common_major_us": true,
+      "day_level_cutoff_unchanged": true,
+      "metrics": {
+        "gross_profit": "values_and_dates_match",
+        "operating_cash_flow": "values_and_dates_match",
+        "sales": "values_and_dates_match"
+      },
+      "original_accepted_et_second": "2024-05-08 16:15:50",
+      "original_filed_date": "2024-05-08",
+      "original_matches_nearest_minute": true,
+      "position": 26
+    }
+  ]
+}

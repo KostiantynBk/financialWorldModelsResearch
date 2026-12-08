@@ -1,0 +1,35 @@
+{
+  "accession": "0001122976-24-000033",
+  "cik": "0001122976",
+  "company": "AVIENT CORP",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-07 13:01:03",
+    "actual_filed": "2024-05-07",
+    "listing": {
+      "as_filed_company_name": "AVIENT CORPORATION",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Common Shares, par value $.01 per share",
+          "securityexchangename": "New York Stock Exchange",
+          "tradingsymbol": "AVNT"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "no",
+    "structured_dei": [
+      false
+    ],
+    "visible_checkbox": []
+  },
+  "filed_et": "2024-05-07",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "down_sales__up_margin",
+  "position": 12,
+  "positive_reported_sales": "Positive reported sales",
+  "shell": "no",
+  "source": "https://www.sec.gov/Archives/edgar/data/1122976/000112297624000033/0001122976-24-000033-index.html",
+  "structural": "Non-shell and exchange common"
+}

@@ -1,0 +1,37 @@
+{
+  "accession": "0001104659-24-063043",
+  "cik": "0001879814",
+  "company": "TLGY ACQUISITION CORP",
+  "cover_evidence": {
+    "accepted_et_second": "2024-05-17 16:30:41",
+    "actual_filed": "2024-05-17",
+    "listing": {
+      "as_filed_company_name": "TLGY Acquisition Corp",
+      "common_equity_cover_rows": [
+        {
+          "security12btitle": "Class A ordinary shares, par value $0.0001 per share",
+          "securityexchangename": "NASDAQ Stock Market LLC",
+          "tradingsymbol": "TLGY"
+        }
+      ],
+      "status": "cover_common_major_us"
+    },
+    "note": "dated_cover_flag",
+    "shell": "yes",
+    "structured_dei": [
+      true
+    ],
+    "visible_checkbox": [
+      true
+    ]
+  },
+  "filed_et": "2024-05-17",
+  "liquidity": "Not verified",
+  "listing_checked": true,
+  "old_financial_flag": "unresolved_sales_margin",
+  "position": 28,
+  "positive_reported_sales": "Operations/R&D not established here",
+  "shell": "yes",
+  "source": "https://www.sec.gov/Archives/edgar/data/1879814/000110465924063043/0001104659-24-063043-index.html",
+  "structural": "Excluded: reported shell"
+}

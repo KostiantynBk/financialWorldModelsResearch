@@ -1,0 +1,53 @@
+{
+ "acceptance_vs_filed": {
+  "prior_day_after_hours_carryover": 9,
+  "same_day": 182
+ },
+ "decoded_bytes_total": 91241934,
+ "documents_by_disposition": {
+  "not_in_scope_type": 2161,
+  "screened": 255
+ },
+ "ex99_dateline_vs_filed": {
+  "dateline_after_filing": 2,
+  "dateline_precedes_filing": 14,
+  "no_dateline_found": 16,
+  "same_as_filed": 32
+ },
+ "fetched_ok": 191,
+ "flag_summary_sha256": "6411703a8a21500cccd0e3ca802c847dbac0eb9d0d07940541183923e1a604c4",
+ "flagged_accessions": 5,
+ "gets_attempted": 195,
+ "http_status_counts": {
+  "200": 195
+ },
+ "identity_mismatch_counts": {},
+ "identity_unknown_counts": {},
+ "index_eligible_rows": 197,
+ "parser_errors": [],
+ "screened_ex99": 64,
+ "screened_primary_8k": 191,
+ "unique_eligible_accessions": 195,
+ "unscanned_by_reason": {
+  "oversized": 4
+ },
+ "unscanned_rows": [
+  {
+   "accession": "0000216228-26-000085",
+   "reason": "oversized"
+  },
+  {
+   "accession": "0001193125-26-487364",
+   "reason": "oversized"
+  },
+  {
+   "accession": "0001477932-26-007410",
+   "reason": "oversized"
+  },
+  {
+   "accession": "0001997859-26-000106",
+   "reason": "oversized"
+  }
+ ],
+ "wire_bytes_total": 60985487
+}
