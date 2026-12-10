@@ -1,0 +1,722 @@
+[
+ {
+  "cik": "0000008504",
+  "company": "EnerJex Resources, Inc.  (UAVS)  (CIK 0000008504)",
+  "records": [
+   {
+    "doc_id": "0001144204-17-053330:tv477264_8k.htm",
+    "k": 0,
+    "file_date": "2017-10-20",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "The first shipment of our RX-60 system to Raven occurred in March 2016.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001144204-18-017647:tv489371_8k.htm",
+    "k": 0,
+    "file_date": "2018-03-29",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "The first shipment of our RX-60 system to Raven occurred in March 2016.",
+    "source": "pilot"
+   }
+  ]
+ },
+ {
+  "cik": "0000034088",
+  "company": "EXXON MOBIL CORP  (XOM)  (CIK 0000034088)",
+  "records": [
+   {
+    "doc_id": "0000950134-07-006488:d44325exv99.htm",
+    "k": 0,
+    "file_date": "2007-03-23",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "the first commercial production at Cold Lake began in 1985 with Phases 1 and 2.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0000074303",
+  "company": "OLIN CORP  (OLN)  (CIK 0000074303)",
+  "records": [
+   {
+    "doc_id": "0000074303-08-000059:keybancslides091108ver5.htm",
+    "k": 0,
+    "file_date": "2008-09-11",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "1909 introduces first commercial production of liquefied chlorine",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0000074303-08-000071:sidotislideoct2820087.htm",
+    "k": 0,
+    "file_date": "2008-10-27",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "1909 introduces first commercial production of liquefied chlorine",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0000074303-10-000011:bbtsidotislides0310.htm",
+    "k": 0,
+    "file_date": "2010-03-23",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "1909 introduces first commercial production of liquefied chlorine",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0000074303-10-000032:wellsslides061410.htm",
+    "k": 0,
+    "file_date": "2010-06-11",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "1909 introduces first commercial production of liquefied chlorine",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0000074303-10-000048:keybancslides0914102.htm",
+    "k": 0,
+    "file_date": "2010-09-13",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "1909 introduces first commercial production of liquefied chlorine",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0000074303-10-000074:citislidesrev2111810.htm",
+    "k": 0,
+    "file_date": "2010-11-17",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "1909 introduces first commercial production of liquefied chlorine",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0000074303-10-000076:citislides113010rev.htm",
+    "k": 0,
+    "file_date": "2010-11-29",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "1909 introduces first commercial production of liquefied chlorine",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0000217346",
+  "company": "TEXTRON INC  (TXT)  (CIK 0000217346)",
+  "records": [
+   {
+    "doc_id": "0000217346-08-000081:ninenineone.htm",
+    "k": 0,
+    "file_date": "2008-04-28",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "In 2007, Kautex announced that it has received the first production order for fuel systems using its new next generation fuel system manufacturing process",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0000802301",
+  "company": "SILICON GRAPHICS INC  (CIK 0000802301)",
+  "records": [
+   {
+    "doc_id": "0000950103-03-001568:jul2403_ex99-2.htm",
+    "k": 0,
+    "file_date": "2003-07-25",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "since its first shipment in February of this year",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0000855182",
+  "company": "IBIS TECHNOLOGY CORP  (CIK 0000855182)",
+  "records": [
+   {
+    "doc_id": "0001157523-05-001786:a4829179ex991.txt",
+    "k": 0,
+    "file_date": "2005-02-23",
+    "event_type": "first_order_new_market",
+    "timing_evidence": "Early in 2004, we received our first order from a silicon wafer manufacturer for an i2000 implanter.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0000918160",
+  "company": "AK STEEL HOLDING CORP  (CIK 0000918160)",
+  "records": [
+   {
+    "doc_id": "0000918160-16-000101:aksteelpresentationdeuts.htm",
+    "k": 0,
+    "file_date": "2016-06-09",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "Shipped first order of electrical steel to Westinghouse in 1903",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0000937814",
+  "company": "TECHNOLOGY VISIONS GROUP INC  (CIK 0000937814)",
+  "records": [
+   {
+    "doc_id": "0001019687-05-002328:tvgi_8kex99-1.txt",
+    "k": 0,
+    "file_date": "2005-08-19",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "In February the first lots of product were produced and in March the first purchase orders from customers in the US and Europe were filled.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001014653",
+  "company": "PROFILE TECHNOLOGIES INC  (CIK 0001014653)",
+  "records": [
+   {
+    "doc_id": "0000950132-01-500147:d8k.txt",
+    "k": 0,
+    "file_date": "2001-04-20",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "In the summer of 1998, the Company completed its first commercial contract on the North Slope of Alaska, testing approximately 100 road and caribou crossings",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001034670",
+  "company": "AUTOLIV INC  (ALV, ALIV)  (CIK 0001034670)",
+  "records": [
+   {
+    "doc_id": "0001193125-13-033965:d476777dex992.htm",
+    "k": 0,
+    "file_date": "2013-02-01",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "also taken our first order in domain controller, already announced last year.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001043186",
+  "company": "AMERICAN ACCESS TECHNOLOGIES INC  (SLNG)  (CIK 0001043186)",
+  "records": [
+   {
+    "doc_id": "0001193125-04-099359:dex991.htm",
+    "k": 0,
+    "file_date": "2004-06-07",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "represented by our association with the alarm unit since the first order in 2000.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001120817",
+  "company": "INTRAOP MEDICAL CORP  (CIK 0001120817)",
+  "records": [
+   {
+    "doc_id": "0001157523-05-004833:a4890775ex991.txt",
+    "k": 0,
+    "file_date": "2005-05-17",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "Units 7 1 2 2 First Shipment: 1998 $ Thousands Revenue $5,456 $1,367 $1,993 $2,361",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001130452",
+  "company": "CINGULAR WIRELESS LLC  (CIK 0001130452)",
+  "records": [
+   {
+    "doc_id": "0000950144-04-004131:g88582exv99w1.htm",
+    "k": 0,
+    "file_date": "2004-04-20",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "Cingular has launched the world\u2019s first commercial deployment of wireless services using Enhanced Data rates for GSM Evolution (EDGE) technology.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0000950144-04-009879:g91329exv99w1.htm",
+    "k": 0,
+    "file_date": "2004-10-21",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "It also launched the world\u2019s first commercial deployment of wireless services using Enhanced Data rates for GSM Evolution (EDGE) technology.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001137469",
+  "company": "NOVA BIOSOURCE FUELS, INC.  (CIK 0001137469)",
+  "records": [
+   {
+    "doc_id": "0001104659-07-062960:a07-22106_1ex99d1.htm",
+    "k": 0,
+    "file_date": "2007-08-16",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "Nova commenced construction in March 2006 and the refinery has since produced in excess of 4 million gallons of high quality",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001320691",
+  "company": "JINHAO MOTOR Co  (CIK 0001320691)",
+  "records": [
+   {
+    "doc_id": "0001204459-10-001879:f8k.htm",
+    "k": 0,
+    "file_date": "2010-08-12",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "We have launched a production line and delivered our first order in October 2009.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001204459-10-001879:f8k.htm",
+    "k": 1,
+    "file_date": "2010-08-12",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "we have launched our electric vehicle production line and delivered our first order in October 2009.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001204459-10-002283:exhibit99-1.htm",
+    "k": 0,
+    "file_date": "2010-09-24",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "we have launched our electric vehicle production line and delivered our first order in October 2009.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001342958",
+  "company": "DIGITAL ALLY INC  (DGLY)  (CIK 0001342958)",
+  "records": [
+   {
+    "doc_id": "0001193125-08-083437:dex991.htm",
+    "k": 0,
+    "file_date": "2008-04-17",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "that placed its first order with Digital Ally in the second half of 2007.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001351197",
+  "company": "ARTES MEDICAL INC  (CIK 0001351197)",
+  "records": [
+   {
+    "doc_id": "0000936392-07-000868:a35591exv99w1.htm",
+    "k": 0,
+    "file_date": "2007-11-13",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "who placed their first order in the Company\u2019s first month of launch, February 2007, 85% of these physicians have reordered.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001365022",
+  "company": "Vampt America, Inc.  (CIK 0001365022)",
+  "records": [
+   {
+    "doc_id": "0001493152-12-001197:form8ka.htm",
+    "k": 0,
+    "file_date": "2012-09-04",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "There were a number of distributors ordering the first production run to receive product and launch the brand, and the company launched the Vampt product in a number of new markets in Q1 2011",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001420520",
+  "company": "Atomera Inc  (ATOM)  (CIK 0001420520)",
+  "records": [
+   {
+    "doc_id": "0001683168-24-002701:atomera_9901.htm",
+    "k": 0,
+    "file_date": "2024-04-25",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "As our first commercial customer continues on the path to production, we have been more active on license agreements with other customers than at any time in our history",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001437491",
+  "company": "Magnolia Solar Corp  (ROII)  (CIK 0001437491)",
+  "records": [
+   {
+    "doc_id": "0001013762-12-000625:ex991.htm",
+    "k": 0,
+    "file_date": "2012-03-30",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "This work successfully transitioned from the first phase to the next phase and the work on this contract is ongoing at present",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001454124",
+  "company": "5Barz International, Inc.  (CIK 0001454124)",
+  "records": [
+   {
+    "doc_id": "0001300964-11-000007:form8-k.htm",
+    "k": 0,
+    "file_date": "2011-01-11",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "July 2009: First Production Run and FCC Certification of 5BARz Road Warrior",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001017386-16-000470:exhibit_99-1.htm",
+    "k": 0,
+    "file_date": "2016-07-07",
+    "event_type": "first_order_new_market",
+    "timing_evidence": "In Q1 2016, 5BARz India received an initial purchase order for the 5barz network extender from a tier-one telecommunications company in India",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001468748",
+  "company": "Kodiak Sciences Inc.  (KOD)  (CIK 0001468748)",
+  "records": [
+   {
+    "doc_id": "0000950170-24-037608:kod-ex99_1.htm",
+    "k": 0,
+    "file_date": "2024-03-28",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "we released our first commercial scale cGMP batch of tarcocimab in July 2023",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001497632",
+  "company": "Green Automotive Co  (CIK 0001497632)",
+  "records": [
+   {
+    "doc_id": "0001515971-13-000015:exhibit994.htm",
+    "k": 0,
+    "file_date": "2013-01-15",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "On October 20, 2010, the Company received its first order for a zero emission fully electric Range Rover.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001515971-13-000015:exhibit995.htm",
+    "k": 0,
+    "file_date": "2013-01-15",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "On October 20, 2010, the Company received its first order for a zero emission fully electric Range Rover.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001515971-13-000471:exhibit994.htm",
+    "k": 0,
+    "file_date": "2013-10-18",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "On October 20, 2010, the Company received its first order for a zero emission fully electric Range Rover.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001515971-13-000471:exhibit995.htm",
+    "k": 0,
+    "file_date": "2013-10-18",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "On October 20, 2010, the Company received its first order for a zero emission fully electric Range Rover.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001522216",
+  "company": "BioPharma Manufacturing Solutions Inc.  (CIK 0001522216)",
+  "records": [
+   {
+    "doc_id": "0001144204-13-061126:v360165_8ka.htm",
+    "k": 0,
+    "file_date": "2013-11-13",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "having already successfully completed work on its first contracts for the client in the fourth quarter of 2012",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001144204-13-061126:v360165_8ka.htm",
+    "k": 1,
+    "file_date": "2013-11-13",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "having already successfully completed work on its first contracts for the client in the fourth quarter of 2012",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001144204-14-022161:v374314_8ka.htm",
+    "k": 0,
+    "file_date": "2014-04-11",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "having already successfully completed work on its first contracts for the client in the fourth quarter of 2012",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001144204-14-022161:v374314_8ka.htm",
+    "k": 1,
+    "file_date": "2014-04-11",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "having already successfully completed work on its first contracts for the client in the fourth quarter of 2012",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001144204-14-035362:v379794_8ka.htm",
+    "k": 0,
+    "file_date": "2014-06-03",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "having already successfully completed work on its first contracts for the client in the fourth quarter of 2012",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001549848",
+  "company": "Hi-Crush Partners LP  (CIK 0001549848)",
+  "records": [
+   {
+    "doc_id": "0001549848-14-000068:exhibit991-auditedfs2013xr.htm",
+    "k": 0,
+    "file_date": "2014-08-11",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "Our first shipment of frac sand to a customer from our Wyeville facility occurred on July 21, 2011.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001549848-14-000068:exhibit991-auditedfs2013xr.htm",
+    "k": 1,
+    "file_date": "2014-08-11",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "Our first shipment of frac sand to a customer from our Augusta facility occurred on July 31, 2012.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001566826",
+  "company": "Nxt-ID, Inc.  (LGMK)  (CIK 0001566826)",
+  "records": [
+   {
+    "doc_id": "0001213900-17-008309:f8k080317ex99i_nxtidinc.htm",
+    "k": 0,
+    "file_date": "2017-08-08",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "we have shipped to them since inception and which was November of 2016 to the end of June approximately 80,000 to 90,000 units",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001567892",
+  "company": "Mallinckrodt plc  (CIK 0001567892)",
+  "records": [
+   {
+    "doc_id": "0001104659-23-094396:tm2324332d1_ex99-2.htm",
+    "k": 0,
+    "file_date": "2023-08-23",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "On September 14, 2022, the Company announced the FDA had approved Terlivaz for injection and during the fourth quarter of fiscal 2022, released its first commercial shipment of the product.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001104659-23-094396:tm2324332d1_ex99-2.htm",
+    "k": 1,
+    "file_date": "2023-08-23",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "During the first quarter of fiscal 2022, the Company released its first commercial shipment of StrataGraft.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001104659-23-094396:tm2324332d1_ex99-2.htm",
+    "k": 2,
+    "file_date": "2023-08-23",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "On September 14, 2022, the FDA approved Terlivaz for injection and during the fourth quarter of fiscal 2022, we released our first commercial shipment of the product.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001104659-23-102667:tm2326426d1_ex99-1.htm",
+    "k": 0,
+    "file_date": "2023-09-21",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "During Q1 FY 2022, the Group released its first commercial shipment of StrataGraft.",
+    "source": "ext"
+   },
+   {
+    "doc_id": "0001104659-23-102667:tm2326426d1_ex99-1.htm",
+    "k": 1,
+    "file_date": "2023-09-21",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "On 14 September 2022, the FDA approved Terlivaz for injection and the Group released the first shipment of the product in Q4 2022.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001627223",
+  "company": "Chemours Co  (CC)  (CIK 0001627223)",
+  "records": [
+   {
+    "doc_id": "0001193125-15-227145:d944143dex991.htm",
+    "k": 0,
+    "file_date": "2015-06-18",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "2011 \u2013 First commercial shipment Opteon \u00ae refrigerant",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0001816613",
+  "company": "Markforged Holding Corp  (MKFG, MKFGW)  (CIK 0001816613)",
+  "records": [
+   {
+    "doc_id": "0000950170-24-123428:mkfg-ex99_1.htm",
+    "k": 0,
+    "file_date": "2024-11-07",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "Following the first shipment in Q2, Markforged saw continued traction for its PX100 metal binder jetting system by shipping a second system in Q3.",
+    "source": "ext"
+   }
+  ]
+ },
+ {
+  "cik": "0000088205",
+  "company": "SPX CORP  (SPXC)  (CIK 0000088205)",
+  "records": [
+   {
+    "doc_id": "0001104659-18-010521:a18-6398_1ex99d1.htm",
+    "k": 0,
+    "file_date": "2018-02-20",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "Awarded first order in Q4 2016",
+    "source": "pilot"
+   },
+   {
+    "doc_id": "0001104659-18-039742:a18-15276_1ex99d1.htm",
+    "k": 0,
+    "file_date": "2018-06-13",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "Launched in Q4 2016 High efficiency, low height fluid cooler Awarded first order in Q4 2016",
+    "source": "pilot"
+   },
+   {
+    "doc_id": "0001104659-18-044444:a18-16507_1ex99d1.htm",
+    "k": 0,
+    "file_date": "2018-07-10",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "Awarded first order in Q4 2016",
+    "source": "pilot"
+   },
+   {
+    "doc_id": "0001104659-19-012740:a19-5794_1ex99d1.htm",
+    "k": 0,
+    "file_date": "2019-03-05",
+    "event_type": "first_order_new_product",
+    "timing_evidence": "Marley LW Fluid Cooler Launched in Q4 2016 High efficiency, low height fluid cooler Awarded first order in Q4 2016",
+    "source": "pilot"
+   }
+  ]
+ },
+ {
+  "cik": "0000827876",
+  "company": "CLEANSPARK, INC.  (CLSK)  (CIK 0000827876)",
+  "records": [
+   {
+    "doc_id": "0001663577-18-000547:ex99_2.htm",
+    "k": 0,
+    "file_date": "2018-12-10",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "Multi - year relationship First order 6/2016 $5mm annualized sales",
+    "source": "pilot"
+   }
+  ]
+ },
+ {
+  "cik": "0001399352",
+  "company": "COOL TECHNOLOGIES, INC.  (WARM)  (CIK 0001399352)",
+  "records": [
+   {
+    "doc_id": "0001477932-19-006171:cool_ex991.htm",
+    "k": 0,
+    "file_date": "2019-11-06",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "On June 6, 2019, we issued a press release entitled \u201cCool Technologies Announces Initial Purchase Order to Launch Joint Venture with Turkish Multi-National BelirtiTech.\u201d",
+    "source": "pilot"
+   }
+  ]
+ },
+ {
+  "cik": "0001575793",
+  "company": "Energous Corp  (WATT)  (CIK 0001575793)",
+  "records": [
+   {
+    "doc_id": "0001193125-22-147526:d359142dex991.htm",
+    "k": 0,
+    "file_date": "2022-05-11",
+    "event_type": "first_commercial_deployment_or_delivery",
+    "timing_evidence": "delivered our first shipment of 1W WattUp PowerBridge transmitters in the 2021 fourth quarter",
+    "source": "pilot"
+   }
+  ]
+ },
+ {
+  "cik": "0001711279",
+  "company": "Krystal Biotech, Inc.  (KRYS)  (CIK 0001711279)",
+  "records": [
+   {
+    "doc_id": "0001193125-20-068325:d892395dex991.htm",
+    "k": 0,
+    "file_date": "2020-03-10",
+    "event_type": "first_production_scale_run",
+    "timing_evidence": "In January 2019, we completed the construction of our first commercial scale cGMP-compliant manufacturing facility, ANCORIS",
+    "source": "pilot"
+   }
+  ]
+ },
+ {
+  "cik": "0001737927",
+  "company": "Canopy Growth Corp  (CGC)  (CIK 0001737927)",
+  "records": [
+   {
+    "doc_id": "0001193125-20-191147:d69232dex992.htm",
+    "k": 0,
+    "file_date": "2020-07-10",
+    "event_type": "first_order_new_market",
+    "timing_evidence": "The first shipment of medical cannabis oil was received in Australia in April 2019, and Spectrum Therapeutics began selling to medical cannabis patients in May 2019.",
+    "source": "pilot"
+   },
+   {
+    "doc_id": "0001193125-20-191147:d69232dex996.htm",
+    "k": 0,
+    "file_date": "2020-07-10",
+    "event_type": "first_order_new_market",
+    "timing_evidence": "The first shipment of medical cannabis oil was received in Australia in April 2019, and Spectrum Therapeutics began selling to medical cannabis patients in May 2019.",
+    "source": "pilot"
+   }
+  ]
+ },
+ {
+  "cik": "0001820630",
+  "company": "Proterra Inc  (CIK 0001820630)",
+  "records": [
+   {
+    "doc_id": "0001628280-21-022820:a2021q3exhibit991.htm",
+    "k": 0,
+    "file_date": "2021-11-10",
+    "event_type": "first_order_new_customer",
+    "timing_evidence": "following its first order for 33 in 2019",
+    "source": "pilot"
+   }
+  ]
+ }
+]

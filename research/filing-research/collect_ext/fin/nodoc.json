@@ -1,0 +1,218 @@
+[
+ {
+  "doc_id": "0001157523-04-000388:a4554180ex991.txt",
+  "cik": "0000319191",
+  "event_date": "2004-01-21",
+  "name": "XICOR INC",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2003-03-28",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/319191/000089161803001525/f88767e10vk.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/319191/000089161803001525/0000891618-03-001525.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0000891092-04-005198:e19513ex99-1.txt",
+  "cik": "0001083132",
+  "event_date": "2004-10-28",
+  "name": "IMMUNICON CORP",
+  "reason": "no statement windows",
+  "form": "10-Q",
+  "filed": "2004-08-11",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1083132/000110465904023830/a04-9212_110q.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1083132/000110465904023830/0001104659-04-023830.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001144204-06-034295:v050640_ex99-2.htm",
+  "cik": "0001004673",
+  "event_date": "2006-08-17",
+  "name": "VENDINGDATA CORP",
+  "reason": "no statement windows",
+  "form": "10KSB",
+  "filed": "2006-03-31",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1004673/000114420406012567/v039108_10ksb.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1004673/000114420406012567/0001144204-06-012567.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0000907152-07-000005:srti2007q1earningsrls.htm",
+  "cik": "0000907152",
+  "event_date": "2007-05-04",
+  "name": "SUNRISE TELECOM INC",
+  "reason": "no annual report <=550d or quarterly <=200d on/before event"
+ },
+ {
+  "doc_id": "0001144204-07-025322:v075148_ex99-1.htm",
+  "cik": "0000817129",
+  "event_date": "2007-05-15",
+  "name": "TELESTONE TECHNOLOGIES CORP",
+  "reason": "no statement windows",
+  "form": "10KSB",
+  "filed": "2007-03-30",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/817129/000114420407015527/v069823_10ksb.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/817129/000114420407015527/0001144204-07-015527.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001104659-07-077324:a07-27569_1ex99d1.htm",
+  "cik": "0001011509",
+  "event_date": "2007-10-26",
+  "name": "APEX SILVER MINES LTD",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2007-04-03",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1011509/000110465907025095/a07-5766_210k.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1011509/000110465907025095/0001104659-07-025095.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001213900-18-012379:f8k090618ex99-1_mysize.htm",
+  "cik": "0001211805",
+  "event_date": "2018-09-11",
+  "name": "My Size, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2018-03-21",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1211805/000121390018003274/f10k2017_mysizeinc.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1211805/000121390018003274/0001213900-18-003274.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001213900-21-050061:ea147923-8k_electriclast.htm",
+  "cik": "0001784168",
+  "event_date": "2021-09-27",
+  "name": "Electric Last Mile Solutions, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2021-03-31",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1784168/000121390021019197/f10k2020_forummerger3.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1784168/000121390021019197/0001213900-21-019197.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001193125-21-359139:d236890dex992.htm",
+  "cik": "0001874178",
+  "event_date": "2021-12-16",
+  "name": "Rivian Automotive, Inc. / DE",
+  "reason": "no annual report <=550d or quarterly <=200d on/before event"
+ },
+ {
+  "doc_id": "0001628280-22-003832:gwh_exhibit991.htm",
+  "cik": "0001819438",
+  "event_date": "2022-02-24",
+  "name": "ESS Tech, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2021-03-31",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1819438/000156459021017079/stwou-10k_20201231.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1819438/000156459021017079/0001564590-21-017079.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001193125-22-208988:d333591d8k.htm",
+  "cik": "0001822691",
+  "event_date": "2022-08-01",
+  "name": "GreenLight Biosciences Holdings, PBC",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2022-03-31",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1822691/000119312522092115/d52751d10k.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1822691/000119312522092115/0001193125-22-092115.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001802457-23-000088:originmaterialsearningsrel.htm",
+  "cik": "0001802457",
+  "event_date": "2023-08-09",
+  "name": "Origin Materials, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2023-02-23",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1802457/000180245723000018/orgn-20221231.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1802457/000180245723000018/0001802457-23-000018.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001628280-23-038043:a3q23lnzaearningsrelease.htm",
+  "cik": "0001843724",
+  "event_date": "2023-11-09",
+  "name": "LanzaTech Global, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2023-03-29",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1843724/000162828023009618/amci-20221231.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1843724/000162828023009618/0001628280-23-009618.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001193125-24-063739:d808872dex991.htm",
+  "cik": "0001996810",
+  "event_date": "2024-03-08",
+  "name": "GE Vernova LLC",
+  "reason": "no annual report <=550d or quarterly <=200d on/before event"
+ },
+ {
+  "doc_id": "0000950170-24-041631:buru-ex99_1.htm",
+  "cik": "0001814215",
+  "event_date": "2024-04-04",
+  "name": "Nuburu, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2023-03-31",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1814215/000095017023011357/buru-20221231.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1814215/000095017023011357/0000950170-23-011357.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0001193125-24-135260:d838072dex992.htm",
+  "cik": "0001832038",
+  "event_date": "2024-05-09",
+  "name": "Invivyd, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2024-03-28",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1832038/000095017024037610/ivvd-20231231.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1832038/000095017024037610/0000950170-24-037610.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0000950170-24-116656:qs-ex99_1.htm",
+  "cik": "0001811414",
+  "event_date": "2024-10-23",
+  "name": "QuantumScape Corp",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2024-02-27",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1811414/000095017024021100/qs-20231231.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1811414/000095017024021100/0000950170-24-021100.txt -> 1 windows"
+  ]
+ },
+ {
+  "doc_id": "0000950170-24-129737:feam-ex99_1.htm",
+  "cik": "0001888654",
+  "event_date": "2024-11-21",
+  "name": "5E Advanced Materials, Inc.",
+  "reason": "no statement windows",
+  "form": "10-K",
+  "filed": "2024-09-09",
+  "tried": [
+   "https://www.sec.gov/Archives/edgar/data/1888654/000095017024104782/feam-20240630.htm -> 1 windows",
+   "https://www.sec.gov/Archives/edgar/data/1888654/000095017024104782/0000950170-24-104782.txt -> 1 windows"
+  ]
+ }
+]

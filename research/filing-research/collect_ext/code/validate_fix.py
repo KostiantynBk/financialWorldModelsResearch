@@ -55,3 +55,15 @@ for e in errs[:40]:
     print(" ", e)
 if missing:
     print("  first missing:", missing[:8])
+if missing and "--missing" in sys.argv:
+    lines = txt.split("\n")
+    pos, doc = {}, None
+    for i, l in enumerate(lines, 1):
+        if l.startswith("=== DOC "):
+            doc = l.split()[2]
+        m2 = re.match(r"^--- match k=(\d+)", l)
+        if m2:
+            pos[(doc, int(m2.group(1)))] = i
+    print("  ALL MISSING (doc_id, k, line in batches/fix%s.txt):" % N)
+    for k in sorted(missing, key=lambda x: pos.get(x, 0)):
+        print("   ", k[0], k[1], "line", pos.get(k))
