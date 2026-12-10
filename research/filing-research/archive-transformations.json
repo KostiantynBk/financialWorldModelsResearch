@@ -52,12 +52,12 @@
     "archive_sha256": "25c9aa5bf7106259d0975b0963df73f2b67a8cbb879ff6c5dd05ed69b2d6302c"
   },
   "collect_ext/out/snippets-index.jsonl": {
-    "source_sha256": "e3181997af7dbdb87be364ad8e206fdd86a6a71cce2eff764e366f22310cd174",
-    "archive_sha256": "de2f65982fd55a8d35ce79d4a11aae910452c4856a55b3d018899ad333d0618b"
+    "source_sha256": "57a7576d2f50eb309aec428ed08dbf88dc95849b2e2f60a2e3a205b295d10453",
+    "archive_sha256": "0f597c3fc241d251a31b79554910c6eea17bfc9d889b51d5f873a6d30b38cd44"
   },
   "collect_ext/out/candidates-index.jsonl": {
-    "source_sha256": "f5173b0f18988c7ba6b7321168e584b2ff1d86eace191a1f4f7a0ec8755a347f",
-    "archive_sha256": "7ec0541a6ee52085737aa07c497a548ce4ea06ae87feaf8c344c40b482d3bec7"
+    "source_sha256": "f4a883a40a574a079c989cb354d09ebd712bfa27d151e178cbcbb6596955315f",
+    "archive_sha256": "68b14f280b8cfb9d9d9625b585bf3f3069d2b9cf04c6acd215c90332df7392f5"
   },
   "early-milestone-data-feasibility.md": {
     "source_sha256": "2d3dda3838d0503335f758f03d24d77cb7e2f6b4e5143a3fe7b9e0ce0fdb08ba",
@@ -142,5 +142,25 @@
   "collect/out/register.json": {
     "source_sha256": "9f278cfa9ddfc88d0e8c7aa8bff3159465bb13a43dd1ea1faa049e62dc6d60b1",
     "archive_sha256": "5bfca5612b943650db8a83166570ac76a061b4485ffe76ab4064eb1a0243fb7b"
+  },
+  "collect_ext/out/register_combined.json": {
+    "source_sha256": "54f10dae383b1e18ef50c84244060de708718c182f258697b03404d3686dd790",
+    "archive_sha256": "27d178d510e7f20ac75a464ebab1d8cf9cf4fdeeb89864f161d541daf403925a"
+  },
+  "collect_ext/AUDIT_CLASSIFY_PROMPT.md": {
+    "source_sha256": "6adb3d488ea33c5220111950cfbee3be53f7cfb8f2165f79179c41b3b0d9a09a",
+    "archive_sha256": "1b879fb9d8db1dd91d179695740d40c2712fb90acc56b9552b1e500dde463c38"
+  },
+  "collect_ext/AUDIT_FIN_PROMPT.md": {
+    "source_sha256": "7fa500c0b6c4c9d2b85ab3cfbd961320a58294c998d58939eb9abb11e77ef51b",
+    "archive_sha256": "6a9cfa42d8e57478da6ff5a077db6d2410966bc54af41b9ee6e0ddd89d2f0388"
+  },
+  "collect_ext/AUDIT_GATES_PROMPT.md": {
+    "source_sha256": "70ba047c3ac6a41cf6d74fff6960603cabe5e1870a3aaf8165a8333400eef5a7",
+    "archive_sha256": "f519a91b2fc3e32a116093960f2320bb94974ab103baa1d0389a7aa61fd9a6d8"
+  },
+  "collect_ext/FIN_PROMPT.md": {
+    "source_sha256": "dd7a9a5d5fde13a48098951a68946fdc436930f9b50ad9565fa51adf2b4c9e7a",
+    "archive_sha256": "1c5e08a723118053c2e70df8c2214d3ca45351f7259a51bd0af773c0cc9a2abf"
   }
 }

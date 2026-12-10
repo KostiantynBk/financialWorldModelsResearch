@@ -1,0 +1,467 @@
+{
+ "seed": 202612091,
+ "items": [
+  {
+   "gid": "GATE-01",
+   "period": "P1_2001-09",
+   "case_id": "XC-0092",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "periodic_body_10-K_2004-12-13",
+   "symbol_asof": null,
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "3674",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0000004127-04-000082",
+    "form": "10-K",
+    "filingDate": "2004-12-13"
+   }
+  },
+  {
+   "gid": "GATE-02",
+   "period": "P3_2023-24",
+   "case_id": "XC-0650",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "ixbrl",
+   "symbol_asof": "GOEV",
+   "shell_asof": false,
+   "shell_src": "ixbrl",
+   "sic": "3714",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001628280-23-009932",
+    "form": "10-K",
+    "filingDate": "2023-03-30"
+   }
+  },
+  {
+   "gid": "GATE-03",
+   "period": "P3_2023-24",
+   "case_id": "XC-0657",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "ixbrl",
+   "symbol_asof": "VFF",
+   "shell_asof": false,
+   "shell_src": "ixbrl",
+   "sic": "0100",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0000950170-23-020077",
+    "form": "10-Q",
+    "filingDate": "2023-05-10"
+   }
+  },
+  {
+   "gid": "GATE-04",
+   "period": "P2_2010-17",
+   "case_id": "XC-0462",
+   "exchange_asof": "OTC",
+   "exchange_src": "periodic_body_10-K_2016-03-29",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "cover_text",
+   "sic": "5900",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": null,
+    "operating_sic": true
+   },
+   "admitted": false,
+   "periodic_asof": {
+    "accessionNumber": "0001477932-16-009227",
+    "form": "10-K",
+    "filingDate": "2016-03-29"
+   }
+  },
+  {
+   "gid": "GATE-05",
+   "period": "P3_2023-24",
+   "case_id": "XC-0667",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "ixbrl",
+   "symbol_asof": "PLL",
+   "shell_asof": false,
+   "shell_src": "ixbrl",
+   "sic": "1400",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001728205-23-000052",
+    "form": "10-Q",
+    "filingDate": "2023-08-08"
+   }
+  },
+  {
+   "gid": "GATE-06",
+   "period": "P1_2001-09",
+   "case_id": "XC-0205",
+   "exchange_asof": "OTC",
+   "exchange_src": "periodic_body_10-K_2007-04-02",
+   "symbol_asof": null,
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "3661",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": null,
+    "operating_sic": true
+   },
+   "admitted": false,
+   "periodic_asof": {
+    "accessionNumber": "0001144204-07-045085",
+    "form": "10-Q",
+    "filingDate": "2007-08-20"
+   }
+  },
+  {
+   "gid": "GATE-07",
+   "period": "P2_2010-17",
+   "case_id": "XC-0359",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "10k_cover_text_2011-08-08",
+   "symbol_asof": null,
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "2834",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001437749-11-007367",
+    "form": "10-Q",
+    "filingDate": "2011-10-05"
+   }
+  },
+  {
+   "gid": "GATE-08",
+   "period": "P2_2010-17",
+   "case_id": "XC-0426",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "10k_cover_text_2014-03-28",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "cover_text",
+   "sic": "3674",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001144204-14-049353",
+    "form": "10-Q",
+    "filingDate": "2014-08-13"
+   }
+  },
+  {
+   "gid": "GATE-09",
+   "period": "P3_2023-24",
+   "case_id": "XC-0702",
+   "exchange_asof": "none",
+   "exchange_src": "8k_cover_text_none",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "ixbrl",
+   "sic": "3841",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": false,
+    "operating_sic": true
+   },
+   "admitted": false,
+   "periodic_asof": {
+    "accessionNumber": "0001213900-24-043430",
+    "form": "10-Q",
+    "filingDate": "2024-05-15"
+   }
+  },
+  {
+   "gid": "GATE-10",
+   "period": "P2_2010-17",
+   "case_id": "XC-0312",
+   "exchange_asof": "NYSE American",
+   "exchange_src": "10k_cover_text_2010-03-26",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "cover_text",
+   "sic": "3670",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0000950123-10-050376",
+    "form": "10-Q",
+    "filingDate": "2010-05-17"
+   }
+  },
+  {
+   "gid": "GATE-11",
+   "period": "P2_2010-17",
+   "case_id": "XC-0422",
+   "exchange_asof": "OTC",
+   "exchange_src": "periodic_body_10-K_2013-10-15",
+   "symbol_asof": null,
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "3690",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": null,
+    "operating_sic": true
+   },
+   "admitted": false,
+   "periodic_asof": {
+    "accessionNumber": "0001144204-14-031404",
+    "form": "10-Q",
+    "filingDate": "2014-05-15"
+   }
+  },
+  {
+   "gid": "GATE-12",
+   "period": "P1_2001-09",
+   "case_id": "XC-0290",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "periodic_body_10-K_2009-03-24",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "cover_text",
+   "sic": "3842",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001144204-09-056574",
+    "form": "10-Q",
+    "filingDate": "2009-11-04"
+   }
+  },
+  {
+   "gid": "GATE-13",
+   "period": "P1_2001-09",
+   "case_id": "XC-0126",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "periodic_body_10-K_2005-09-08",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "cover_text",
+   "sic": "3674",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0000950135-05-005296",
+    "form": "10-K",
+    "filingDate": "2005-09-08"
+   }
+  },
+  {
+   "gid": "GATE-14",
+   "period": "P1_2001-09",
+   "case_id": "XC-0083",
+   "exchange_asof": "OTC",
+   "exchange_src": "periodic_body_10KSB_2004-03-30",
+   "symbol_asof": null,
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "2834",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": null,
+    "operating_sic": true
+   },
+   "admitted": false,
+   "periodic_asof": {
+    "accessionNumber": "0001005794-04-000602",
+    "form": "10QSB",
+    "filingDate": "2004-08-16"
+   }
+  },
+  {
+   "gid": "GATE-15",
+   "period": "P3_2023-24",
+   "case_id": "XC-0685",
+   "exchange_asof": "none",
+   "exchange_src": "8k_cover_text_none",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "ixbrl",
+   "sic": "7372",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": false,
+    "operating_sic": true
+   },
+   "admitted": false,
+   "periodic_asof": {
+    "accessionNumber": "0001161697-24-000035",
+    "form": "10-Q",
+    "filingDate": "2024-01-16"
+   }
+  },
+  {
+   "gid": "GATE-16",
+   "period": "P2_2010-17",
+   "case_id": "XC-0411",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "10k_cover_text_2013-03-14",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "cover_text",
+   "sic": "3674",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001193125-13-434290",
+    "form": "10-Q",
+    "filingDate": "2013-11-08"
+   }
+  },
+  {
+   "gid": "GATE-17",
+   "period": "P1_2001-09",
+   "case_id": "XC-0231",
+   "exchange_asof": "Nasdaq",
+   "exchange_src": "periodic_body_10-K_2007-03-16",
+   "symbol_asof": null,
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "2834",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001144204-07-059683",
+    "form": "10-Q",
+    "filingDate": "2007-11-09"
+   }
+  },
+  {
+   "gid": "GATE-18",
+   "period": "P2_2010-17",
+   "case_id": "XC-0501",
+   "exchange_asof": "NYSE",
+   "exchange_src": "10k_cover_text_2017-02-16",
+   "symbol_asof": null,
+   "shell_asof": false,
+   "shell_src": "cover_text",
+   "sic": "3312",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001514705-17-000014",
+    "form": "10-Q",
+    "filingDate": "2017-10-26"
+   }
+  },
+  {
+   "gid": "GATE-19",
+   "period": "P1_2001-09",
+   "case_id": "XC-0088",
+   "exchange_asof": "NYSE American",
+   "exchange_src": "10k_cover_text_2004-03-15",
+   "symbol_asof": null,
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "3669",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001104659-04-032993",
+    "form": "10-Q",
+    "filingDate": "2004-11-02"
+   }
+  },
+  {
+   "gid": "GATE-20",
+   "period": "P3_2023-24",
+   "case_id": "XC-0668",
+   "exchange_asof": "NYSE",
+   "exchange_src": "ixbrl",
+   "symbol_asof": "CIEN",
+   "shell_asof": null,
+   "shell_src": "unparsed",
+   "sic": "3661",
+   "gates": {
+    "not_shell": null,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0000936395-23-000027",
+    "form": "10-Q",
+    "filingDate": "2023-06-07"
+   }
+  },
+  {
+   "gid": "GATE-21",
+   "period": "P3_2023-24",
+   "case_id": "XC-0709",
+   "exchange_asof": "NYSE",
+   "exchange_src": "ixbrl",
+   "symbol_asof": "PSTG",
+   "shell_asof": false,
+   "shell_src": "ixbrl",
+   "sic": "3572",
+   "gates": {
+    "not_shell": true,
+    "listed_major_us": true,
+    "operating_sic": true
+   },
+   "admitted": true,
+   "periodic_asof": {
+    "accessionNumber": "0001628280-24-040066",
+    "form": "10-Q",
+    "filingDate": "2024-09-11"
+   }
+  }
+ ]
+}

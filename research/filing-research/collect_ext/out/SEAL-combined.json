@@ -1,0 +1,66 @@
+{
+ "sealed_at_utc": "2026-12-09T19:12:13.593324+00:00",
+ "register_sha256": "27d178d510e7f20ac75a464ebab1d8cf9cf4fdeeb89864f161d541daf403925a",
+ "cases": 709,
+ "admitted": 467,
+ "core": 112,
+ "by_split": {
+  "development": {
+   "cases": 505,
+   "admitted": 303,
+   "core": 70
+  },
+  "evaluation": {
+   "cases": 204,
+   "admitted": 164,
+   "core": 42
+  }
+ },
+ "freshness_dropped_issuers": 36,
+ "prexbrl_needed": 0,
+ "pilot_issuers_moved_to_development": [
+  "EC-105",
+  "EC-037",
+  "EC-049",
+  "EC-060",
+  "EC-120",
+  "EC-140",
+  "EC-157",
+  "EC-026",
+  "EC-075",
+  "EC-099",
+  "EC-029",
+  "EC-107",
+  "EC-092",
+  "EC-067",
+  "EC-001",
+  "EC-031",
+  "EC-139",
+  "EC-002",
+  "EC-074",
+  "EC-063"
+ ],
+ "pilot_triggers_changed": [
+  "EC-105",
+  "EC-037",
+  "EC-049",
+  "EC-060",
+  "EC-120",
+  "EC-140",
+  "EC-157",
+  "EC-026",
+  "EC-075",
+  "EC-099",
+  "EC-029",
+  "EC-107",
+  "EC-092",
+  "EC-067",
+  "EC-001",
+  "EC-031",
+  "EC-139",
+  "EC-002",
+  "EC-074",
+  "EC-063",
+  "EC-151"
+ ]
+}

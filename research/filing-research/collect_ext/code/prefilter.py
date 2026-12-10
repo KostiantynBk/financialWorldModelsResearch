@@ -5,7 +5,7 @@ Drops a match when its +/-160-char neighbourhood contains definition/consumer/co
 Output: out/candidates.jsonl  {"doc_id","cik","name","file_date","file_type","sic","url","headline","matches":[{"k":0,"text":"..."}]}
         out/prefilter_log.json  counts by reason
 """
-import json, re, sys, collections, pathlib
+import json, os, re, sys, collections, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import sec_client as sc
 from discover import phrase_regex
@@ -55,9 +55,11 @@ def main():
         log["keep_docs"] += 1
         log["keep_matches"] += len(ms[:4])
     out.sort(key=lambda r: (r["cik"], r["file_date"], r["doc_id"]))
-    with open(sc.OUT / "candidates.jsonl", "w", encoding="utf-8") as f:
+    tmp = sc.OUT / "candidates.jsonl.tmp"  # atomic replace: reader validators read candidates.jsonl concurrently
+    with open(tmp, "w", encoding="utf-8") as f:
         for r in out:
             f.write(json.dumps(r) + "\n")
+    os.replace(tmp, sc.OUT / "candidates.jsonl")
     json.dump(dict(log), open(sc.OUT / "prefilter_log.json", "w"), indent=1)
     print(dict(log), "unique ciks", len({r["cik"] for r in out}))
 

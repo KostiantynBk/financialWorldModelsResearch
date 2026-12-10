@@ -1,0 +1,301 @@
+{
+ "classification": {
+  "overall": {
+   "n": 45,
+   "missing": 0,
+   "admitted_confirmed_by_auditor": "25/30",
+   "nonqualifying_auditor_would_admit": "0/15",
+   "event_type_exact": "39/45",
+   "milestone_vs_not": "41/45",
+   "admitted_auditor_timing": {
+    "announced_now": 27,
+    "unclear": 3
+   }
+  },
+  "P1_2001-09": {
+   "n": 15,
+   "missing": 0,
+   "admitted_confirmed_by_auditor": "10/10",
+   "nonqualifying_auditor_would_admit": "0/5",
+   "event_type_exact": "14/15",
+   "milestone_vs_not": "15/15",
+   "admitted_auditor_timing": {
+    "announced_now": 10
+   }
+  },
+  "P2_2010-17": {
+   "n": 15,
+   "missing": 0,
+   "admitted_confirmed_by_auditor": "8/10",
+   "nonqualifying_auditor_would_admit": "0/5",
+   "event_type_exact": "14/15",
+   "milestone_vs_not": "14/15",
+   "admitted_auditor_timing": {
+    "announced_now": 8,
+    "unclear": 2
+   }
+  },
+  "P3_2023-24": {
+   "n": 15,
+   "missing": 0,
+   "admitted_confirmed_by_auditor": "7/10",
+   "nonqualifying_auditor_would_admit": "0/5",
+   "event_type_exact": "11/15",
+   "milestone_vs_not": "12/15",
+   "admitted_auditor_timing": {
+    "announced_now": 9,
+    "unclear": 1
+   }
+  },
+  "disagreements": [
+   {
+    "aid": "AUD-07",
+    "group": "A",
+    "period": "P3_2023-24",
+    "case_id": "XC-0706",
+    "ours_type": "first_commercial_deployment_or_delivery",
+    "aud_type": "boilerplate_or_irrelevant",
+    "type_agree": false,
+    "milestone_agree": false,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "announced_now",
+    "ours_timing": "announced_now",
+    "comment": "First shipment from new facility supplies investigational product for own clinical studies; not a commercial order, delivery or commercial-scale run."
+   },
+   {
+    "aid": "AUD-29",
+    "group": "A",
+    "period": "P3_2023-24",
+    "case_id": "XC-0682",
+    "ours_type": "first_commercial_deployment_or_delivery",
+    "aud_type": "boilerplate_or_irrelevant",
+    "type_agree": false,
+    "milestone_agree": false,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "announced_now",
+    "ours_timing": "announced_now",
+    "comment": "'First' only since restart; explicitly the 75th shipment, so not a genuine first commercial milestone."
+   },
+   {
+    "aid": "AUD-31",
+    "group": "A",
+    "period": "P2_2010-17",
+    "case_id": "XC-0482",
+    "ours_type": "first_commercial_deployment_or_delivery",
+    "aud_type": "third_party_event",
+    "type_agree": false,
+    "milestone_agree": false,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "unclear",
+    "ours_timing": "announced_now",
+    "comment": "Investor-deck client case study; 'first' is an industry/client first for Northern Trust, undated; large incumbent, not IBM's own first commercial milestone."
+   },
+   {
+    "aid": "AUD-39",
+    "group": "A",
+    "period": "P2_2010-17",
+    "case_id": "XC-0455",
+    "ours_type": "first_production_scale_run",
+    "aud_type": "first_production_scale_run",
+    "type_agree": true,
+    "milestone_agree": true,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "unclear",
+    "ours_timing": "unclear",
+    "comment": "Undated investor-deck bullet on a rhizome business; unclear from text whether it is the filer or an affiliate, and when completed."
+   },
+   {
+    "aid": "AUD-45",
+    "group": "A",
+    "period": "P3_2023-24",
+    "case_id": "XC-0671",
+    "ours_type": "first_commercial_deployment_or_delivery",
+    "aud_type": "boilerplate_or_irrelevant",
+    "type_agree": false,
+    "milestone_agree": false,
+    "ours_qualifies": true,
+    "aud_qualifies": false,
+    "qual_agree": false,
+    "aud_timing": "unclear",
+    "ours_timing": "announced_now",
+    "comment": "'First shipment' refers to individual patients awaiting therapy during an ongoing launch; no new first commercial milestone."
+   }
+  ]
+ },
+ "gates": {
+  "overall": {
+   "n": 21,
+   "missing": 0,
+   "exchange_exact": "18/21",
+   "major_listing": "20/21",
+   "shell_where_both_known": "13/13",
+   "ours_shell_unknown_auditor_resolved": 5,
+   "admission": "20/21"
+  },
+  "P1_2001-09": {
+   "n": 7,
+   "missing": 0,
+   "exchange_exact": "6/7",
+   "major_listing": "6/7",
+   "shell_where_both_known": "2/2",
+   "ours_shell_unknown_auditor_resolved": 2,
+   "admission": "6/7"
+  },
+  "P2_2010-17": {
+   "n": 7,
+   "missing": 0,
+   "exchange_exact": "7/7",
+   "major_listing": "7/7",
+   "shell_where_both_known": "5/5",
+   "ours_shell_unknown_auditor_resolved": 2,
+   "admission": "7/7"
+  },
+  "P3_2023-24": {
+   "n": 7,
+   "missing": 0,
+   "exchange_exact": "5/7",
+   "major_listing": "7/7",
+   "shell_where_both_known": "6/6",
+   "ours_shell_unknown_auditor_resolved": 1,
+   "admission": "7/7"
+  },
+  "disagreements": [
+   {
+    "gid": "GATE-06",
+    "period": "P1_2001-09",
+    "case_id": "XC-0205",
+    "admitted": false,
+    "ours_exchange": "OTC",
+    "ours_exchange_src": "periodic_body_10-K_2007-04-02",
+    "aud_exchange": "NYSE American",
+    "exchange_agree": false,
+    "major_agree": false,
+    "ours_shell": null,
+    "aud_shell": false,
+    "shell_agree": null,
+    "aud_operating": true,
+    "aud_admit": true,
+    "admit_agree": false,
+    "note": "Orsus Xelent Technologies, a China-based mobile phone maker with operating revenues. Its AMEX listing began 2007-05-10, about three months before the event."
+   }
+  ]
+ },
+ "fin": {
+  "n": 12,
+  "missing": 0,
+  "status": "12/12",
+  "revenue_within_1pct_same_period": "12/12",
+  "cash_within_1pct": "7/12",
+  "early_where_both_known": "12/12",
+  "disagreements": [
+   {
+    "fid": "FIN-01",
+    "case_id": "XC-0277",
+    "period": "P1_2001-09",
+    "ours_status": "reported",
+    "aud_status": "reported",
+    "status_agree": true,
+    "ours_rev": 48528000,
+    "aud_rev": 48528000,
+    "ours_months": 12,
+    "aud_months": 12,
+    "rev_agree": true,
+    "ours_cash": null,
+    "aud_cash": 5307000,
+    "cash_agree": false,
+    "ours_early_hint": true,
+    "aud_early": true,
+    "early_agree": true,
+    "note": "Statements in thousands; fiscal year ended January 3, 2009."
+   },
+   {
+    "fid": "FIN-02",
+    "case_id": "XC-0054",
+    "period": "P1_2001-09",
+    "ours_status": "reported",
+    "aud_status": "reported",
+    "status_agree": true,
+    "ours_rev": 1855934,
+    "aud_rev": 1855934,
+    "ours_months": 12,
+    "aud_months": 12,
+    "rev_agree": true,
+    "ours_cash": null,
+    "aud_cash": 858725,
+    "cash_agree": false,
+    "ours_early_hint": true,
+    "aud_early": true,
+    "early_agree": true,
+    "note": "Statements presented in whole US dollars (no units scaling); selected data in thousands agrees (1,856; 859)."
+   },
+   {
+    "fid": "FIN-05",
+    "case_id": "XC-0179",
+    "period": "P1_2001-09",
+    "ours_status": "reported",
+    "aud_status": "reported",
+    "status_agree": true,
+    "ours_rev": 8287100000,
+    "aud_rev": 8287100000,
+    "ours_months": 12,
+    "aud_months": 12,
+    "rev_agree": true,
+    "ours_cash": null,
+    "aud_cash": 1916700000,
+    "cash_agree": false,
+    "ours_early_hint": false,
+    "aud_early": false,
+    "early_agree": true,
+    "note": "Statements in millions; revenue line is Sales and other operating revenues; restricted cash shown separately."
+   },
+   {
+    "fid": "FIN-07",
+    "case_id": "XC-0052",
+    "period": "P1_2001-09",
+    "ours_status": "reported",
+    "aud_status": "reported",
+    "status_agree": true,
+    "ours_rev": 439131000,
+    "aud_rev": 439131000,
+    "ours_months": 12,
+    "aud_months": 12,
+    "rev_agree": true,
+    "ours_cash": null,
+    "aud_cash": 159736000,
+    "cash_agree": false,
+    "ours_early_hint": false,
+    "aud_early": false,
+    "early_agree": true,
+    "note": "Amounts in thousands. Fiscal year ended December 31, 2002. Balance sheet cash and cash equivalents used; short-term investments were zero at 2002 year end."
+   },
+   {
+    "fid": "FIN-09",
+    "case_id": "XC-0011",
+    "period": "P1_2001-09",
+    "ours_status": "reported",
+    "aud_status": "reported",
+    "status_agree": true,
+    "ours_rev": 33784000,
+    "aud_rev": 33784000,
+    "ours_months": 12,
+    "aud_months": 12,
+    "rev_agree": true,
+    "ours_cash": null,
+    "aud_cash": 28457000,
+    "cash_agree": false,
+    "ours_early_hint": true,
+    "aud_early": true,
+    "early_agree": true,
+    "note": "Amounts in thousands. Fiscal year ended December 31, 2002; total net revenues combine systems/components and technology development."
+   }
+  ]
+ }
+}
