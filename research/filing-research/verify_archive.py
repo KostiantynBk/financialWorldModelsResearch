@@ -6,6 +6,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+REVISED_AFTER_PRESTAGE = {'code/prefilter.py', 'code/enrich.py', 'code/validate_fix.py', 'code/validate_fresh.py'}
 
 
 def require(condition, detail):
@@ -120,9 +121,11 @@ def main():
         for path, row in load(f'{folder}/out/prestage-archive-check.json').items():
             if not row['archived_sha256']:
                 continue
-            # collect_ext/out/prestage-archive-check.json records the 8 December checkpoint; files later
-            # completed or revised are intentionally newer than that record and covered by the seal instead.
-            if folder == 'collect_ext' and digest(f'{folder}/{path}') != row['archived_sha256']:
+            # collect_ext/out/prestage-archive-check.json records the 8 December checkpoint. Only these four
+            # collector files were revised afterwards (PROTOCOL-EXT amendments 1D and 3, validator updates);
+            # every other recorded file must still match exactly.
+            if folder == 'collect_ext' and path in REVISED_AFTER_PRESTAGE:
+                require(digest(f'{folder}/{path}') != row['archived_sha256'], f'Expected revision: {folder}/{path}')
                 continue
             require(digest(f'{folder}/{path}') == row['archived_sha256'], f'Prestage archive: {folder}/{path}')
     verify_pilot()
