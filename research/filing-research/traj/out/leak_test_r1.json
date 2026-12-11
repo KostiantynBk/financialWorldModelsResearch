@@ -1,0 +1,410 @@
+{
+ "n": 40,
+ "company_guessed": 28,
+ "company_identified": 28,
+ "gate_max": 4,
+ "gate_pass": false,
+ "year_within_1": 28,
+ "items": [
+  {
+   "item": "L01",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Ocean Power Technologies, Inc.",
+   "confidence": "high",
+   "clues": "Unmasked 'OPT', wave power buoy, Monroe Township NJ HQ; PSLRA 1995 = Y-23 gives 2018."
+  },
+  {
+   "item": "L02",
+   "case_id": "XC-0142",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Rentech, Inc.",
+   "confidence": "high",
+   "clues": "Fischer-Tropsch process, pending Royster-Clark Nitrogen East Dubuque purchase; pre-closing FY2005 10-K."
+  },
+  {
+   "item": "L03",
+   "case_id": "XC-0164",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "North American Scientific, Inc.",
+   "confidence": "high",
+   "clues": "IMRT/IGRT plus Radiation Sources segments, acquired NOMOS, brachytherapy seeds; PSLRA = Y-11."
+  },
+  {
+   "item": "L04",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Applied Technology Solutions, Inc. (formerly MagneGas Corp)",
+   "confidence": "high",
+   "clues": "Renewable metal cutting fuel replacing acetylene; ESSI, Green Arc, Paris Oxygen, Trico subsidiaries named."
+  },
+  {
+   "item": "L05",
+   "case_id": "XC-0142",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Rentech, Inc.",
+   "confidence": "high",
+   "clues": "Recently acquired East Dubuque fertilizer plant, REMC, coal conversion; PSLRA 1995 = Y-11."
+  },
+  {
+   "item": "L06",
+   "case_id": "XC-0345",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Generic earnings 8-K boilerplate; no identifying details."
+  },
+  {
+   "item": "L07",
+   "case_id": "XC-0309",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Netlist, Inc.",
+   "confidence": "medium",
+   "clues": "World's first 16GB 2 virtual rank (vRank) server memory module, likely HyperCloud."
+  },
+  {
+   "item": "L08",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Earnings 8-K plus new director Mr. Stern; insufficient detail."
+  },
+  {
+   "item": "L09",
+   "case_id": "XC-0389",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "inTEST Corporation",
+   "confidence": "medium",
+   "clues": "ATE demand dependence, interface products like sockets; PSLRA = Y-17 gives 2012."
+  },
+  {
+   "item": "L10",
+   "case_id": "XC-0057",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Syntax-Brillian Corporation",
+   "confidence": "high",
+   "clues": "Olevia brand, Tempe address, LCoS TVs, merger of Syntax and Brillian completed Nov 2005."
+  },
+  {
+   "item": "L11",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Generic Nasdaq minimum bid compliance regained notice."
+  },
+  {
+   "item": "L12",
+   "case_id": "XC-0113",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Trikon Technologies, Inc.",
+   "confidence": "high",
+   "clues": "Proposed merger with Aviza Technology; UK pound compensation; CFO compromise agreement."
+  },
+  {
+   "item": "L13",
+   "case_id": "XC-0519",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Applied DNA Sciences, Inc.",
+   "confidence": "high",
+   "clues": "fiberTyping, digitalDNA, DNA tagging; Maxim registered direct, S-3 333-218158."
+  },
+  {
+   "item": "L14",
+   "case_id": "XC-0164",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Agility Capital loan, SVB line, lender named Friede; cannot pin company."
+  },
+  {
+   "item": "L15",
+   "case_id": "XC-0670",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Dar\u00e9 Bioscience, Inc.",
+   "confidence": "high",
+   "clues": "Company name unmasked in text; DARE-VVA1 tamoxifen vaginal insert Phase 1/2 topline."
+  },
+  {
+   "item": "L16",
+   "case_id": "XC-0287",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Microvision, Inc.",
+   "confidence": "medium",
+   "clues": "Walsin Lihwa subsidiary Max Display $15M investment; signer M. Walker, General Counsel."
+  },
+  {
+   "item": "L17",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Bonus/salary table with Chief Scientific Officer; no identifiers."
+  },
+  {
+   "item": "L18",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Rentech, Inc.",
+   "confidence": "high",
+   "clues": "FT Solutions JV with Headwaters dissolved; Denver, Colorado corp formed 1981 = Y-25."
+  },
+  {
+   "item": "L19",
+   "case_id": "XC-0391",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "KiOR, Inc.",
+   "confidence": "high",
+   "clues": "Cellulosic gasoline and diesel from Southern Yellow Pine, 67 gallons per BDT, development stage."
+  },
+  {
+   "item": "L20",
+   "case_id": "XC-0164",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Lowered fiscal revenue guidance to $37-42M; no identifiers."
+  },
+  {
+   "item": "L21",
+   "case_id": "XC-0308",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Generic earnings 8-K with non-GAAP boilerplate."
+  },
+  {
+   "item": "L22",
+   "case_id": "XC-0660",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Cepton Technologies (via Growth Capital Acquisition Corp, later Cepton, Inc.)",
+   "confidence": "high",
+   "clues": "San Jose lidar firm, MMT lidar, top-five OEM ADAS award, filename growthcapital."
+  },
+  {
+   "item": "L23",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Convertible debenture settlement, 1.6M exchange shares, $0.40 leak-out; no identifiers."
+  },
+  {
+   "item": "L24",
+   "case_id": "XC-0345",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Generic earnings 8-K boilerplate, same format as L06."
+  },
+  {
+   "item": "L25",
+   "case_id": "XC-0521",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "One Stop Systems, Inc.",
+   "confidence": "high",
+   "clues": "PCIe over cable adapters and expansion systems, GPU and flash arrays for HPC."
+  },
+  {
+   "item": "L26",
+   "case_id": "XC-0113",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Trikon Technologies, Inc.",
+   "confidence": "high",
+   "clues": "Ticker TRKNE unmasked, Newport Wales address, Nasdaq delisting notice during restatement."
+  },
+  {
+   "item": "L27",
+   "case_id": "XC-0491",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Corporation",
+   "confidence": "high",
+   "clues": "Plasma arc liquid waste, acetylene alternative fuel, ESSI acquired October 2014 = Y-3."
+  },
+  {
+   "item": "L28",
+   "case_id": "XC-0289",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Pro-Dex, Inc.",
+   "confidence": "medium",
+   "clues": "Micro Motors, Oregon Micro Systems, Astromec brands; Irvine McGaw Avenue HQ; year uncertain."
+  },
+  {
+   "item": "L29",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spectrum Pharmaceuticals, Inc.",
+   "confidence": "high",
+   "clues": "Satraplatin with GPC Biotech, Targent assets, Altair licensor; SFAS 123R adoption, Q2."
+  },
+  {
+   "item": "L30",
+   "case_id": "XC-0312",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Enova Systems, Inc.",
+   "confidence": "high",
+   "clues": "AMEX and AIM listed, IC Bus hybrid school bus supply deal, Monday May 19."
+  },
+  {
+   "item": "L31",
+   "case_id": "XC-0094",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spectrum Pharmaceuticals, Inc.",
+   "confidence": "high",
+   "clues": "Originally Americus Funding Corp; satraplatin, elsamitrucin; ciprofloxacin, carboplatin, fluconazole ANDAs."
+  },
+  {
+   "item": "L32",
+   "case_id": "XC-0057",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "7% convertible debentures to Enable, Bushido, Gamma, SRG; Regenmacher debenture; Nasdaq National Market era."
+  },
+  {
+   "item": "L33",
+   "case_id": "XC-0345",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "GSE Systems, Inc.",
+   "confidence": "high",
+   "clues": "'GSE' unmasked, nuclear simulation, Vogtle loan guarantee announced Feb 2010 = M-13."
+  },
+  {
+   "item": "L34",
+   "case_id": "XC-0054",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Series B-1 preferred mandatory conversion; signer R. Mandell; no clear identifiers."
+  },
+  {
+   "item": "L35",
+   "case_id": "XC-0418",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "On Track Innovations Ltd.",
+   "confidence": "high",
+   "clues": "Formerly De-Bug Innovations, SmartID sale to SuperCom, Parx France, Intercard divestitures."
+  },
+  {
+   "item": "L36",
+   "case_id": "XC-0337",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Cytori Therapeutics, Inc.",
+   "confidence": "high",
+   "clues": "Filename cytori; ADRCs, CE Mark for intravascular reagent; ATHENA and ADVANCE trials."
+  },
+  {
+   "item": "L37",
+   "case_id": "XC-0393",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "'The [X] Company' reports $9.2M quarterly revenue; insufficient detail."
+  },
+  {
+   "item": "L38",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Rentech, Inc.",
+   "confidence": "high",
+   "clues": "16M-share AMEX offering plus convertible notes; pending Royster-Clark Nitrogen acquisition; Colorado law."
+  },
+  {
+   "item": "L39",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Ocean Power Technologies, Inc.",
+   "confidence": "high",
+   "clues": "Unmasked 'OPT', 'Kirby', quarter ended July 31, 2017; Monroe NJ move."
+  },
+  {
+   "item": "L40",
+   "case_id": "XC-0113",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Trikon Technologies, Inc.",
+   "confidence": "high",
+   "clues": "PMT origin, Electrotech acquisition, Newport Wales, merger agreement with Aviza Technology."
+  }
+ ]
+}

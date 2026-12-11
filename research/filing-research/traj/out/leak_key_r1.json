@@ -1,0 +1,365 @@
+{
+ "seed": 202612102,
+ "items": [
+  {
+   "item": "L01",
+   "doc_id": "0001493152-18-009374:ex99-1.htm",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "name": "Ocean Power Technologies, Inc.",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L02",
+   "doc_id": "0001193125-05-240116:d10k.htm",
+   "case_id": "XC-0142",
+   "kind": "annual",
+   "name": "RENTECH INC /CO/",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L03",
+   "doc_id": "0001144204-06-024332:v045196_10-q.htm",
+   "case_id": "XC-0164",
+   "kind": "quarterly",
+   "name": "NORTH AMERICAN SCIENTIFIC INC",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L04",
+   "doc_id": "0001493152-18-014712:ex99-1.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L05",
+   "doc_id": "0001104659-06-033357:a06-11262_110q.htm",
+   "case_id": "XC-0142",
+   "kind": "quarterly",
+   "name": "RENTECH INC /CO/",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L06",
+   "doc_id": "0000944480-10-000021:form8-k1q10pressrelease.htm",
+   "case_id": "XC-0345",
+   "kind": "8k",
+   "name": "GSE SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2010
+  },
+  {
+   "item": "L07",
+   "doc_id": "0001104659-09-064825:a09-33504_18k.htm",
+   "case_id": "XC-0309",
+   "kind": "8k",
+   "name": "NETLIST INC",
+   "symbol": null,
+   "filing_year": 2009
+  },
+  {
+   "item": "L08",
+   "doc_id": "0001275287-06-006480:ri8277.htm",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "name": "RENTECH INC /CO/",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L09",
+   "doc_id": "0001036262-12-000047:f10q-093012.htm",
+   "case_id": "XC-0389",
+   "kind": "quarterly",
+   "name": "INTEST CORP",
+   "symbol": null,
+   "filing_year": 2012
+  },
+  {
+   "item": "L10",
+   "doc_id": "0000950153-06-000463:p71913exv99w1.htm",
+   "case_id": "XC-0057",
+   "kind": "8k",
+   "name": "BRILLIAN CORP",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L11",
+   "doc_id": "0001493152-18-001493:form8-k.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L12",
+   "doc_id": "0001193125-05-071285:d8k.htm",
+   "case_id": "XC-0113",
+   "kind": "8k",
+   "name": "TRIKON TECHNOLOGIES INC",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L13",
+   "doc_id": "0001144204-17-064423:tv481658_ex99-1.htm",
+   "case_id": "XC-0519",
+   "kind": "8k",
+   "name": "APPLIED DNA SCIENCES INC",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L14",
+   "doc_id": "0001144204-07-056113:v091248_8-k.htm",
+   "case_id": "XC-0164",
+   "kind": "8k",
+   "name": "NORTH AMERICAN SCIENTIFIC INC",
+   "symbol": null,
+   "filing_year": 2007
+  },
+  {
+   "item": "L15",
+   "doc_id": "0001493152-22-031629:ex99-1.htm",
+   "case_id": "XC-0670",
+   "kind": "8k",
+   "name": "Dare Bioscience, Inc.",
+   "symbol": "DARE",
+   "filing_year": 2022
+  },
+  {
+   "item": "L16",
+   "doc_id": "0001193125-09-136669:d8k.htm",
+   "case_id": "XC-0287",
+   "kind": "8k",
+   "name": "MICROVISION INC",
+   "symbol": null,
+   "filing_year": 2009
+  },
+  {
+   "item": "L17",
+   "doc_id": "0001193125-06-253403:d8k.htm",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "name": "SPECTRUM PHARMACEUTICALS INC",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L18",
+   "doc_id": "0001275287-06-000165:ri4486ex991.htm",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "name": "RENTECH INC /CO/",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L19",
+   "doc_id": "0001193125-12-132709:d316482d10k.htm",
+   "case_id": "XC-0391",
+   "kind": "annual",
+   "name": "Kior Inc",
+   "symbol": null,
+   "filing_year": 2012
+  },
+  {
+   "item": "L20",
+   "doc_id": "0001104659-05-027691:a05-10638_18k.htm",
+   "case_id": "XC-0164",
+   "kind": "8k",
+   "name": "NORTH AMERICAN SCIENTIFIC INC",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L21",
+   "doc_id": "0001193125-09-108566:d8k.htm",
+   "case_id": "XC-0308",
+   "kind": "8k",
+   "name": "AUTHENTEC INC",
+   "symbol": null,
+   "filing_year": 2009
+  },
+  {
+   "item": "L22",
+   "doc_id": "0001213900-21-058855:ea150543ex99-1_growthcapital.htm",
+   "case_id": "XC-0660",
+   "kind": "8k",
+   "name": "Cepton, Inc.",
+   "symbol": "CPTN",
+   "filing_year": 2021
+  },
+  {
+   "item": "L23",
+   "doc_id": "0001493152-17-014025:form8-k.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L24",
+   "doc_id": "0000944480-10-000043:form8k-3q10.htm",
+   "case_id": "XC-0345",
+   "kind": "8k",
+   "name": "GSE SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2010
+  },
+  {
+   "item": "L25",
+   "doc_id": "0001564590-18-006453:oss-10k_20171231.htm",
+   "case_id": "XC-0521",
+   "kind": "annual",
+   "name": "ONE STOP SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L26",
+   "doc_id": "0001193125-05-112955:dex991.htm",
+   "case_id": "XC-0113",
+   "kind": "8k",
+   "name": "TRIKON TECHNOLOGIES INC",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L27",
+   "doc_id": "0001144204-17-027066:v466734_10q.htm",
+   "case_id": "XC-0491",
+   "kind": "quarterly",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L28",
+   "doc_id": "0001003297-09-000203:espdex10k.htm",
+   "case_id": "XC-0289",
+   "kind": "annual",
+   "name": "PRO DEX INC",
+   "symbol": null,
+   "filing_year": 2009
+  },
+  {
+   "item": "L29",
+   "doc_id": "0001193125-06-165717:dex991.htm",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "name": "SPECTRUM PHARMACEUTICALS INC",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L30",
+   "doc_id": "0001299933-08-002668:exhibit1.htm",
+   "case_id": "XC-0312",
+   "kind": "8k",
+   "name": "ENOVA SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2008
+  },
+  {
+   "item": "L31",
+   "doc_id": "0000892569-04-000402:a97443e10vk.htm",
+   "case_id": "XC-0094",
+   "kind": "annual",
+   "name": "SPECTRUM PHARMACEUTICALS INC",
+   "symbol": null,
+   "filing_year": 2004
+  },
+  {
+   "item": "L32",
+   "doc_id": "0000950153-05-000877:p70526e8vk.htm",
+   "case_id": "XC-0057",
+   "kind": "8k",
+   "name": "BRILLIAN CORP",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L33",
+   "doc_id": "0000944480-11-000011:form10-k_fy10.htm",
+   "case_id": "XC-0345",
+   "kind": "annual",
+   "name": "GSE SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2011
+  },
+  {
+   "item": "L34",
+   "doc_id": "0000950134-05-023983:v15768e8vk.htm",
+   "case_id": "XC-0054",
+   "kind": "8k",
+   "name": "SPATIALIZER AUDIO LABORATORIES INC",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L35",
+   "doc_id": "0001178913-14-001152:zk1414643.htm",
+   "case_id": "XC-0418",
+   "kind": "annual",
+   "name": "ON TRACK INNOVATIONS LTD",
+   "symbol": null,
+   "filing_year": 2014
+  },
+  {
+   "item": "L36",
+   "doc_id": "0001095981-13-000002:cytori_exhibit991.htm",
+   "case_id": "XC-0337",
+   "kind": "8k",
+   "name": "CYTORI THERAPEUTICS, INC.",
+   "symbol": null,
+   "filing_year": 2013
+  },
+  {
+   "item": "L37",
+   "doc_id": "0001171843-13-003379:document.htm",
+   "case_id": "XC-0393",
+   "kind": "8k",
+   "name": "ExOne Co",
+   "symbol": null,
+   "filing_year": 2013
+  },
+  {
+   "item": "L38",
+   "doc_id": "0001047469-06-005180:a2169516zex-99_2.htm",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "name": "RENTECH INC /CO/",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L39",
+   "doc_id": "0001437749-17-015802:ex99-1.htm",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "name": "Ocean Power Technologies, Inc.",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L40",
+   "doc_id": "0001193125-05-052150:d10k.htm",
+   "case_id": "XC-0113",
+   "kind": "annual",
+   "name": "TRIKON TECHNOLOGIES INC",
+   "symbol": null,
+   "filing_year": 2005
+  }
+ ]
+}

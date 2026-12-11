@@ -1,0 +1,201 @@
+{
+ "collection": {
+  "cases": 36,
+  "by_split": {
+   "development": 30,
+   "evaluation": 6
+  },
+  "documents_indexed": 2846,
+  "documents_by_kind": {
+   "8k": 2793,
+   "annual": 33,
+   "quarterly": 20
+  },
+  "documents_by_status": {
+   "ok": 2663,
+   "deferred:legacy_txt_requires_declared_ua": 183
+  },
+  "eightk_filings_ok": 1430,
+  "eightk_filings_any_deferred": 103,
+  "requests": 6877,
+  "requests_by_status": {
+   "200": 6794,
+   "504": 52,
+   "403": 11,
+   "502": 20
+  },
+  "requests_cached": 0,
+  "form4_filings_indexed": 2581,
+  "form4_index_status": {
+   "ok": 2555,
+   "pre_xml_not_read": 25,
+   "error:HTTPError:502": 1
+  },
+  "form4_transactions": 6326,
+  "form4_tx_by_code": {
+   "S": 2061,
+   "A": 1583,
+   "M": 1127,
+   "P": 721,
+   "J": 268,
+   "D": 252,
+   "F": 123,
+   "G": 111
+  },
+  "form4_cases": 36,
+  "holders13_filings": 560,
+  "holders13_by_form": {
+   "SC 13G": 136,
+   "SC 13G/A": 263,
+   "SC 13D/A": 132,
+   "SC 13D": 29
+  },
+  "holders13_cases": 34,
+  "profiles": 33,
+  "profile_stages": {
+   "mature": 11,
+   "early_revenue": 10,
+   "pre_revenue": 4,
+   "scaling": 8
+  }
+ },
+ "events": {
+  "filings": 1430,
+  "events": 2712,
+  "filings_with_no_event": 134,
+  "events_per_filing_mean": 1.9,
+  "events_per_filing_median": 1.0,
+  "events_per_filing_max": 11,
+  "filings_by_source": {
+   "bulk": 1370,
+   "bakeoff": 60
+  },
+  "filings_by_era": {
+   "pre-2004-08-23": 85,
+   "2004-09": 472,
+   "2010+": 873
+  },
+  "events_by_era": {
+   "pre-2004-08-23": 194,
+   "2004-09": 938,
+   "2010+": 1580
+  },
+  "filings_by_split": {
+   "development": 1323,
+   "evaluation": 107
+  },
+  "pre_trigger_filings": 611,
+  "cases_with_filings": 36,
+  "filings_per_case_median": 31.5,
+  "filings_per_case_range": [
+   5,
+   168
+  ],
+  "events_per_case_range": [
+   10,
+   192
+  ],
+  "by_type": {
+   "results_or_guidance": 580,
+   "management_or_board_change": 304,
+   "regulatory_or_certification": 255,
+   "order_or_contract": 241,
+   "financing_equity": 230,
+   "delivery_or_shipment": 147,
+   "partnership_or_licensing": 144,
+   "product_launch_or_availability": 134,
+   "m_and_a_or_asset_sale": 108,
+   "financing_debt": 105,
+   "other_material": 104,
+   "delay_setback_or_loss": 91,
+   "production_or_capacity": 88,
+   "listing_or_compliance": 75,
+   "restructuring_or_cost_cut": 43,
+   "legal_or_investigation": 30,
+   "accounting_or_auditor": 25,
+   "bankruptcy_or_going_concern": 8
+  },
+  "by_status": {
+   "achieved": 1550,
+   "planned": 514,
+   "reported_result": 474,
+   "updated": 128,
+   "cancelled_or_delayed": 46
+  },
+  "by_counterparty": {
+   "none": 1270,
+   "customer": 433,
+   "investor": 237,
+   "regulator": 170,
+   "partner": 167,
+   "lender": 94,
+   "exchange": 77,
+   "target": 75,
+   "government": 72,
+   "other": 66,
+   "supplier": 29,
+   "acquirer": 22
+  },
+  "by_confidence": {
+   "high": 1897,
+   "medium": 749,
+   "low": 66
+  },
+  "with_amount": 1057,
+  "first_of_kind_true": 172,
+  "first_of_kind_false": 89,
+  "planned_with_timing": 352,
+  "planned": 514,
+  "type_by_status": {
+   "order_or_contract": {
+    "achieved": 222,
+    "planned": 15,
+    "reported_result": 2,
+    "updated": 2
+   },
+   "delivery_or_shipment": {
+    "achieved": 116,
+    "cancelled_or_delayed": 1,
+    "planned": 28,
+    "reported_result": 2
+   },
+   "production_or_capacity": {
+    "planned": 49,
+    "achieved": 32,
+    "cancelled_or_delayed": 1,
+    "updated": 4,
+    "reported_result": 2
+   },
+   "product_launch_or_availability": {
+    "achieved": 59,
+    "planned": 73,
+    "updated": 2
+   },
+   "regulatory_or_certification": {
+    "planned": 96,
+    "achieved": 148,
+    "updated": 5,
+    "reported_result": 6
+   },
+   "delay_setback_or_loss": {
+    "cancelled_or_delayed": 37,
+    "achieved": 38,
+    "updated": 13,
+    "planned": 2,
+    "reported_result": 1
+   },
+   "financing_equity": {
+    "planned": 30,
+    "achieved": 195,
+    "cancelled_or_delayed": 2,
+    "updated": 3
+   },
+   "financing_debt": {
+    "achieved": 72,
+    "planned": 8,
+    "updated": 24,
+    "cancelled_or_delayed": 1
+   }
+  }
+ }
+}

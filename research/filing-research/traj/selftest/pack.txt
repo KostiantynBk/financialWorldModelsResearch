@@ -1,0 +1,4 @@
+=== FILING 0000000001-05-000001 | case=XC-0001 | items=8.01 | filed=T-10 days ===
+--- DOC 0000000001-05-000001:ex99.htm | type=EX-99.1 ---
+[COMPANY] today announced its first order for the [PRODUCT] system from a major utility, valued at $2.5 million, with shipment expected in [Q3 Y+0].
+=== END FILING ===

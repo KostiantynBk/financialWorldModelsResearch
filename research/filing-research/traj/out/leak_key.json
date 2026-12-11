@@ -1,0 +1,365 @@
+{
+ "seed": 202612103,
+ "items": [
+  {
+   "item": "L01",
+   "doc_id": "0000950129-04-004034:v99641exv99w1.htm",
+   "case_id": "XC-0054",
+   "kind": "8k",
+   "name": "SPATIALIZER AUDIO LABORATORIES INC",
+   "symbol": null,
+   "filing_year": 2004
+  },
+  {
+   "item": "L02",
+   "doc_id": "0001299933-08-005521:exhibit1.htm",
+   "case_id": "XC-0312",
+   "kind": "8k",
+   "name": "ENOVA SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2008
+  },
+  {
+   "item": "L03",
+   "doc_id": "0001493152-18-016751:ex99-1.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L04",
+   "doc_id": "0001715768-21-000118:exhibit991cindimorelandapp.htm",
+   "case_id": "XC-0632",
+   "kind": "8k",
+   "name": "Transphorm, Inc.",
+   "symbol": null,
+   "filing_year": 2021
+  },
+  {
+   "item": "L05",
+   "doc_id": "0001193125-05-075998:d8k.htm",
+   "case_id": "XC-0112",
+   "kind": "8k",
+   "name": "TUT SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L06",
+   "doc_id": "0001047469-10-001016:a2196524z10-k.htm",
+   "case_id": "XC-0309",
+   "kind": "annual",
+   "name": "NETLIST INC",
+   "symbol": null,
+   "filing_year": 2010
+  },
+  {
+   "item": "L07",
+   "doc_id": "0001654954-17-010270:daio_10q.htm",
+   "case_id": "XC-0506",
+   "kind": "quarterly",
+   "name": "DATA I/O CORP",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L08",
+   "doc_id": "0000892569-04-000402:a97443e10vk.htm",
+   "case_id": "XC-0094",
+   "kind": "annual",
+   "name": "SPECTRUM PHARMACEUTICALS INC",
+   "symbol": null,
+   "filing_year": 2004
+  },
+  {
+   "item": "L09",
+   "doc_id": "0001493152-18-000925:form8-k.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L10",
+   "doc_id": "0001144204-17-051524:v476544_8k.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L11",
+   "doc_id": "0000950137-06-010304:a23808e8vk.htm",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "name": "SPECTRUM PHARMACEUTICALS INC",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L12",
+   "doc_id": "0001144204-12-069661:v330925_8k.htm",
+   "case_id": "XC-0424",
+   "kind": "8k",
+   "name": "InspireMD, Inc.",
+   "symbol": null,
+   "filing_year": 2012
+  },
+  {
+   "item": "L13",
+   "doc_id": "0001104659-05-003895:a05-2589_110k.htm",
+   "case_id": "XC-0112",
+   "kind": "annual",
+   "name": "TUT SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L14",
+   "doc_id": "0001144204-17-052250:tv476895_8k.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L15",
+   "doc_id": "0001493152-17-013811:ex99-1.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L16",
+   "doc_id": "0001193125-06-019522:dex991.htm",
+   "case_id": "XC-0112",
+   "kind": "8k",
+   "name": "TUT SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2006
+  },
+  {
+   "item": "L17",
+   "doc_id": "0001193125-12-470712:d398167d10q.htm",
+   "case_id": "XC-0391",
+   "kind": "quarterly",
+   "name": "Kior Inc",
+   "symbol": null,
+   "filing_year": 2012
+  },
+  {
+   "item": "L18",
+   "doc_id": "0000944480-11-000047:form8k-3q11.htm",
+   "case_id": "XC-0345",
+   "kind": "8k",
+   "name": "GSE SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2011
+  },
+  {
+   "item": "L19",
+   "doc_id": "0001036262-12-000006:e992-8k030612.htm",
+   "case_id": "XC-0389",
+   "kind": "8k",
+   "name": "INTEST CORP",
+   "symbol": null,
+   "filing_year": 2012
+  },
+  {
+   "item": "L20",
+   "doc_id": "0001193125-18-090639:d546087d8k.htm",
+   "case_id": "XC-0521",
+   "kind": "8k",
+   "name": "ONE STOP SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L21",
+   "doc_id": "0000944480-11-000025:form10_q1q11.htm",
+   "case_id": "XC-0345",
+   "kind": "quarterly",
+   "name": "GSE SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2011
+  },
+  {
+   "item": "L22",
+   "doc_id": "0001437749-16-033194:ex99-3.htm",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "name": "Ocean Power Technologies, Inc.",
+   "symbol": null,
+   "filing_year": 2016
+  },
+  {
+   "item": "L23",
+   "doc_id": "0001437749-17-017336:ex_97095.htm",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "name": "Ocean Power Technologies, Inc.",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L24",
+   "doc_id": "0001193125-14-211474:d732019d8k.htm",
+   "case_id": "XC-0391",
+   "kind": "8k",
+   "name": "Kior Inc",
+   "symbol": null,
+   "filing_year": 2014
+  },
+  {
+   "item": "L25",
+   "doc_id": "0001144204-17-018242:v462656_10k.htm",
+   "case_id": "XC-0491",
+   "kind": "annual",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2017
+  },
+  {
+   "item": "L26",
+   "doc_id": "0000950148-03-002684:v94325e10vq.htm",
+   "case_id": "XC-0054",
+   "kind": "quarterly",
+   "name": "SPATIALIZER AUDIO LABORATORIES INC",
+   "symbol": null,
+   "filing_year": 2003
+  },
+  {
+   "item": "L27",
+   "doc_id": "0001144204-13-038297:v349448_8k.htm",
+   "case_id": "XC-0424",
+   "kind": "8k",
+   "name": "InspireMD, Inc.",
+   "symbol": null,
+   "filing_year": 2013
+  },
+  {
+   "item": "L28",
+   "doc_id": "0001299933-11-003035:exhibit1.htm",
+   "case_id": "XC-0312",
+   "kind": "8k",
+   "name": "ENOVA SYSTEMS INC",
+   "symbol": null,
+   "filing_year": 2011
+  },
+  {
+   "item": "L29",
+   "doc_id": "0001493152-18-014777:ex99-1.htm",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "name": "MAGNEGAS CORP",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L30",
+   "doc_id": "0001193125-13-134639:d508521d10k.htm",
+   "case_id": "XC-0393",
+   "kind": "annual",
+   "name": "ExOne Co",
+   "symbol": null,
+   "filing_year": 2013
+  },
+  {
+   "item": "L31",
+   "doc_id": "0001019687-07-004302:rentech_8k-120707.htm",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "name": "RENTECH INC /CO/",
+   "symbol": null,
+   "filing_year": 2007
+  },
+  {
+   "item": "L32",
+   "doc_id": "0000892569-04-000924:a02370e10vq.htm",
+   "case_id": "XC-0094",
+   "kind": "quarterly",
+   "name": "SPECTRUM PHARMACEUTICALS INC",
+   "symbol": null,
+   "filing_year": 2004
+  },
+  {
+   "item": "L33",
+   "doc_id": "0001275287-05-005054:rt4343ex991.htm",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "name": "RENTECH INC /CO/",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L34",
+   "doc_id": "0001144204-18-006615:tv484706_10q.htm",
+   "case_id": "XC-0519",
+   "kind": "quarterly",
+   "name": "APPLIED DNA SCIENCES INC",
+   "symbol": null,
+   "filing_year": 2018
+  },
+  {
+   "item": "L35",
+   "doc_id": "0000909012-05-000762:exh99-1.htm",
+   "case_id": "XC-0108",
+   "kind": "8k",
+   "name": "STEELCLOUD INC",
+   "symbol": null,
+   "filing_year": 2005
+  },
+  {
+   "item": "L36",
+   "doc_id": "0001104659-03-015401:a03-1275_18k.htm",
+   "case_id": "XC-0040",
+   "kind": "8k",
+   "name": "WJ COMMUNICATIONS INC",
+   "symbol": null,
+   "filing_year": 2003
+  },
+  {
+   "item": "L37",
+   "doc_id": "0000950137-04-006872:a01284exv99w1.htm",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "name": "SPECTRUM PHARMACEUTICALS INC",
+   "symbol": null,
+   "filing_year": 2004
+  },
+  {
+   "item": "L38",
+   "doc_id": "0001144204-08-053456:v126784_ex99-1.htm",
+   "case_id": "XC-0289",
+   "kind": "8k",
+   "name": "PRO DEX INC",
+   "symbol": null,
+   "filing_year": 2008
+  },
+  {
+   "item": "L39",
+   "doc_id": "0001144204-14-046718:v383879_10q.htm",
+   "case_id": "XC-0424",
+   "kind": "quarterly",
+   "name": "InspireMD, Inc.",
+   "symbol": null,
+   "filing_year": 2014
+  },
+  {
+   "item": "L40",
+   "doc_id": "0000891618-07-000247:f29453exv99w1.htm",
+   "case_id": "XC-0097",
+   "kind": "8k",
+   "name": "ENDWAVE CORP",
+   "symbol": null,
+   "filing_year": 2007
+  }
+ ]
+}

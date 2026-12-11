@@ -1,0 +1,338 @@
+{
+ "register_sha256": "27d178d510e7f20ac75a464ebab1d8cf9cf4fdeeb89864f161d541daf403925a",
+ "frames": {
+  "dev_2001_09": 44,
+  "dev_2010_17": 26,
+  "eval": 42
+ },
+ "seeds": {
+  "trajectory": 20261210,
+  "format_check": 202612101
+ },
+ "cases": [
+  {
+   "case_id": "XC-0243",
+   "cik": "0000879682",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2008-05-15",
+   "window_start": "2006-05-16",
+   "window_end": "2010-05-15"
+  },
+  {
+   "case_id": "XC-0113",
+   "cik": "0000868326",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2005-08-04",
+   "window_start": "2003-08-05",
+   "window_end": "2007-08-04"
+  },
+  {
+   "case_id": "XC-0200",
+   "cik": "0000030140",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2007-07-25",
+   "window_start": "2005-07-25",
+   "window_end": "2009-07-24"
+  },
+  {
+   "case_id": "XC-0287",
+   "cik": "0000065770",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2009-10-22",
+   "window_start": "2007-10-23",
+   "window_end": "2011-10-22"
+  },
+  {
+   "case_id": "XC-0097",
+   "cik": "0001118941",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2005-04-26",
+   "window_start": "2003-04-27",
+   "window_end": "2007-04-26"
+  },
+  {
+   "case_id": "XC-0057",
+   "cik": "0001232229",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2004-04-15",
+   "window_start": "2002-04-16",
+   "window_end": "2006-04-15"
+  },
+  {
+   "case_id": "XC-0164",
+   "cik": "0000949876",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2006-09-07",
+   "window_start": "2004-09-07",
+   "window_end": "2008-09-06"
+  },
+  {
+   "case_id": "XC-0289",
+   "cik": "0000788920",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2009-10-29",
+   "window_start": "2007-10-30",
+   "window_end": "2011-10-29"
+  },
+  {
+   "case_id": "XC-0112",
+   "cik": "0000878436",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2005-08-01",
+   "window_start": "2003-08-02",
+   "window_end": "2007-08-01"
+  },
+  {
+   "case_id": "XC-0040",
+   "cik": "0000105006",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2003-10-21",
+   "window_start": "2001-10-21",
+   "window_end": "2005-10-20"
+  },
+  {
+   "case_id": "XC-0142",
+   "cik": "0000868725",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2006-05-11",
+   "window_start": "2004-05-11",
+   "window_end": "2008-05-10"
+  },
+  {
+   "case_id": "XC-0054",
+   "cik": "0000890821",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2004-03-18",
+   "window_start": "2002-03-19",
+   "window_end": "2006-03-18"
+  },
+  {
+   "case_id": "XC-0060",
+   "cik": "0000795551",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2004-04-23",
+   "window_start": "2002-04-24",
+   "window_end": "2006-04-23"
+  },
+  {
+   "case_id": "XC-0094",
+   "cik": "0000831547",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2005-03-15",
+   "window_start": "2003-03-16",
+   "window_end": "2007-03-15"
+  },
+  {
+   "case_id": "XC-0108",
+   "cik": "0001058027",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2005-07-15",
+   "window_start": "2003-07-16",
+   "window_end": "2007-07-15"
+  },
+  {
+   "case_id": "XC-0474",
+   "cik": "0001378140",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2016-09-12",
+   "window_start": "2014-09-13",
+   "window_end": "2018-09-12"
+  },
+  {
+   "case_id": "XC-0393",
+   "cik": "0001561627",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2013-04-02",
+   "window_start": "2011-04-03",
+   "window_end": "2015-04-02"
+  },
+  {
+   "case_id": "XC-0309",
+   "cik": "0001282631",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2010-05-12",
+   "window_start": "2008-05-12",
+   "window_end": "2012-05-11"
+  },
+  {
+   "case_id": "XC-0389",
+   "cik": "0001036262",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2013-03-08",
+   "window_start": "2011-03-09",
+   "window_end": "2015-03-08"
+  },
+  {
+   "case_id": "XC-0391",
+   "cik": "0001418862",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2013-03-18",
+   "window_start": "2011-03-19",
+   "window_end": "2015-03-18"
+  },
+  {
+   "case_id": "XC-0418",
+   "cik": "0001021604",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2014-08-14",
+   "window_start": "2012-08-14",
+   "window_end": "2016-08-13"
+  },
+  {
+   "case_id": "XC-0312",
+   "cik": "0000922237",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2010-05-17",
+   "window_start": "2008-05-17",
+   "window_end": "2012-05-16"
+  },
+  {
+   "case_id": "XC-0337",
+   "cik": "0001095981",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2011-05-05",
+   "window_start": "2009-05-05",
+   "window_end": "2013-05-04"
+  },
+  {
+   "case_id": "XC-0385",
+   "cik": "0001178104",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2013-01-31",
+   "window_start": "2011-02-01",
+   "window_end": "2015-01-31"
+  },
+  {
+   "case_id": "XC-0318",
+   "cik": "0000914139",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2010-07-20",
+   "window_start": "2008-07-20",
+   "window_end": "2012-07-19"
+  },
+  {
+   "case_id": "XC-0345",
+   "cik": "0000944480",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2011-08-09",
+   "window_start": "2009-08-09",
+   "window_end": "2013-08-08"
+  },
+  {
+   "case_id": "XC-0335",
+   "cik": "0001299130",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2011-04-27",
+   "window_start": "2009-04-27",
+   "window_end": "2013-04-26"
+  },
+  {
+   "case_id": "XC-0491",
+   "cik": "0001353487",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2017-07-27",
+   "window_start": "2015-07-28",
+   "window_end": "2019-07-27"
+  },
+  {
+   "case_id": "XC-0308",
+   "cik": "0001138830",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2010-05-12",
+   "window_start": "2008-05-12",
+   "window_end": "2012-05-11"
+  },
+  {
+   "case_id": "XC-0424",
+   "cik": "0001433607",
+   "split": "development",
+   "role": "trajectory",
+   "trigger_date": "2014-11-05",
+   "window_start": "2012-11-05",
+   "window_end": "2016-11-04"
+  },
+  {
+   "case_id": "XC-0521",
+   "cik": "0001394056",
+   "split": "evaluation",
+   "role": "format_check_pre_trigger_only",
+   "trigger_date": "2018-05-08",
+   "window_start": "2016-05-08",
+   "window_end": "2018-05-07"
+  },
+  {
+   "case_id": "XC-0519",
+   "cik": "0000744452",
+   "split": "evaluation",
+   "role": "format_check_pre_trigger_only",
+   "trigger_date": "2018-05-03",
+   "window_start": "2016-05-03",
+   "window_end": "2018-05-02"
+  },
+  {
+   "case_id": "XC-0506",
+   "cik": "0000351998",
+   "split": "evaluation",
+   "role": "format_check_pre_trigger_only",
+   "trigger_date": "2018-02-23",
+   "window_start": "2016-02-24",
+   "window_end": "2018-02-22"
+  },
+  {
+   "case_id": "XC-0632",
+   "cik": "0001715768",
+   "split": "evaluation",
+   "role": "format_check_pre_trigger_only",
+   "trigger_date": "2022-05-24",
+   "window_start": "2020-05-24",
+   "window_end": "2022-05-23"
+  },
+  {
+   "case_id": "XC-0660",
+   "cik": "0001498233",
+   "split": "evaluation",
+   "role": "format_check_pre_trigger_only",
+   "trigger_date": "2023-08-07",
+   "window_start": "2021-08-07",
+   "window_end": "2023-08-06"
+  },
+  {
+   "case_id": "XC-0670",
+   "cik": "0001401914",
+   "split": "evaluation",
+   "role": "format_check_pre_trigger_only",
+   "trigger_date": "2023-10-16",
+   "window_start": "2021-10-16",
+   "window_end": "2023-10-15"
+  }
+ ]
+}

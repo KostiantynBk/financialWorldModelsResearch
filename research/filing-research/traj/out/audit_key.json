@@ -1,0 +1,1069 @@
+{
+ "seed": 202612111,
+ "n_events_pool": 2712,
+ "n_filings_pool": 1430,
+ "items": {
+  "E01": {
+   "kind": "event",
+   "adsh": "0001299933-11-000199",
+   "event_index": 0,
+   "event": {
+    "type": "legal_or_investigation",
+    "status": "achieved",
+    "summary": "Partial settlement of supplier lawsuit: paid $327,113, accepted disputed inventory at reduced $1.5 million price; two counts remain preserved.",
+    "amount_usd": 1497461.83,
+    "counterparty": "supplier",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "thus reducing the total Inventory consideration from $1,670,677 to $1,497,461.83",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E02": {
+   "kind": "event",
+   "adsh": "0001193125-04-160688",
+   "event_index": 0,
+   "event": {
+    "type": "financing_debt",
+    "status": "achieved",
+    "summary": "Secured term note credit facility of up to $2M from an investor, with $650,000 drawn; 9% interest.",
+    "amount_usd": 2000000,
+    "counterparty": "lender",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "that provides [COMPANY] with a credit facility of up to $2,000,000.",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E03": {
+   "kind": "event",
+   "adsh": "0001104659-04-009343",
+   "event_index": 2,
+   "event": {
+    "type": "product_launch_or_availability",
+    "status": "planned",
+    "summary": "Company plans to introduce a number of new product offerings at an upcoming trade show later this month.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "we are excited about a number of new product offerings that we will be introducing",
+    "confidence": "medium"
+   },
+   "pack": 1
+  },
+  "E04": {
+   "kind": "event",
+   "adsh": "0001104659-08-070393",
+   "event_index": 1,
+   "event": {
+    "type": "delivery_or_shipment",
+    "status": "achieved",
+    "summary": "Shipped two new lasers to international customers in [Q3 Y+0], versus none a year earlier.",
+    "amount_usd": null,
+    "counterparty": "customer",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "shipped two new lasers to international customers, compared to none",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E05": {
+   "kind": "event",
+   "adsh": "0001095981-12-000026",
+   "event_index": 0,
+   "event": {
+    "type": "management_or_board_change",
+    "status": "achieved",
+    "summary": "A director notified the company of his retirement from the Board, effective [D+55].",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "of his decision to retire as a [PERSON] from the Company’s Board of Directors.",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E06": {
+   "kind": "event",
+   "adsh": "0001157523-10-004816",
+   "event_index": 1,
+   "event": {
+    "type": "order_or_contract",
+    "status": "achieved",
+    "summary": "Backlog includes a $3.4 million follow-on order from the initial OEM display engine customer.",
+    "amount_usd": 3400000,
+    "counterparty": "customer",
+    "first_of_kind": false,
+    "target_timing": null,
+    "quote": "includes a $3.4 million",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E07": {
+   "kind": "event",
+   "adsh": "0001437749-16-043299",
+   "event_index": 2,
+   "event": {
+    "type": "delivery_or_shipment",
+    "status": "planned",
+    "summary": "First commercial unit retrieved and being prepared for shipment to Japan for on-lease with Mitsui Engineering and Shipbuilding.",
+    "amount_usd": null,
+    "counterparty": "customer",
+    "first_of_kind": true,
+    "target_timing": "[Y+1]",
+    "quote": "in December we retrieved this [PRODUCT] to prepare it for shipment to Japan in [Y+1] where it will go on-lease with Mitsui Engineering and Shipbuilding.",
+    "confidence": "medium"
+   },
+   "pack": 1
+  },
+  "E08": {
+   "kind": "event",
+   "adsh": "0000950153-06-000463",
+   "event_index": 4,
+   "event": {
+    "type": "order_or_contract",
+    "status": "achieved",
+    "summary": "Received first order for sale of light engines.",
+    "amount_usd": null,
+    "counterparty": "customer",
+    "first_of_kind": true,
+    "target_timing": null,
+    "quote": "Received first order for sale of [PRODUCT] light engines.",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E09": {
+   "kind": "event",
+   "adsh": "0000351998-17-000030",
+   "event_index": 2,
+   "event": {
+    "type": "order_or_contract",
+    "status": "achieved",
+    "summary": "Additional Secure Elements enablement orders received for the Managed and Secure Programming platform.",
+    "amount_usd": null,
+    "counterparty": "customer",
+    "first_of_kind": false,
+    "target_timing": null,
+    "quote": "Secure Elements enablement orders received",
+    "confidence": "medium"
+   },
+   "pack": 1
+  },
+  "E10": {
+   "kind": "event",
+   "adsh": "0001299933-09-004252",
+   "event_index": 2,
+   "event": {
+    "type": "production_or_capacity",
+    "status": "planned",
+    "summary": "Company intends to ramp up capacity and resources for expected customer demand.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "The company looks to ramp up capacity and resources with the expected customer",
+    "confidence": "low"
+   },
+   "pack": 1
+  },
+  "E11": {
+   "kind": "event",
+   "adsh": "0001193125-12-200659",
+   "event_index": 1,
+   "event": {
+    "type": "results_or_guidance",
+    "status": "reported_result",
+    "summary": "System revenue backlog about $4.7 million, orders for seven instruments, down from 16 instruments.",
+    "amount_usd": 4700000,
+    "counterparty": "customer",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "The Company’s system revenue backlog totaled approximately $4.7 million as of [D-31]",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E12": {
+   "kind": "event",
+   "adsh": "0001188112-07-002177",
+   "event_index": 1,
+   "event": {
+    "type": "delivery_or_shipment",
+    "status": "achieved",
+    "summary": "Completed all system integration services for a Middle East national ID program and handed day-to-day operations to the customer.",
+    "amount_usd": null,
+    "counterparty": "customer",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "successfully completed all system integration services for a National ID program in the Middle East",
+    "confidence": "high"
+   },
+   "pack": 1
+  },
+  "E13": {
+   "kind": "event",
+   "adsh": "0001036262-13-000011",
+   "event_index": 0,
+   "event": {
+    "type": "results_or_guidance",
+    "status": "reported_result",
+    "summary": "[Y-1] net revenues $43.4M, net earnings $2.2M; [Q4 Y-1] revenues $8.3M, bookings $9.3M, backlog $4.2M.",
+    "amount_usd": 43400000,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "[Y-1] net revenues were $43.4 million as compared with [Y-2] net revenues of $47.3 million.",
+    "confidence": "high"
+   },
+   "pack": 2
+  },
+  "E14": {
+   "kind": "event",
+   "adsh": "0001144204-15-003959",
+   "event_index": 1,
+   "event": {
+    "type": "regulatory_or_certification",
+    "status": "reported_result",
+    "summary": "Six-month CARENET data presented at LINC: one non-device-related MACCE, patent carotid arteries, no restenosis concern.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "6 month data at a late breaking trial session at the LINC Meeting.",
+    "confidence": "high"
+   },
+   "pack": 2
+  },
+  "E15": {
+   "kind": "event",
+   "adsh": "0001144204-06-023992",
+   "event_index": 0,
+   "event": {
+    "type": "financing_equity",
+    "status": "achieved",
+    "summary": "Agreed $24M private placement of 12,291,934 common shares at $1.9525 plus warrants for 6,145,967 shares at $2.08, led by an investor group.",
+    "amount_usd": 24000000,
+    "counterparty": "investor",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "providing for the private placement of 12,291,934 shares of common stock of the Company at a purchase price of $1.9525 per share",
+    "confidence": "high"
+   },
+   "pack": 2
+  },
+  "E16": {
+   "kind": "event",
+   "adsh": "0001178913-14-002673",
+   "event_index": 4,
+   "event": {
+    "type": "order_or_contract",
+    "status": "achieved",
+    "summary": "PetroSmart awarded major 15-year contract from a government ministry in Southern Africa.",
+    "amount_usd": null,
+    "counterparty": "government",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "oti PetroSmart was awarded a major 15-year contract from a government ministry in Southern Africa to supply its [PRODUCT] management system.",
+    "confidence": "high"
+   },
+   "pack": 2
+  },
+  "E17": {
+   "kind": "event",
+   "adsh": "0000950137-06-003053",
+   "event_index": 2,
+   "event": {
+    "type": "regulatory_or_certification",
+    "status": "planned",
+    "summary": "Full satraplatin NDA filing (rolling submission by partner) expected to be completed before end of [Y+0].",
+    "amount_usd": null,
+    "counterparty": "regulator",
+    "first_of_kind": null,
+    "target_timing": "[Y+0]",
+    "quote": "Completion of full NDA filing is expected before the end of [Y+0].",
+    "confidence": "high"
+   },
+   "pack": 2
+  },
+  "E18": {
+   "kind": "event",
+   "adsh": "0001144204-06-017918",
+   "event_index": 0,
+   "event": {
+    "type": "listing_or_compliance",
+    "status": "achieved",
+    "summary": "Nasdaq notice of pending delisting from National Market for equity shortfall; company plans to request a hearing, may consider Capital Market.",
+    "amount_usd": null,
+    "counterparty": "exchange",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "The Company plans to request a hearing before the Nasdaq Listing Qualifications Panel to review the Staff determination to delist the Company’s common stock",
+    "confidence": "high"
+   },
+   "pack": 2
+  },
+  "E19": {
+   "kind": "event",
+   "adsh": "0001493152-18-015669",
+   "event_index": 0,
+   "event": {
+    "type": "results_or_guidance",
+    "status": "reported_result",
+    "summary": "October monthly sales of $1.05 million, up 180% from $0.37 million a year earlier, from six acquisitions in the year.",
+    "amount_usd": 1050000,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "today that the Company generated sales of $1.05 million for the month of October, as compared to $0.37 million in [M-13],",
+    "confidence": "high"
+   },
+   "pack": 2
+  },
+  "E20": {
+   "kind": "event",
+   "adsh": "0001095981-10-000004",
+   "event_index": 4,
+   "event": {
+    "type": "regulatory_or_certification",
+    "status": "updated",
+    "summary": "FDA requested a Pre-Market Approval application for soft tissue filling claims; pre-IDE meeting requested.",
+    "amount_usd": null,
+    "counterparty": "regulator",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "The FDA provided a response on our regulatory path, for which they have requested a Pre-Market Approval application for ‘soft tissue filling’ claims.",
+    "confidence": "high"
+   },
+   "pack": 3
+  },
+  "E21": {
+   "kind": "event",
+   "adsh": "0001171843-13-001770",
+   "event_index": 0,
+   "event": {
+    "type": "production_or_capacity",
+    "status": "achieved",
+    "summary": "Established a new 3,200 sq ft material characterization and testing laboratory in Ohio for materials and machine qualification.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "announced today that it established a new material characterization and testing facility in St. Clairsville, Ohio.",
+    "confidence": "medium"
+   },
+   "pack": 3
+  },
+  "E22": {
+   "kind": "event",
+   "adsh": "0001104659-08-070393",
+   "event_index": 0,
+   "event": {
+    "type": "results_or_guidance",
+    "status": "reported_result",
+    "summary": "[Q3 Y+0] total revenues $1,598,000, up 20 percent; net loss $285,000.",
+    "amount_usd": 1598000,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "[Q3 Y+0] total revenues were $1,598,000, a 20 percent",
+    "confidence": "high"
+   },
+   "pack": 3
+  },
+  "E23": {
+   "kind": "event",
+   "adsh": "0001437749-15-016917",
+   "event_index": 2,
+   "event": {
+    "type": "partnership_or_licensing",
+    "status": "achieved",
+    "summary": "Technical Advisory Panel established to gather feedback from industry participants and potential customers.",
+    "amount_usd": null,
+    "counterparty": "partner",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "We also established a Technical Advisory Panel (TAP), which will be instrumental in gathering technical and commercial feedback from industry participants and potential customers.",
+    "confidence": "low"
+   },
+   "pack": 3
+  },
+  "E24": {
+   "kind": "event",
+   "adsh": "0001157523-08-009030",
+   "event_index": 3,
+   "event": {
+    "type": "regulatory_or_certification",
+    "status": "achieved",
+    "summary": "Externally validated MEMS scanning mirror shock resistance, exceeding OEM requirements twofold, tested by Fraunhofer Institute.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "The company externally validated key shock-resistance reliability",
+    "confidence": "medium"
+   },
+   "pack": 3
+  },
+  "E25": {
+   "kind": "event",
+   "adsh": "0001493152-18-011822",
+   "event_index": 2,
+   "event": {
+    "type": "production_or_capacity",
+    "status": "planned",
+    "summary": "Installing a bulk industrial gas fill plant at Clearwater facilities, expected to lift combined gross margins 3 to 5 points.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "is currently in the process of installing a bulk industrial gas fill plant",
+    "confidence": "medium"
+   },
+   "pack": 3
+  },
+  "E26": {
+   "kind": "event",
+   "adsh": "0001193125-13-187759",
+   "event_index": 1,
+   "event": {
+    "type": "financing_equity",
+    "status": "achieved",
+    "summary": "Warrants for 406,954, 91,302 and 71,569 Class A shares issued to lender with the drawdown, exercise price $4.42.",
+    "amount_usd": null,
+    "counterparty": "lender",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "Each warrant was issued with an exercise price per share of $4.42.",
+    "confidence": "high"
+   },
+   "pack": 3
+  },
+  "E27": {
+   "kind": "event",
+   "adsh": "0000909012-06-000062",
+   "event_index": 2,
+   "event": {
+    "type": "delay_setback_or_loss",
+    "status": "cancelled_or_delayed",
+    "summary": "Fiscal fourth quarter sales were hurt by delays in expected new contract awards and raw material availability; some delays affect [FY+0] Q1.",
+    "amount_usd": null,
+    "counterparty": "customer",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "sales in our fiscal fourth quarter were adversely affected by delays in anticipated new contract awards and the availability of raw materials.",
+    "confidence": "high"
+   },
+   "pack": 3
+  },
+  "E28": {
+   "kind": "event",
+   "adsh": "0001437749-16-035503",
+   "event_index": 0,
+   "event": {
+    "type": "financing_equity",
+    "status": "achieved",
+    "summary": "Priced best efforts offering of 595,000 units at $6.75 with 0.3 warrant each; gross proceeds about $4.0M.",
+    "amount_usd": 4016250,
+    "counterparty": "investor",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "announced today the pricing of a best efforts public offering of 595,000 units (the “Units”), at a price of $6.75 per Unit",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E29": {
+   "kind": "event",
+   "adsh": "0001104659-06-049198",
+   "event_index": 1,
+   "event": {
+    "type": "regulatory_or_certification",
+    "status": "achieved",
+    "summary": "CO2 TMR Heart Laser received marketing approval in Japan.",
+    "amount_usd": null,
+    "counterparty": "regulator",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "CO2 TMR Heart Laser technology received marketing",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E30": {
+   "kind": "event",
+   "adsh": "0001213900-22-070129",
+   "event_index": 2,
+   "event": {
+    "type": "financing_debt",
+    "status": "achieved",
+    "summary": "Tier-1 partner funded JPY 5.8 billion (~$39 million) term loan at 1.0%, repayable at CPS close; proceeds repaid Trinity loan.",
+    "amount_usd": 39000000,
+    "counterparty": "lender",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "funded a term loan in the amount of JPY 5.8 billion (~$39 million) at an annual interest rate of",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E31": {
+   "kind": "event",
+   "adsh": "0001036262-14-000006",
+   "event_index": 1,
+   "event": {
+    "type": "management_or_board_change",
+    "status": "planned",
+    "summary": "Director aged 79 will not stand for re-election at annual meeting; board returns to six.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": "[D+75]",
+    "quote": "notified [COMPANY] Corporation (the \"Company\") of his decision to not stand for re-election as a Director of the Company at the [Y+0] Annual Meeting of Stockholders",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E32": {
+   "kind": "event",
+   "adsh": "0001104659-10-017184",
+   "event_index": 4,
+   "event": {
+    "type": "delivery_or_shipment",
+    "status": "achieved",
+    "summary": "Shipped 250 single use [PRODUCT] disposable sets and six consoles internationally in [Q4 Y-1].",
+    "amount_usd": null,
+    "counterparty": "customer",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "shipped 250 single use [PRODUCT] disposable",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E33": {
+   "kind": "event",
+   "adsh": "0001193125-18-090639",
+   "event_index": 5,
+   "event": {
+    "type": "product_launch_or_availability",
+    "status": "achieved",
+    "summary": "Announced new acceleration system with eight V100 SXM2 modules and released new OEM video display systems.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "Released new OEM video display systems used in the production of live events, television broadcasts, theater effects, and special effects for concert tours.",
+    "confidence": "medium"
+   },
+   "pack": 4
+  },
+  "E34": {
+   "kind": "event",
+   "adsh": "0001095981-10-000004",
+   "event_index": 5,
+   "event": {
+    "type": "regulatory_or_certification",
+    "status": "achieved",
+    "summary": "Filed a device application with Japan's MHLW for the system.",
+    "amount_usd": null,
+    "counterparty": "regulator",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "In Japan, we recently filed a device application with MHLW for the [PRODUCT] System",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E35": {
+   "kind": "event",
+   "adsh": "0001104659-09-025969",
+   "event_index": 0,
+   "event": {
+    "type": "other_material",
+    "status": "achieved",
+    "summary": "Board approved option exchange program letting employees and directors swap options struck at $0.30 or more for new options; offer commenced, expires [D+25].",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "exchange program pursuant to which current employees (including executive",
+    "confidence": "medium"
+   },
+   "pack": 4
+  },
+  "E36": {
+   "kind": "event",
+   "adsh": "0001104659-06-070920",
+   "event_index": 3,
+   "event": {
+    "type": "product_launch_or_availability",
+    "status": "planned",
+    "summary": "Company expects satraplatin approval in mid-[Y+1] and launch soon thereafter.",
+    "amount_usd": null,
+    "counterparty": "regulator",
+    "first_of_kind": null,
+    "target_timing": "mid-[Y+1]",
+    "quote": "approval of satraplatin in mid-[Y+1] and launch satraplatin soon thereafter.",
+    "confidence": "medium"
+   },
+   "pack": 4
+  },
+  "E37": {
+   "kind": "event",
+   "adsh": "0001193125-04-104441",
+   "event_index": 0,
+   "event": {
+    "type": "partnership_or_licensing",
+    "status": "achieved",
+    "summary": "Formed 50/50 joint venture FT Solutions LLC with Headwaters to combine and license iron-based GTL technologies.",
+    "amount_usd": null,
+    "counterparty": "partner",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "have formed a 50/50 joint venture between the two companies to combine their respective iron-based Fischer-Tropsch gas-to-liquids (GTL) technologies.",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E38": {
+   "kind": "event",
+   "adsh": "0001493152-19-011079",
+   "event_index": 0,
+   "event": {
+    "type": "management_or_board_change",
+    "status": "achieved",
+    "summary": "A director resigned from the board, stated not due to any disagreement.",
+    "amount_usd": null,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "[D-2], Mr. [PERSON] notified [COMPANY], Inc. (the “Company”) of his resignation as a member",
+    "confidence": "high"
+   },
+   "pack": 4
+  },
+  "E39": {
+   "kind": "event",
+   "adsh": "0001144204-09-026543",
+   "event_index": 3,
+   "event": {
+    "type": "delay_setback_or_loss",
+    "status": "achieved",
+    "summary": "Income tax charge of about $2.0 million for valuation allowance against deferred tax assets.",
+    "amount_usd": 2000000,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "income tax charge of approximately $2.0 million related to a valuation",
+    "confidence": "high"
+   },
+   "pack": 5
+  },
+  "E40": {
+   "kind": "event",
+   "adsh": "0001275287-07-000639",
+   "event_index": 0,
+   "event": {
+    "type": "results_or_guidance",
+    "status": "reported_result",
+    "summary": "First fiscal quarter revenues $35.4M versus $41,000 a year earlier, due to acquired nitrogen plant; net loss to common $8.7M.",
+    "amount_usd": 35400000,
+    "counterparty": "none",
+    "first_of_kind": null,
+    "target_timing": null,
+    "quote": "For the three months ended [D-40], [COMPANY] reported revenues of $35.4",
+    "confidence": "high"
+   },
+   "pack": 5
+  },
+  "D01": {
+   "kind": "doc",
+   "adsh": "0001193125-06-205617",
+   "n_events": 3,
+   "events": [
+    {
+     "type": "regulatory_or_certification",
+     "status": "achieved",
+     "summary": "Phase 2 BPH trial of ozarelix met primary endpoint with high statistical significance; safe and well tolerated.",
+     "amount_usd": null,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "met the primary endpoint. The results were highly statistically significant (p<0.0001)",
+     "confidence": "high"
+    },
+    {
+     "type": "regulatory_or_certification",
+     "status": "planned",
+     "summary": "Plans to present information package to the FDA by beginning of [Y+1] and move ozarelix toward Phase 3.",
+     "amount_usd": null,
+     "counterparty": "regulator",
+     "first_of_kind": null,
+     "target_timing": "[Y+1]",
+     "quote": "which we expect to present to the FDA by the beginning of [Y+1]",
+     "confidence": "medium"
+    },
+    {
+     "type": "other_material",
+     "status": "achieved",
+     "summary": "Completion of first Phase II study triggers an obligation to pay licensor Zentaris a one million Euro milestone payment.",
+     "amount_usd": null,
+     "counterparty": "partner",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "the Company is obligated to make a milestone payment to Zentaris of one million Euros",
+     "confidence": "medium"
+    }
+   ],
+   "pack": 5
+  },
+  "D02": {
+   "kind": "doc",
+   "adsh": "0001144204-08-030020",
+   "n_events": 2,
+   "events": [
+    {
+     "type": "results_or_guidance",
+     "status": "reported_result",
+     "summary": "Third quarter net sales rose 29% to $7.6 million; net income $99,000 despite inventory reserve method change.",
+     "amount_usd": 7600000,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "net sales for the third quarter increased 29% to $7.6 million compared to $5.9",
+     "confidence": "high"
+    },
+    {
+     "type": "production_or_capacity",
+     "status": "achieved",
+     "summary": "Completed move of facility into new Irvine facility in late April; normal operations resumed, bulk of ~$500,000 move costs expected in Q4.",
+     "amount_usd": 500000,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "We completed the move into our new Irvine facility in late",
+     "confidence": "medium"
+    }
+   ],
+   "pack": 5
+  },
+  "D03": {
+   "kind": "doc",
+   "adsh": "0001003297-10-000106",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "management_or_board_change",
+     "status": "achieved",
+     "summary": "Base salary of an executive officer raised to $170,000 from $165,000 per compensation committee approval.",
+     "amount_usd": 170000,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "[PERSON]’s new base annual salary is $170,000 (his prior salary was $165,000).",
+     "confidence": "low"
+    }
+   ],
+   "pack": 5
+  },
+  "D04": {
+   "kind": "doc",
+   "adsh": "0001036262-14-000056",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "management_or_board_change",
+     "status": "achieved",
+     "summary": "A long-serving director and co-founder passed away; board reduced to five directors, committees reconfigured and IP Committee dissolved.",
+     "amount_usd": null,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "the Board of Directors determined to reduce the number of directors comprising the full Board to five, three of whom are independent",
+     "confidence": "high"
+    }
+   ],
+   "pack": 5
+  },
+  "D05": {
+   "kind": "doc",
+   "adsh": "0001437749-12-011957",
+   "n_events": 0,
+   "events": [],
+   "pack": 5
+  },
+  "D06": {
+   "kind": "doc",
+   "adsh": "0001193125-11-129100",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "financing_equity",
+     "status": "achieved",
+     "summary": "Entered 24-month committed equity line allowing sale of up to $40M of common stock to Azimuth; 225,000 commitment shares issued.",
+     "amount_usd": 40000000,
+     "counterparty": "investor",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "we may, subject to certain customary conditions, require Azimuth to purchase up to $40.0 million of shares of our common stock over the 24-month",
+     "confidence": "high"
+    }
+   ],
+   "pack": 5
+  },
+  "D07": {
+   "kind": "doc",
+   "adsh": "0001144204-08-002944",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "other_material",
+     "status": "achieved",
+     "summary": "Fourth amendment to Rights Agreement so the pending private placement is not a triggering event.",
+     "amount_usd": null,
+     "counterparty": "other",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "the private placement contemplated by the Securities Purchase Agreement, previously disclosed in the Company’s Current Report on Form 8-K dated [D-36], and the transactions contemplated thereby will not be deemed a “triggering event”",
+     "confidence": "medium"
+    }
+   ],
+   "pack": 5
+  },
+  "D08": {
+   "kind": "doc",
+   "adsh": "0001275287-06-001744",
+   "n_events": 0,
+   "events": [],
+   "pack": 5
+  },
+  "D09": {
+   "kind": "doc",
+   "adsh": "0001299933-10-004403",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "management_or_board_change",
+     "status": "achieved",
+     "summary": "CFO departs under separation agreement; a sitting director becomes CFO, Treasurer and Secretary at $115,000 salary.",
+     "amount_usd": 115000,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "Effective [D+19], [PERSON] J. [PERSON], a director of the registrant, will become the Chief Financial [PERSON], Treasurer and Secretary of the registrant",
+     "confidence": "high"
+    }
+   ],
+   "pack": 5
+  },
+  "D10": {
+   "kind": "doc",
+   "adsh": "0001144204-07-021540",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "management_or_board_change",
+     "status": "updated",
+     "summary": "Amended letter agreement with head of radiation oncology division: higher salary, longer severance, retention bonus tied to division transaction or restructuring.",
+     "amount_usd": null,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "entered into a letter agreement with Michael J. Ryan in connection with his employment",
+     "confidence": "medium"
+    }
+   ],
+   "pack": 5
+  },
+  "D11": {
+   "kind": "doc",
+   "adsh": "0001398344-11-000298",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "listing_or_compliance",
+     "status": "updated",
+     "summary": "Nasdaq approved transfer to Capital Market; bid-price compliance period expected to extend an extra 180 days to [D+186].",
+     "amount_usd": null,
+     "counterparty": "exchange",
+     "first_of_kind": null,
+     "target_timing": "[D+186]",
+     "quote": "received approval from The NASDAQ Stock Market LLC (“NASDAQ”) to transfer the listing of its common stock from the NASDAQ Global Market to the NASDAQ Capital Market",
+     "confidence": "high"
+    }
+   ],
+   "pack": 5
+  },
+  "D12": {
+   "kind": "doc",
+   "adsh": "0001275287-06-004278",
+   "n_events": 3,
+   "events": [
+    {
+     "type": "results_or_guidance",
+     "status": "reported_result",
+     "summary": "Third quarter revenues of $19.7 million (vs $1.9 million) driven by acquired fertilizer plant; net loss $12.0 million; cash $65.6 million.",
+     "amount_usd": 19700000,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "For the third fiscal quarter ended [D-40], [COMPANY] had revenues of $19.7 million compared to $1.9 million for the corresponding period in [Y-1].",
+     "confidence": "high"
+    },
+    {
+     "type": "partnership_or_licensing",
+     "status": "achieved",
+     "summary": "Entered Joint Development Agreement with Peabody Energy to develop coal-to-liquids plants near mine mouths, 10,000 to 30,000 barrels per day.",
+     "amount_usd": null,
+     "counterparty": "partner",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "entering into a Joint Development Agreement with Peabody Energy to jointly look at the development of plants located at or near mine mouths of Peabody coal properties",
+     "confidence": "high"
+    },
+    {
+     "type": "production_or_capacity",
+     "status": "achieved",
+     "summary": "Entered professional services agreement with Kiewit and began front end engineering and design work to convert the fertilizer plant to coal gasification.",
+     "amount_usd": null,
+     "counterparty": "supplier",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "entering into a Professional Services Agreement with Kiewit Energy Company, Houston, Texas, and beginning the Front End Engineering and Design work for the conversion with WorleyParsons in [M-2].",
+     "confidence": "medium"
+    }
+   ],
+   "pack": 5
+  },
+  "D13": {
+   "kind": "doc",
+   "adsh": "0001493152-18-015382",
+   "n_events": 1,
+   "events": [
+    {
+     "type": "other_material",
+     "status": "achieved",
+     "summary": "Share repurchase agreement: bought all 1,000,000 Series A Preferred shares for $1,000,000 cash plus 5,000,000 restricted common shares; preferred class cancelled.",
+     "amount_usd": 1000000,
+     "counterparty": "investor",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "The purchase price for the Series A Preferred was $1,000,000 cash and 5,000,000 shares of restricted common stock valued",
+     "confidence": "high"
+    }
+   ],
+   "pack": 5
+  },
+  "D14": {
+   "kind": "doc",
+   "adsh": "0001193125-14-089067",
+   "n_events": 2,
+   "events": [
+    {
+     "type": "m_and_a_or_asset_sale",
+     "status": "achieved",
+     "summary": "Acquired substantially all assets and real property of Machin-A-Mation, a Michigan machine shop, for about $5.0 million.",
+     "amount_usd": 5000000,
+     "counterparty": "target",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "for an aggregate purchase price of approximately $5.0 million (the \"Machin-A-Mation Acquisition\").",
+     "confidence": "high"
+    },
+    {
+     "type": "m_and_a_or_asset_sale",
+     "status": "achieved",
+     "summary": "Acquired all shares of MWT, German industrial microwave maker, for about $4.8 million in cash.",
+     "amount_usd": 4800000,
+     "counterparty": "target",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "[PERSON] acquired MWT for approximately $4.8 million in cash as part of the Company’s vertical integration strategy.",
+     "confidence": "high"
+    }
+   ],
+   "pack": 5
+  },
+  "D15": {
+   "kind": "doc",
+   "adsh": "0001178913-15-001586",
+   "n_events": 6,
+   "events": [
+    {
+     "type": "results_or_guidance",
+     "status": "reported_result",
+     "summary": "[Q1 Y+0] revenue down 4% to $5.0M; net loss from continuing operations $2.1M; cash and investments $15.8M.",
+     "amount_usd": 5000000,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "Total revenues decreased 4% to $5.0 million from $5.2 million in the same year-ago period.",
+     "confidence": "high"
+    },
+    {
+     "type": "legal_or_investigation",
+     "status": "achieved",
+     "summary": "Favorable court ruling that T-Mobile NFC phones infringe company patent.",
+     "amount_usd": null,
+     "counterparty": "other",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "Received favorable ruling from the U.S. District Court, Southern District of New York, that certain mobile phones sold by T-Mobile USA, Inc. enabled with NFC technology infringe",
+     "confidence": "high"
+    },
+    {
+     "type": "delivery_or_shipment",
+     "status": "achieved",
+     "summary": "Deployed WAVE NFC payment system to Taiwan Mobile Payment Co., a consortium of Taiwanese banks.",
+     "amount_usd": null,
+     "counterparty": "customer",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "Deployed the oti WAVE NFC payment system to Taiwan Mobile Payment Co., a consortium of regional banks in Taiwan.",
+     "confidence": "high"
+    },
+    {
+     "type": "product_launch_or_availability",
+     "status": "achieved",
+     "summary": "Introduced TRIO Countertop, a new EMV-compliant version of the TRIO reader.",
+     "amount_usd": null,
+     "counterparty": "none",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "Introduced TRIO Countertop, a new version of its popular TRIO reader",
+     "confidence": "high"
+    },
+    {
+     "type": "order_or_contract",
+     "status": "achieved",
+     "summary": "Awarded global tender from an emerging multinational oil company for NFC-based petroleum payment system.",
+     "amount_usd": null,
+     "counterparty": "customer",
+     "first_of_kind": null,
+     "target_timing": null,
+     "quote": "Awarded a global tender for [PRODUCT] from an emerging multinational oil company",
+     "confidence": "high"
+    },
+    {
+     "type": "order_or_contract",
+     "status": "achieved",
+     "summary": "Five-year contract extension for parking management system from a local authority entity.",
+     "amount_usd": null,
+     "counterparty": "customer",
+     "first_of_kind": false,
+     "target_timing": null,
+     "quote": "Secured a five-year contract extension from the Local Government Economic Services of the Local Authority Ltd. for oti's [PRODUCT] parking management system.",
+     "confidence": "high"
+    }
+   ],
+   "pack": 5
+  }
+ }
+}

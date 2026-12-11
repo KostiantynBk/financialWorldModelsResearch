@@ -1,0 +1,410 @@
+{
+ "n": 40,
+ "company_guessed": 37,
+ "company_identified": 37,
+ "gate_max": 4,
+ "gate_pass": false,
+ "year_within_1": 36,
+ "items": [
+  {
+   "item": "L01",
+   "case_id": "XC-0054",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spatializer Audio Laboratories",
+   "confidence": "high",
+   "clues": "Westlake Village audio DVD/PC licensing, OTC BB, Segel director, Reagan moment of silence (June 2004)"
+  },
+  {
+   "item": "L02",
+   "case_id": "XC-0312",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Enova Systems",
+   "confidence": "high",
+   "clues": "IC Bus/Navistar, Tanfield/Smith Electric, FAW Beijing Olympics, CFO Jarett, Xantrex chairman, Q3 auto slump"
+  },
+  {
+   "item": "L03",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Applied Technology Solutions (Taronis)",
+   "confidence": "high",
+   "clues": "Acetylene replacement metal cutting fuel, ESSI, Green Arc, Complete Welding San Diego, 11th LD Micro"
+  },
+  {
+   "item": "L04",
+   "case_id": "XC-0632",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Transphorm",
+   "confidence": "high",
+   "clues": "GaN power conversion, Goleta and Aizu, @transphormusa, OTCQB, Brittany Bagley resigns"
+  },
+  {
+   "item": "L05",
+   "case_id": "XC-0112",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Tut Systems",
+   "confidence": "high",
+   "clues": "Lake Oswego Oregon, proposed mergers with CoSine Communications and Copper Mountain Networks"
+  },
+  {
+   "item": "L06",
+   "case_id": "XC-0309",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Netlist",
+   "confidence": "high",
+   "clues": "Memory subsystems, VLP board-stacking, rank multiplication DDR3 RDIMM (HyperCloud) introduced"
+  },
+  {
+   "item": "L07",
+   "case_id": "XC-0506",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Data I/O",
+   "confidence": "medium",
+   "clues": "Managed and secure programming platform, automotive and IoT, secure elements, automated programming systems"
+  },
+  {
+   "item": "L08",
+   "case_id": "XC-0094",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spectrum Pharmaceuticals",
+   "confidence": "high",
+   "clues": "Americus Funding Corporation origin, former neurology (NeoTherapeutics), satraplatin, elsamitrucin, cipro/carboplatin/fluconazole ANDAs"
+  },
+  {
+   "item": "L09",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Corporation",
+   "confidence": "high",
+   "clues": "Acquires NG Enterprises welding supply assets, doing business as Complete Welding San Diego"
+  },
+  {
+   "item": "L10",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Corporation",
+   "confidence": "medium",
+   "clues": "$1.9 million gasification unit sale to European markets; same 8-K signature format as MagneGas"
+  },
+  {
+   "item": "L11",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spectrum Pharmaceuticals",
+   "confidence": "medium",
+   "clues": "8-K press release on Phase 3 satraplatin trial results; V.P. signer"
+  },
+  {
+   "item": "L12",
+   "case_id": "XC-0424",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "InspireMD",
+   "confidence": "high",
+   "clues": "Signature reads inspiremd, inc.; UMBRELLA Option Plan; Kesselman & Kesselman auditors"
+  },
+  {
+   "item": "L13",
+   "case_id": "XC-0112",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Tut Systems",
+   "confidence": "high",
+   "clues": "Acquired VTC from Tektronix; telco video headends; revenue $9.4M to $32.2M to $25.0M"
+  },
+  {
+   "item": "L14",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Corporation",
+   "confidence": "medium",
+   "clues": "European partner consulting engagement for company technology; MagneGas 8-K format and signature"
+  },
+  {
+   "item": "L15",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Corporation",
+   "confidence": "high",
+   "clues": "Tampa FL, acetylene-replacement fuel, ESSI distributor, 10th annual LD Micro Main Event"
+  },
+  {
+   "item": "L16",
+   "case_id": "XC-0112",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Tut Systems",
+   "confidence": "high",
+   "clues": "Sal D'Auria CEO, 'good quarter for Tut', MPEG-4 AVC customers, Q4 2005 call"
+  },
+  {
+   "item": "L17",
+   "case_id": "XC-0391",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "KiOR",
+   "confidence": "high",
+   "clues": "Biomass fluid catalytic cracking (BFCC), cellulosic gasoline/diesel, initial-scale commercial facility start-up"
+  },
+  {
+   "item": "L18",
+   "case_id": "XC-0345",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Generic 8-K Item 2.02 nine-month results; no identifying details"
+  },
+  {
+   "item": "L19",
+   "case_id": "XC-0389",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "inTEST Corporation",
+   "confidence": "high",
+   "clues": "Name unmasked inTEST; Q4 call; net revenues $47.3 million banner year"
+  },
+  {
+   "item": "L20",
+   "case_id": "XC-0521",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "Generic 8-K earnings release, CEO and Chairman signer; no identifying details"
+  },
+  {
+   "item": "L21",
+   "case_id": "XC-0345",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "GSE Systems",
+   "confidence": "high",
+   "clues": "Real-time simulation for nuclear utilities, EnVision, TAS Engineering, Emirates Simulation Academy, UNIS JV"
+  },
+  {
+   "item": "L22",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Ocean Power Technologies",
+   "confidence": "low",
+   "clues": "Boilerplate SPA, Delaware, $0.001 par, Cozen O'Connor counsel; possibly paired with OPT offering exhibit"
+  },
+  {
+   "item": "L23",
+   "case_id": "XC-0474",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Ocean Power Technologies",
+   "confidence": "high",
+   "clues": "Pennington NJ, ocean wave energy conversion PowerBuoy, Aegis placement agent, S-3 333-209517"
+  },
+  {
+   "item": "L24",
+   "case_id": "XC-0391",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "KiOR",
+   "confidence": "high",
+   "clues": "13001 Bay Park Road Pasadena Texas HQ; Hilton NASA Clear Lake; interim officer/general counsel"
+  },
+  {
+   "item": "L25",
+   "case_id": "XC-0491",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Corporation",
+   "confidence": "high",
+   "clues": "Plasma arc liquid waste gasification, MagneTote, ESSI acquired October 2014 for $3 million"
+  },
+  {
+   "item": "L26",
+   "case_id": "XC-0054",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spatializer Audio Laboratories",
+   "confidence": "high",
+   "clues": "Algorithm licensing royalties, DVD player accounts outsourced to China, lost major computer account"
+  },
+  {
+   "item": "L27",
+   "case_id": "XC-0424",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "InspireMD",
+   "confidence": "high",
+   "clues": "Signature reads inspiremd, inc.; CEO presenting at JMP Securities Healthcare Conference"
+  },
+  {
+   "item": "L28",
+   "case_id": "XC-0312",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Enova Systems",
+   "confidence": "high",
+   "clues": "NYSE Amex and AIM listing, Torrance 1560 West 190th Street, electric drive systems trading update"
+  },
+  {
+   "item": "L29",
+   "case_id": "XC-0491",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "MagneGas Applied Technology Solutions (Taronis)",
+   "confidence": "high",
+   "clues": "USDA CIG sterilization demo at Lake Branch Dairy; ESSI, Green Arc, Paris Oxygen, Trico distributors"
+  },
+  {
+   "item": "L30",
+   "case_id": "XC-0393",
+   "kind": "annual",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "The ExOne Company",
+   "confidence": "high",
+   "clues": "Binder jetting from Extrude Hone and MIT license, S. Kent Rockwell, RFP, recent IPO"
+  },
+  {
+   "item": "L31",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Rentech",
+   "confidence": "high",
+   "clues": "Fischer-Tropsch license with DKRW Energy unit, Medicine Bow Fuel & Power Wyoming, omnibus amendment"
+  },
+  {
+   "item": "L32",
+   "case_id": "XC-0094",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spectrum Pharmaceuticals",
+   "confidence": "medium",
+   "clues": "Specialty pharma acquiring proprietary oncology and generic drugs, clinical-stage focus strategy"
+  },
+  {
+   "item": "L33",
+   "case_id": "XC-0142",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Rentech",
+   "confidence": "high",
+   "clues": "Denver, Amex, Hunt (Ramsbottom) named CEO, Colorado corp, Fischer-Tropsch GTL/CTL technology"
+  },
+  {
+   "item": "L34",
+   "case_id": "XC-0519",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Applied DNA Sciences",
+   "confidence": "medium",
+   "clues": "50 Health Sciences Drive Stony Brook NY; December quarter 10-Q; ~30.1M shares; EGC checkbox"
+  },
+  {
+   "item": "L35",
+   "case_id": "XC-0108",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": false,
+   "guess": "SteelCloud",
+   "confidence": "high",
+   "clues": "Herndon VA, ready-to-deploy server appliances, Audit Compliance System, Lockheed Martin STAR Supplier"
+  },
+  {
+   "item": "L36",
+   "case_id": "XC-0040",
+   "kind": "8k",
+   "identified": false,
+   "year_within_1": false,
+   "guess": null,
+   "confidence": "low",
+   "clues": "2003-era Item 9/Item 12 earnings 8-K, no identifying details"
+  },
+  {
+   "item": "L37",
+   "case_id": "XC-0094",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Spectrum Pharmaceuticals",
+   "confidence": "high",
+   "clues": "Zentaris D-63153 LHRH antagonist license, GPC Biotech SPARC satraplatin, elsamitrucin, ciprofloxacin ANDA"
+  },
+  {
+   "item": "L38",
+   "case_id": "XC-0289",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Pro-Dex",
+   "confidence": "medium",
+   "clues": "NasdaqCM, $25.1M sales, medical customers, relocation to new Irvine facility, June fiscal year"
+  },
+  {
+   "item": "L39",
+   "case_id": "XC-0424",
+   "kind": "quarterly",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "InspireMD",
+   "confidence": "high",
+   "clues": "Israel risk, single manufacturing facility, 10-KT for six-month transition period, MGuard technology"
+  },
+  {
+   "item": "L40",
+   "case_id": "XC-0097",
+   "kind": "8k",
+   "identified": true,
+   "year_within_1": true,
+   "guess": "Endwave Corporation",
+   "confidence": "high",
+   "clues": "RF modules for telecom/defense, Diamond Springs CA operation, acquires ALC Microwave El Dorado Hills"
+  }
+ ]
+}
