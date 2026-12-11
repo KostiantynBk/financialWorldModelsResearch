@@ -1,0 +1,5 @@
+{"item": "D04", "missed": [], "invalid_extracted": [], "note": "Director death and board downsizing/committee changes correctly combined into one board-change event."}
+{"item": "D05", "missed": [], "invalid_extracted": [], "note": "Only routine annual-meeting results (directors, plan share increase, authorized shares, auditor ratification); empty list is correct."}
+{"item": "D06", "missed": [], "invalid_extracted": [], "note": "$40M Azimuth equity line captured; $25.5M raised under the first facility is a recap, correctly skipped."}
+{"item": "D07", "missed": [], "invalid_extracted": [1], "note": "Rights-agreement amendment is a procedural step exempting a previously disclosed private placement; no new terms or amounts, so not a material event."}
+{"item": "D08", "missed": [], "invalid_extracted": [], "note": "Reg FD clarification of share counts and an old consulting-agreement termination; nothing material, empty list correct."}

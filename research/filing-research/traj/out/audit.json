@@ -1,0 +1,85 @@
+{
+ "seed": 202612111,
+ "events": {
+  "n": 40,
+  "material": [
+   0.875,
+   0.739,
+   0.945
+  ],
+  "type_ok": [
+   0.875,
+   0.739,
+   0.945
+  ],
+  "type_ok_among_material": [
+   0.914,
+   0.776,
+   0.97
+  ],
+  "status_ok": [
+   0.95,
+   0.835,
+   0.986
+  ],
+  "status_ok_among_material": [
+   0.971,
+   0.855,
+   0.995
+  ],
+  "quote_supports": [
+   0.825,
+   0.68,
+   0.913
+  ],
+  "quote_supports_among_material": [
+   0.857,
+   0.706,
+   0.937
+  ],
+  "summary_accurate": [
+   0.975,
+   0.871,
+   0.996
+  ],
+  "summary_accurate_among_material": [
+   0.971,
+   0.855,
+   0.995
+  ],
+  "all_ok": [
+   0.65,
+   0.495,
+   0.779
+  ],
+  "type_corrections": [
+   "delivery_or_shipment->results_or_guidance",
+   "partnership_or_licensing->other_material",
+   "product_launch_or_availability->regulatory_or_certification",
+   "production_or_capacity->other_material",
+   "regulatory_or_certification->other_material"
+  ],
+  "status_corrections": [
+   "achieved->reported_result",
+   "reported_result->achieved"
+  ]
+ },
+ "documents": {
+  "n": 15,
+  "extracted": 24,
+  "invalid_extracted": 3,
+  "missed": 3,
+  "docs_with_any_miss": 2,
+  "recall_vs_audited_reference": [
+   0.875,
+   0.69,
+   0.957
+  ],
+  "missed_by_type": {
+   "results_or_guidance": 1,
+   "financing_equity": 1,
+   "m_and_a_or_asset_sale": 1
+  }
+ },
+ "note": "Rates are [point, Wilson 95% low, high]. Recall counts audited-reference events in 15 filings; filings are clustered by company."
+}

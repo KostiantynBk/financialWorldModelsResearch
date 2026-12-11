@@ -114,6 +114,61 @@ def verify_extension():
     require(not list((ROOT / 'collect_ext/code').glob('*.bak')), 'Superseded code backups stay local')
 
 
+def verify_traj():
+    out = 'traj/out/'
+    sample = load(out + 'pilot_sample.json')
+    cases = sample['cases']
+    case_ids = {row['case_id'] for row in cases}
+    require(len(cases) == len(case_ids) == 36, 'Trajectory pilot cases')
+    require(Counter(row['split'] for row in cases) == {'development': 30, 'evaluation': 6}, 'Trajectory pilot splits')
+    seal = load('collect_ext/out/SEAL-combined.json')
+    require(sample['register_sha256'] == seal['register_sha256'], 'Pilot sample must use the sealed register')
+    register_ids = {row['case_id'] for row in load('collect_ext/out/register_combined.json')['cases']}
+    require(case_ids <= register_ids, 'Pilot cases must exist in the sealed register')
+    # Merged event stream.
+    events = rows(out + 'events.jsonl')
+    require(len(events) == len({row['adsh'] for row in events}) == 1430, 'Event filings')
+    require(sum(len(row['events']) for row in events) == 2712, 'Event total')
+    require(load(out + 'events_packs.json')['filings_total'] == 1430, 'Event pack filing total')
+    require({row['case_id'] for row in events} <= case_ids, 'Event case IDs in pilot sample')
+    require(Counter(row['source'] for row in events) == {'bulk': 1370, 'bakeoff': 60}, 'Event sources')
+    keys = ['type', 'status', 'summary', 'amount_usd', 'counterparty', 'first_of_kind', 'target_timing', 'quote',
+            'confidence']
+    for row in events:
+        for event in row['events']:
+            require(list(event) == keys, f'Event keys: {row["adsh"]}')
+            require(len(event['quote']) <= 300, f'Quote length: {row["adsh"]}')
+    # Reader part files reproduce the bulk rows.
+    parts = [json.loads(line) for path in sorted((ROOT / out / 'events').glob('sonnet_*_part*.jsonl'))
+             for line in path.read_bytes().splitlines() if line.strip()]
+    part_filings = [row['filing'] for row in parts]
+    bulk = {row['adsh']: row['events'] for row in events if row['source'] == 'bulk'}
+    require(len(part_filings) == len(set(part_filings)) and set(part_filings) == bulk.keys(), 'Reader part filings')
+    require(all(row['events'] == bulk[row['filing']] for row in parts), 'Reader part events match merged rows')
+    # As-of profiles and structured ownership/financial rows.
+    profiles = rows(out + 'profiles.jsonl')
+    require(len(profiles) == len({row['case_id'] for row in profiles}) == 33
+            and {row['case_id'] for row in profiles} <= case_ids, 'Profiles')
+    require(len(rows(out + 'form4.jsonl')) == 6326, 'Form 4 rows')
+    require(len(rows(out + 'holders13.jsonl')) == 560, '13D/G rows')
+    require(len(rows(out + 'xbrl_quarterly.jsonl')) == 4917, 'Quarterly XBRL rows')
+    # Blind audit.
+    key = load(out + 'audit_key.json')['items']
+    records = [json.loads(line) for path in sorted((ROOT / out / 'audit').glob('audit_*_part*.jsonl'))
+               for line in path.read_bytes().splitlines() if line.strip()]
+    found = [row['item'] for row in records]
+    expected = {f'E{i:02d}' for i in range(1, 41)} | {f'D{i:02d}' for i in range(1, 16)}
+    require(len(found) == len(set(found)) == 55 and set(found) == set(key) == expected, 'Audit items')
+    audit = load(out + 'audit.json')
+    require(audit['events']['n'] == 40 and audit['documents']['n'] == 15, 'Audit counts')
+    # Bake-off and leakage gate.
+    require(load(out + 'bakeoff.json')['decision'] == 'sonnet', 'Bake-off decision')
+    for name, identified in (('leak_test_r1.json', 28), ('leak_test_r2.json', 37)):
+        leak = load(out + name)
+        require(leak['n'] == 40 and leak['company_identified'] == identified and not leak['gate_pass'],
+                f'Leakage test: {name}')
+
+
 def main():
     for path, hashes in load('archive-transformations.json').items():
         require(digest(path) == hashes['archive_sha256'], f'Export checksum: {path}')
@@ -130,7 +185,8 @@ def main():
             require(digest(f'{folder}/{path}') == row['archived_sha256'], f'Prestage archive: {folder}/{path}')
     verify_pilot()
     verify_extension()
-    print('Archive validated: four pilot seals, v4 outcomes and counts, sealed 709-case extension register, audits, follow-ups and export digests.')
+    verify_traj()
+    print('Archive validated: four pilot seals, v4 outcomes and counts, sealed 709-case extension register, audits, follow-ups, trajectory pilot sample, event streams, profiles, ownership rows, blind audit, leakage gate and export digests.')
 
 
 if __name__ == '__main__':
